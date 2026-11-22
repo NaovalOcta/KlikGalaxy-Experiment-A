@@ -1,0 +1,113 @@
+{
+  "schema_version": "1.0.0",
+  "categories": [
+    {
+      "id": "laptop",
+      "label": "Laptop",
+      "order": 1,
+      "children": [
+        {
+          "id": "laptop-kerja",
+          "label": "Laptop Kerja",
+          "order": 1,
+          "source_labels": [
+            "Notebook"
+          ],
+          "mapping_note": "Notebook umum sesuai jenis/penggunaan. Keanggotaan setiap produk ditetapkan eksplisit."
+        },
+        {
+          "id": "laptop-gaming",
+          "label": "Laptop Gaming",
+          "order": 2,
+          "source_labels": [
+            "Gaming Notebook"
+          ],
+          "mapping_note": "Laptop dari kategori Gaming Notebook."
+        }
+      ]
+    },
+    {
+      "id": "komponen-pc",
+      "label": "Komponen PC",
+      "order": 2,
+      "children": [
+        {
+          "id": "ssd",
+          "label": "SSD",
+          "order": 1,
+          "source_labels": [
+            "HardDisk - SSD",
+            "SSD Internal",
+            "SSD External"
+          ],
+          "mapping_note": "Hanya perangkat SSD yang cocok menurut bukti produk. HDD dan enclosure tidak masuk kelompok ini."
+        }
+      ]
+    },
+    {
+      "id": "aksesori",
+      "label": "Aksesori",
+      "order": 3,
+      "children": [
+        {
+          "id": "kabel-daya",
+          "label": "Kabel Daya",
+          "order": 1,
+          "source_labels": [
+            "Aksesoris",
+            "Cables - Converter",
+            "Battery - Charger"
+          ],
+          "mapping_note": "Jenis produk harus kabel untuk daya/pengisian berdasarkan judul atau spesifikasi."
+        },
+        {
+          "id": "dudukan-laptop",
+          "label": "Dudukan Laptop",
+          "order": 2,
+          "source_labels": [
+            "Aksesoris",
+            "Monitor - Bracket",
+            "Monitor Bracket",
+            "Umum"
+          ],
+          "mapping_note": "Jenis dudukan laptop harus eksplisit pada judul atau deskripsi. Bracket multifungsi masuk hanya jika menyediakan dudukan laptop."
+        }
+      ]
+    }
+  ],
+  "product_types": [
+    {
+      "id": "laptop",
+      "label": "Laptop",
+      "aliases": [
+        "laptop",
+        "notebook"
+      ]
+    },
+    {
+      "id": "ssd",
+      "label": "SSD",
+      "aliases": [
+        "ssd",
+        "solid state drive"
+      ]
+    },
+    {
+      "id": "kabel-daya",
+      "label": "Kabel daya",
+      "aliases": [
+        "kabel daya",
+        "kabel power",
+        "power cable"
+      ]
+    },
+    {
+      "id": "dudukan-laptop",
+      "label": "Dudukan laptop",
+      "aliases": [
+        "dudukan laptop",
+        "laptop stand"
+      ]
+    }
+  ]
+}

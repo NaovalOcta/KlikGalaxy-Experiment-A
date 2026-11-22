@@ -1,0 +1,85 @@
+{
+  "dataset_version": "1.0.0",
+  "schema_version": "1.0.0",
+  "source_website": "https://klikgalaxy.com/",
+  "capture_period_utc": {
+    "start": "2026-11-21T13:24:33.821Z",
+    "end": "2026-11-21T14:09:31Z",
+    "scope": "One prior verified record and 99 newly verified records. Timestamps reflect detail capture."
+  },
+  "target_products": 100,
+  "total_products": 100,
+  "total_verified_products": 100,
+  "total_categories": 3,
+  "total_subcategories": 5,
+  "total_brands": 31,
+  "total_image_references_observed": 100,
+  "total_image_verified_products": 0,
+  "total_usable_image_assets": 0,
+  "total_fallback_images": 100,
+  "distribution_by_subcategory": {
+    "aksesori/dudukan-laptop": 3,
+    "aksesori/kabel-daya": 20,
+    "komponen-pc/ssd": 26,
+    "laptop/laptop-gaming": 24,
+    "laptop/laptop-kerja": 27
+  },
+  "distribution_by_brand": {
+    "ADATA": 2,
+    "ASENNO": 1,
+    "ASUS": 14,
+    "Acer": 6,
+    "Advan": 5,
+    "Anker": 4,
+    "Apacer": 2,
+    "Apple": 5,
+    "Colorful": 2,
+    "Datafast": 4,
+    "HP": 7,
+    "Kingston": 2,
+    "Lenovo": 8,
+    "Lexar": 2,
+    "MSI": 6,
+    "NYK": 3,
+    "Olike": 2,
+    "PNY": 2,
+    "Patriot": 2,
+    "Rexus": 7,
+    "Samsung": 1,
+    "SanDisk": 1,
+    "TCS": 1,
+    "TEAM": 2,
+    "Torosus": 2,
+    "Unitek": 1,
+    "VEAQEE MICCELL": 1,
+    "VenomRX": 2,
+    "Vention": 1,
+    "WD": 1,
+    "ZHITAI": 1
+  },
+  "price_idr_range": {
+    "min": 13000,
+    "max": 56999000
+  },
+  "unknown_or_unverified_fields": {
+    "source_product_id": 100,
+    "source_subcategory": 51,
+    "model": 12,
+    "image_visual_verified": 100,
+    "image_usage_permission": 100
+  },
+  "freeze_status": "Frozen",
+  "freeze_eligible": true,
+  "freeze_scope": "Product data and taxonomy with generic image fallbacks. No reusable photo assets included.",
+  "shortfall_to_target": 0,
+  "sha256": {
+    "products.json": "e07484b39e67e804cb2759f25404c86ba0418668284bd6388b29e555522b8b6c",
+    "categories.json": "1684ea6059f55d5a4ed6baf63f11c293a5213badfa3b4f7c6452aa0dc535f330",
+    "data-provenance.csv": "08e9aedbcbe080bd5b0eaf4d371d2cbb8cf3f4253c9c9a043222f103dd6d9e59"
+  },
+  "change_log": [
+    "Verified 99 new records and retained one prior verified record.",
+    "Updated taxonomy provenance labels and counted product/image coverage.",
+    "Excluded one candidate with conflicting cable lengths."
+  ]
+}
