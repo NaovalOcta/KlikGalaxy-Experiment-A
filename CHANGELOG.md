@@ -1,69 +1,114 @@
 # Changelog
 
-Riwayat perubahan utama KlikGalaxy Experiment A, disusun dari yang terbaru. Format mengikuti [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). A0 dan A1 menandai tahap implementasi, sedangkan hash commit menunjuk riwayat kode.
+Riwayat perubahan KlikGalaxy Experiment A dikelompokkan menurut checkpoint pengembangan internal, dari yang terbaru. Strukturnya mengadaptasi [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Tanggal pada judul merujuk pada implementasi atau penetapan checkpoint. Status rilis publik dan tag Git dicatat terpisah.
 
 ## [Unreleased]
 
-### A1 — Iterasi UI/UX terkontrol
+Bagian ini menampung perubahan yang belum masuk checkpoint pengembangan internal. Belum ada perubahan tambahan yang dicatat setelah v0.2.1.
 
-Tercatat pada 22 November 2026 dalam [laporan A1](docs/a1-evidence/REPORT.md), dengan bukti perbandingan beranda, hasil pencarian, kategori, dan filter. Perubahan A1 diperiksa pada checkout lokal. Cabang `development` di GitHub masih menunjuk A0 saat audit.
+<a name="v0-2-1"></a>
 
-#### Ditambahkan
+## [v0.2.1] - 2026-11-26
 
-- Panel **Filter produk** yang dapat dilipat di smartphone, sehingga daftar tampil lebih awal. Filter aktif tetap terlihat saat panel tertutup dan dapat dihapus langsung dari daftar.
-- Diagram perangkat pada hero dan lima variasi ilustrasi generik pada kartu, mencakup Laptop Kerja, Laptop Gaming, SSD, Kabel Daya, dan Dudukan Laptop.
-- Opsi port alternatif untuk server Playwright melalui `KLIKGALAXY_TEST_PORT`.
+**Dokumentasi dan pemeliharaan proyek · Selesai.** Checkpoint dokumentasi ditetapkan pada 26 November 2026. Checkpoint ini mencatat perombakan dokumentasi sebelumnya dan penetapan versi internal pada revisi ini. Implementasi fungsional yang didokumentasikan adalah A1 pada v0.2.0.
 
-#### Diubah
+### Ditambahkan
 
-- Menata kembali palet, tipografi, spasi, serta kontrol di beranda dan kedua daftar. Beranda memprioritaskan Search dan kartu kategori, dengan informasi harga simulasi dan status promosi di bagian pendukung.
-- Memadatkan judul, breadcrumb, navigasi kategori, dan area di atas hasil. Kartu bersama di kedua daftar memperjelas nama dan harga, menata nama panjang, serta menampilkan merek dan model jika tersedia.
-- Memperjelas jumlah hasil dan ringkasan filter aktif. Penerapan filter yang valid menutup panel di smartphone dan mengarahkan fokus ke hasil. Masukan harga yang keliru tetap mempertahankan daftar valid terakhir dan mengarahkan fokus ke isian yang perlu dikoreksi.
-- Memperluas pemeriksaan E2E terhadap navigasi keyboard, perpindahan fokus, dan interaksi sentuh pada pengaturan filter.
+- Menetapkan versi internal untuk empat checkpoint yang selesai. Kebijakan versi mengatur kenaikan MINOR untuk milestone substansial, PATCH untuk perubahan kecil yang kompatibel, dan pemakaian **Unreleased** sebelum perubahan masuk checkpoint.
+- Menambahkan tabel riwayat versi dan tautan per versi di README. Ringkasan status memisahkan versi internal, versi frontend terbaru, milestone A0/A1, versi PRD dan dataset, metadata npm, tag Git, dan status rilis publik.
 
-#### Diperbaiki
+### Diubah
 
-- Menandai navigasi **Kategori** sebagai aktif di halaman daftar kategori. Tautan menuju kategori beranda kini memindahkan fokus ke bagian tujuan dan menggulir ke sana.
-- Memulihkan nama judul hasil yang sempat hilang dari pohon aksesibilitas selama iterasi A1, sekaligus mempertahankan pengumuman jumlah hasil.
+- Mengembangkan README dari panduan singkat menjadi dokumentasi proyek. README menjelaskan masalah hierarki informasi di situs asli, kondisi eksperimen PRD-only, tujuan redesign, dan contoh rute serta hasil untuk F-01, F-02, dan F-03.
+- Melengkapi README dengan pratinjau A1 pada desktop dan smartphone, tautan ke galeri A0/A1, struktur repositori, lokasi komponen, aliran data, dan versi teknologi berdasarkan lockfile. Petunjuk clone menyebut A1 sebagai implementasi yang sudah terverifikasi di cabang `development`.
+- Memperjelas instalasi, build, dan pengujian, termasuk pilihan kanal Chromium, port Playwright, serta sumber hasil pengujian historis. Uraian katalog menambahkan distribusi produk, provenance, dan batas penggunaan foto, harga, serta informasi stok. Bagian cakupan menjelaskan fitur yang berada di luar PRD dan batas evaluasi prototipe.
+- Mengganti pengelompokan CHANGELOG dari riwayat commit dan milestone menjadi riwayat versi internal. A1 memperoleh entri v0.2.0 dengan rincian perubahan per kategori dan rujukan bukti.
 
-## Milestone historis
+**Bukti.** Perubahan tercatat di [README](README.md) dan CHANGELOG ini. Validasi checkpoint mencakup keselarasan versi, urutan entri, tautan dan anchor, serta kecocokan rujukan dengan konfigurasi npm, PRD, katalog, dan bukti implementasi.
 
-### A0 — Implementasi awal sekali jalan · 2026-11-22
+<a name="v0-2-0"></a>
 
-Baseline fungsional Eksperimen A pada cabang `development`, tercatat di commit [`8cd468c`](https://github.com/NaovalOcta/KlikGalaxy-Experiment-A/commit/8cd468c68b061cfb898102488b0f8471b41a8e15).
+## [v0.2.0] - 2026-11-22
 
-#### Ditambahkan
+**A1 · Penyempurnaan UI/UX katalog · Selesai.** Iterasi terkontrol A1-0 sampai A1-5 menyempurnakan tampilan dan interaksi A0 dengan katalog serta skenario penelusuran yang sama. Tanggal pada judul berasal dari [laporan A1](docs/a1-evidence/REPORT.md). Implementasi dan bukti A1 tercatat di cabang `development` melalui commit [`dd437e1`](https://github.com/NaovalOcta/KlikGalaxy-Experiment-A/commit/dd437e16890b0610accacb1db0bf5e99fbbb2a53) bertanggal 26 November 2026 WIB.
 
-- Pencarian katalog menurut nama, model, merek, label kategori dan jenis, serta alias. Hasil pencarian menampilkan kata kunci dan menyediakan formulir untuk mencari ulang.
-- Daftar kategori dan subkategori dengan navigasi induk, kartu produk dengan harga simulasi, serta pesan dan tindakan pemulihan untuk daftar kosong.
-- Filter harga minimum, harga maksimum, dan merek yang dapat dikombinasikan di kedua daftar. Filter menyimpan status di URL, memvalidasi rentang harga, serta dapat dilepas satu per satu atau sekaligus.
-- Navigasi keyboard, tautan lompat ke konten, dan pengelolaan fokus. Pengujian unit Vitest dan skenario E2E Playwright mencakup pencarian, kategori, serta filter pada desktop dan smartphone. Commit ini juga menyimpan tangkapan layar pengujian.
+### Ditambahkan
 
-#### Diubah
+- Menambahkan panel **Filter produk** yang dapat dibuka dan ditutup di smartphone. Di A0, formulir lengkap selalu tampil di atas daftar. Dengan panel A1 tertutup, pengguna langsung melihat jumlah hasil dan kartu produk serta tetap dapat melihat dan melepas filter aktif (F-03, AC-07, AC-13).
+- Menambahkan diagram perangkat untuk hero beranda dan lima ilustrasi generik untuk kartu Laptop Kerja, Laptop Gaming, SSD, Kabel Daya, dan Dudukan Laptop. Daftar memberi keterangan bahwa gambar mewakili jenis produk.
+- Menambahkan `KLIKGALAXY_TEST_PORT` agar server Playwright dapat memakai port lain saat 4173 terpakai. Pemeriksaan asal permintaan mengikuti `baseURL` pengujian.
 
-- Mengganti layar starter dengan beranda katalog responsif berbahasa Indonesia. Search dan kategori menjadi akses utama, didampingi status promosi dan penanda harga simulasi.
-- Memperbarui identitas KlikGalaxy, favicon, metadata HTML, dan judul halaman. Menambahkan skrip `typecheck`, `test`, dan `test:e2e` ke konfigurasi npm.
+### Diubah
 
-### Inisialisasi repositori · 2026-11-22
+- Menyatukan palet, tipografi, spasi, dan gaya kontrol antarlayar. Header menggunakan navy dan tombol Search beraksen kuning. Lebar maksimum kontainer desktop bertambah dari 1200 px menjadi 1280 px. Tipografi merek dan ukuran navigasi disesuaikan untuk layar sempit. Gaya fokus dibedakan agar terlihat pada permukaan terang dan gelap.
+- Menyusun ulang hero dengan judul, deskripsi, dan kontrol Search yang lebih ringkas. Petunjuk kolom pencarian dipendekkan agar terbaca pada lebar 360 px. Kartu kategori dibedakan melalui warna permukaan dan ikon, dengan nama, jumlah produk, dan tautan subkategori. Informasi harga simulasi dan status promosi ditempatkan setelah kategori (AC-01, AC-05).
+- Memadatkan judul, breadcrumb, tautan kembali, dan navigasi subkategori di kedua halaman daftar. Jumlah produk dan ringkasan filter aktif berada di dekat grid, dengan kueri atau kategori asal tetap terlihat (AC-06, AC-10, AC-11).
+- Memperjelas hierarki nama, label subkategori, harga, dan metadata pada kartu yang dipakai kedua daftar. Nama panjang membungkus pada lebar sempit dan kartu smartphone menempatkan ilustrasi di samping isi. Kartu menampilkan model bila merek kosong dan model tersedia. Harga tetap memakai penanda **Harga simulasi** (AC-10).
+- Menutup panel smartphone setelah filter valid diterapkan dan mengarahkan fokus ke judul hasil. Masukan harga yang keliru menjaga panel terbuka, mengarahkan fokus ke isian terkait, dan mempertahankan draf serta hasil valid terakhir. Validasi rentang dan parameter filter terapan di URL meneruskan perilaku A0 (AC-07–AC-09, AC-12).
+- Memperluas skenario Playwright untuk perpindahan fokus ke kategori, pembukaan filter dengan keyboard dan sentuhan, fokus setelah penerapan, serta pemulihan dari rentang harga tidak valid pada kedua jenis daftar.
 
-Setup awal pada cabang `main`, tercatat di commit [`685320a`](https://github.com/NaovalOcta/KlikGalaxy-Experiment-A/commit/685320a9c4efa4004eb99929416eb02e61539b52).
+### Diperbaiki
 
-#### Ditambahkan
+- Menunjukkan status aktif **Kategori** pada halaman kategori dan subkategori. Tautan menuju kategori di beranda kini memindahkan fokus dan menggulir ke bagian tujuan sehingga tab berikutnya dapat melanjutkan penelusuran kategori (AC-11, AC-12).
 
-- Starter React, TypeScript, dan Vite, beserta konfigurasi, dependensi, lockfile, dan skrip pengembangan awal.
-- [PRD v1.2](docs/PRD.md) untuk redesign alur penelusuran dari beranda KlikGalaxy.
-- [Dataset beku 1.0.0](shared-data/dataset-manifest.json) dengan 100 produk, 31 merek, 3 kategori induk, dan 5 subkategori, disertai data taksonomi dan catatan sumber.
+### Bukti dan validasi historis
 
-## Kebijakan versi aplikasi
+- Laporan A1 mencatat build dan lint lulus, **17/17** tes Vitest lulus, serta **10/10** tes Playwright lulus di Edge Chromium pada port 4197. Pemeriksaan luapan horizontal mencakup lima viewport dari 360 × 800 hingga 1920 × 1080. QA tambahan memeriksa kueri panjang, kategori tak dikenal, pemulihan draf filter, fokus dalam mode forced colors, reflow, dan kontras sampel. [Laporan A1](docs/a1-evidence/REPORT.md).
+- QA A1 mencatat gangguan sementara ketika judul hasil kehilangan nama di pohon aksesibilitas selama iterasi. Penyesuaian struktur akhir mempertahankan judul yang dapat dikenali sekaligus menyediakan pengumuman jumlah hasil. Impeccable membantu memeriksa pemenggalan judul, keterbacaan merek, dan susunan kontrol Search. [Catatan QA dan Impeccable](docs/a1-evidence/REPORT.md).
+- Untuk kueri `laptop` pada viewport 390 × 844, laporan mencatat awal nama produk pertama bergeser dari sekitar y=748 pada A0 ke y=412 pada A1. Posisi produk tampil sekitar **336 px lebih awal** dan harga pertama terlihat saat panel tertutup. Angka ini mengukur posisi elemen pada layar. [Tangkapan layar A0](docs/a1-evidence/a0/pencarian-smartphone.png) · [Tangkapan layar A1](docs/a1-evidence/a1/pencarian-smartphone.png).
+- Audit mencocokkan nama, harga, label simulasi, dan metadata pada 100 kartu dengan katalog. Laporan mencatat hash PRD dan empat berkas dataset sama dengan baseline audit A1-0. Checksum tiga berkas data juga cocok dengan manifest. [Manifest dataset](shared-data/dataset-manifest.json) · [Laporan A1](docs/a1-evidence/REPORT.md).
 
-Versi aplikasi mengikuti konvensi `MAJOR.MINOR.PATCH` yang terinspirasi [Semantic Versioning](https://semver.org/spec/v2.0.0.html) dan disesuaikan untuk prototipe frontend. Fase `0.x.y` menandai pengembangan eksperimental. Naikkan MINOR untuk penambahan kemampuan yang bermakna dan gunakan PATCH untuk koreksi atau pemeliharaan yang kompatibel. MAJOR berlaku untuk perubahan yang memutus kontrak kompatibilitas publik setelah kontrak tersebut ditetapkan. Prototipe saat ini berjalan tanpa kontrak API publik.
+<a name="v0-1-0"></a>
 
-| Identitas | Nilai dan makna |
+## [v0.1.0] - 2026-11-22
+
+**A0 · Implementasi awal sekali jalan · Selesai.** Baseline fungsional Eksperimen A mengubah starter menjadi prototipe Product Discovery berbahasa Indonesia. Implementasi awal tercatat pada commit [`8cd468c`](https://github.com/NaovalOcta/KlikGalaxy-Experiment-A/commit/8cd468c68b061cfb898102488b0f8471b41a8e15).
+
+### Ditambahkan
+
+- Menyediakan layout React bersama untuk header, navigasi, konten, dan footer. React Router menghubungkan beranda `/`, hasil pencarian `/cari`, serta daftar induk dan subkategori melalui `/kategori/:categoryId/:subcategoryId?`. Rute yang tidak dikenal mengarah kembali ke beranda.
+- Memuat produk dan taksonomi dari JSON beku di sisi klien. Beranda menyediakan Search dan navigasi kategori sebagai dua jalur independen. Tiga kartu kategori induk menampilkan jumlah produk dan tautan langsung ke subkategori. Informasi harga simulasi dan status promosi ditempatkan setelah jalur penelusuran (F-01, F-02, AC-01, AC-05).
+- Menjalankan pencarian melalui tombol **Cari** atau Enter. Formulir merapikan spasi, menolak kueri kosong dengan petunjuk koreksi, dan menyimpan kata kunci sebagai parameter `q`. Halaman hasil menampilkan kueri, jumlah hasil, dan formulir pencarian ulang. Pada hasil kosong, tindakan **Ubah kata kunci** mengembalikan fokus ke kolom Search (F-01, AC-02, AC-03).
+- Mengindeks nama, model, merek, label taksonomi, jenis produk, dan alias. Pencarian menormalkan kapitalisasi, diakritik, serta tanda baca, lalu memprioritaskan kecocokan nama atau model secara persis. Pengenalan jenis membantu membatasi hasil `laptop` pada produk laptop (AC-02).
+- Menampilkan daftar berdasarkan relasi kategori dan subkategori. Daftar induk mencakup produk turunannya. Breadcrumb mengarah ke kategori induk, sementara navigasi subkategori menyediakan alternatif dalam kelompok yang sama. Kategori tidak dikenal menyediakan tautan kembali ke bagian kategori di beranda (F-02, AC-04, AC-11).
+- Menggunakan satu komponen kartu untuk hasil pencarian dan daftar kategori. Kartu menampilkan nama, label jenis atau subkategori, merek dan model yang tersedia, harga rupiah dengan label **Harga simulasi**, serta ikon generik per jenis. Laptop Kerja dan Laptop Gaming memakai ikon laptop yang sama pada A0 (AC-10).
+- Menambahkan filter harga minimum, harga maksimum, dan merek pada daftar yang memiliki produk. Batas harga inklusif dapat dikosongkan. Opsi merek berasal dari daftar dasar. Filter dapat digabung dan tersimpan sebagai `min`, `max` dan `brand` di URL dengan konteks kueri atau kategori tetap tersedia (F-03, AC-06).
+- Menampilkan filter aktif yang dapat dilepas satu per satu atau sekaligus. Kombinasi tanpa kecocokan menyediakan pesan dan tindakan pemulihan dalam konteks daftar yang sama. Masukan nonnumerik atau rentang terbalik memunculkan petunjuk koreksi dan mempertahankan hasil valid terakhir (AC-07–AC-09).
+- Menambahkan tautan lompat ke konten, label formulir, indikator fokus, pengumuman jumlah hasil, dan pengelolaan fokus menuju judul halaman atau hasil. Tata letak beranda, grid, dan formulir menyesuaikan lebar desktop serta smartphone (AC-12, AC-13).
+- Menambahkan tes Vitest untuk relevansi pencarian, integritas katalog, batas harga, dan kombinasi filter. Playwright menguji Enter dan tombol pencarian, pemulihan kueri kosong dan tanpa hasil, navigasi kategori, serta siklus filter pada kedua jenis daftar. Konfigurasi menyiapkan viewport 1440 × 900 dan 390 × 844. Commit menyimpan tangkapan layar pengujian.
+
+### Diubah
+
+- Mengganti layar dan gaya starter dengan identitas KlikGalaxy, favicon, bahasa dokumen Indonesia, deskripsi HTML, dan judul halaman sesuai konteks penelusuran.
+- Menambahkan skrip npm `typecheck`, `test`, dan `test:e2e` serta menyesuaikan konfigurasi TypeScript untuk berkas tooling dan E2E.
+
+**Bukti dan validasi historis.** Audit A1-0 mencatat build lokal dan **17/17** tes Vitest lulus pada A0. Port 4173 sedang terpakai saat audit baseline. Rangkaian Playwright penuh pertama yang lulus pada port alternatif dicatat pada A1-1. [Laporan dan galeri pembanding](docs/a1-evidence/REPORT.md).
+
+<a name="v0-0-1"></a>
+
+## [v0.0.1] - 2026-11-22
+
+**Inisialisasi proyek · Selesai.** Checkpoint ini menyediakan starter dan masukan eksperimen untuk A0. Rujukan historisnya adalah commit [`685320a`](https://github.com/NaovalOcta/KlikGalaxy-Experiment-A/commit/685320a9c4efa4004eb99929416eb02e61539b52) pada cabang `main`.
+
+### Ditambahkan
+
+- Menyiapkan layar starter, entry point React, template HTML, aset awal, serta konfigurasi Vite, plugin React dan Tailwind CSS, TypeScript, dan ESLint.
+- Mendeklarasikan React, React Router, serta Lucide React sebagai dependensi runtime. Dependensi pengembangan mencakup Vitest dan Playwright. Lockfile mencatat resolusi paket. Skrip awal mencakup `dev`, `build`, `lint`, dan `preview`.
+- Menyertakan PRD v1.2 sebagai dokumen kebutuhan beranda, pencarian, daftar kategori, dan penyaringan. [PRD v1.2](docs/PRD.md).
+- Menyertakan dataset beku v1.0.0 dengan 100 produk ber-ID unik, 31 merek, 3 kategori induk, dan 5 subkategori. Taksonomi, provenance, dan manifest menyediakan relasi katalog, jejak sumber, serta checksum untuk masukan A0 dan A1. [Manifest dataset](shared-data/dataset-manifest.json) · [Provenance](shared-data/data-provenance.csv).
+
+**Bukti.** Diff commit inisialisasi memuat starter, konfigurasi, manifest npm, lockfile, PRD, dan empat berkas dataset.
+
+## Kebijakan versi pengembangan
+
+KlikGalaxy memakai `MAJOR.MINOR.PATCH` sebagai kebijakan versi internal yang terinspirasi [Semantic Versioning 2.0.0](https://semver.org/spec/v2.0.0.html). Prototipe saat ini berjalan tanpa kontrak API publik formal.
+
+| Komponen | Aturan |
 | --- | --- |
-| Aplikasi | `0.0.0` adalah placeholder di [`package.json`](package.json). Tag dan rilis resmi belum dapat dikonfirmasi. |
-| PRD | `1.2` adalah versi kebutuhan produk. |
-| Dataset | `1.0.0` adalah versi katalog beku. |
-| Milestone | A0 dan A1 menandai tahap pengerjaan. |
-| Commit | Hash mengidentifikasi perubahan di riwayat repositori. |
+| MAJOR | `0` menandai pengembangan eksperimental. `1.0.0` dapat ditetapkan setelah baseline stabil disepakati. |
+| MINOR | Naik untuk fitur yang bermakna, perubahan UI/UX atau responsivitas yang substansial, dan iterasi besar dalam cakupan PRD. Setel ulang PATCH ke nol. |
+| PATCH | Naik untuk perbaikan bug, penyempurnaan UI/UX kecil, koreksi aksesibilitas, pemeliharaan teknis, atau dokumentasi yang dicatat sebagai checkpoint mandiri. |
 
-`0.1.0` dapat dipertimbangkan sebagai versi rilis pertama setelah disepakati oleh pengelola. Sampai ada rilis terverifikasi, catat perubahan baru di **Unreleased**. Gunakan judul versi dan tanggal untuk entri rilis yang memiliki bukti publikasi. [README](README.md) menjelaskan cara menjalankan serta memeriksa prototipe.
+Checkpoint yang selesai dapat diberi versi secara retrospektif sebelum publikasi, deployment, atau pemberian tag. A0 dan A1 tetap mengidentifikasi milestone eksperimen. Tahap A1-0 hingga A1-5 tercakup dalam v0.2.0. **Unreleased** hanya menampung perubahan yang belum masuk checkpoint internal.
+
+Versi internal saat ini **0.2.1**. Metadata npm di [`package.json`](package.json) dan akar [`package-lock.json`](package-lock.json) masih **0.0.0**. PRD berada pada versi **1.2** dan dataset beku pada versi **1.0.0**. Status rilis publik dan tag Git belum terkonfirmasi. [Ringkasan status versi di README](README.md#milestone-dan-status-versi).

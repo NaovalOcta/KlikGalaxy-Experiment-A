@@ -77,7 +77,7 @@ Browser memuat JSON produk dan taksonomi melalui bundel frontend. `catalog.ts` m
 
 Gunakan **Node.js 24.x dan npm**, kombinasi yang cocok dengan dependensi terkunci. Audit dilakukan pada Node.js 24.20.0 dan npm 11.6.4. Playwright memerlukan Chromium untuk E2E. Untuk menjalankan aplikasi, gunakan browser yang biasa dipakai.
 
-Pada GitHub, cabang default `main` memuat starter dan cabang `development` memuat A0. Untuk melihat tampilan A1 seperti pada tangkapan layar, jalankan perintah npm dari checkout yang sudah memuat perubahan A1. Clone berikut mengambil baseline A0.
+Pada GitHub, cabang default `main` memuat starter. Cabang `development` memuat implementasi A1 seperti pada tangkapan layar. Perintah berikut mengambil cabang `development`.
 
 ```bash
 git clone --branch development https://github.com/NaovalOcta/KlikGalaxy-Experiment-A.git
@@ -156,7 +156,24 @@ Bukti A1 berasal dari pemeriksaan teknis dan visual berbasis Chromium di Edge de
 | **A0 — Implementasi awal sekali jalan** | Baseline fungsional yang dihasilkan dari masukan Eksperimen A. | Menghadirkan Search, navigasi kategori dan subkategori, kartu produk, filter harga dan merek, pemulihan hasil kosong, serta pengujian awal. |
 | **A1 — Iterasi UI/UX terkontrol** | Penyempurnaan implementasi A0 dengan katalog dan skenario penelusuran yang sama. | Menata ulang hero dan kategori, memperjelas hierarki kartu serta harga, memperkenalkan lima ilustrasi generik, merapatkan daftar, dan melipat panel filter smartphone sambil mempertahankan status filter. |
 
-A1 adalah milestone implementasi terbaru yang terdokumentasi di checkout ini. `package.json` mencatat `0.0.0` sebagai nilai placeholder. Versi PRD adalah **1.2** dan versi dataset adalah **1.0.0**. Status rilis aplikasi dan kebijakan penomoran tercatat di [CHANGELOG](CHANGELOG.md).
+| Identitas | Status |
+| --- | --- |
+| Versi pengembangan internal saat ini | **0.2.1**, checkpoint dokumentasi dan pemeliharaan. |
+| Milestone fungsional terbaru | **A1**, pada **0.2.0** sebagai versi pengembangan frontend substansial terbaru. |
+| Versi PRD | **1.2**. |
+| Versi dataset beku | **1.0.0**. |
+| Rilis publik | Belum terkonfirmasi. |
+| Tag Git | Belum terkonfirmasi. |
+| Metadata paket npm | **0.0.0** di `package.json` dan metadata akar `package-lock.json`. |
+
+| Versi pengembangan | Checkpoint |
+| --- | --- |
+| [v0.0.1](CHANGELOG.md#v0-0-1) | Inisialisasi proyek. |
+| [v0.1.0](CHANGELOG.md#v0-1-0) | Implementasi awal A0. |
+| [v0.2.0](CHANGELOG.md#v0-2-0) | Penyempurnaan UI/UX A1. |
+| [v0.2.1](CHANGELOG.md#v0-2-1) | Dokumentasi dan pemeliharaan. |
+
+Versi pengembangan ditetapkan pada checkpoint internal yang telah selesai. Penomorannya terinspirasi SemVer dan dapat digunakan sebelum publikasi, deployment, atau pemberian tag. Aturan MAJOR, MINOR, PATCH, dan penggunaan **Unreleased** tercantum di [kebijakan versi pengembangan](CHANGELOG.md#kebijakan-versi-pengembangan).
 
 ## Dokumentasi dan pemeliharaan
 
