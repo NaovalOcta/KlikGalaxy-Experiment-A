@@ -28,7 +28,7 @@ export function FilterPanel({ filters, brands, onApply }: {
   }
 
   return (
-    <aside className="filter-panel" aria-labelledby="judul-filter">
+    <aside id="filter-produk" className="filter-panel" aria-labelledby="judul-filter">
       <h2 id="judul-filter"><SlidersHorizontal size={19} aria-hidden="true" />Filter produk</h2>
       <form onSubmit={submit} aria-label="Filter produk">
         <fieldset>

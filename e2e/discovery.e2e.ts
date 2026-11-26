@@ -11,11 +11,11 @@ async function expectFitsViewport(page: Page) {
   expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(page.viewportSize()!.width)
 }
 
-test('F-01 memulai pencarian dari beranda lewat Enter dan tombol dengan hasil yang sama', async ({ page }, info) => {
+test('F-01 memulai pencarian dari beranda lewat Enter dan tombol dengan hasil yang sama', async ({ page, baseURL }, info) => {
   const externalRequests: string[] = []
   const errors: string[] = []
   page.on('request', (request) => {
-    if (new URL(request.url()).origin !== 'http://127.0.0.1:4173') externalRequests.push(request.url())
+    if (new URL(request.url()).origin !== new URL(baseURL!).origin) externalRequests.push(request.url())
   })
   page.on('pageerror', (error) => errors.push(error.message))
   page.on('console', (message) => {
@@ -81,6 +81,9 @@ test('F-02 membuka subkategori, induk dan konteks sebelumnya', async ({ page }, 
   await page.getByRole('link', { name: 'Kategori', exact: true }).click()
   await expect(page).toHaveURL('/#kategori')
   await expect(page.getByRole('heading', { name: 'Jelajahi kategori' })).toBeInViewport()
+  await expect(page.getByRole('region', { name: 'Jelajahi kategori' })).toBeFocused()
+  await page.keyboard.press('Tab')
+  await expect(page.getByRole('link', { name: 'Laptop 51 produk' })).toBeFocused()
   const child = page.getByRole('link', { name: 'Laptop Gaming', exact: true })
   await child.focus()
   await page.keyboard.press('Enter')
@@ -111,7 +114,28 @@ for (const { label, findPath, title } of [
     const brand = page.getByLabel('Merek', { exact: true })
     const submit = page.getByRole('button', { name: 'Terapkan filter' })
     const active = page.getByRole('group', { name: 'Filter aktif' })
+    const toggle = page.getByRole('button', { name: 'Filter produk', exact: true })
+    const collapsible = await toggle.isVisible()
 
+    async function openFilters() {
+      if (!collapsible) return
+      await expect(toggle).toHaveAttribute('aria-expanded', 'false')
+      await expect(min).toBeHidden()
+      await toggle.tap()
+      await expect(toggle).toHaveAttribute('aria-expanded', 'true')
+      await expect(min).toBeVisible()
+    }
+
+    if (collapsible) {
+      await expect(page.getByRole('heading', { name: knownLaptop })).toBeInViewport()
+      await expect(toggle).toHaveAttribute('aria-expanded', 'false')
+      await expect(min).toBeHidden()
+      await toggle.focus()
+      await page.keyboard.press('Enter')
+      await expect(toggle).toHaveAttribute('aria-expanded', 'true')
+      await page.keyboard.press('Tab')
+      await expect(min).toBeFocused()
+    }
     await min.focus()
     await page.keyboard.type('10000000')
     await page.keyboard.press('Tab')
@@ -129,12 +153,14 @@ for (const { label, findPath, title } of [
     await expect(active.getByRole('button', { name: 'Hapus filter Min. Rp 10.000.000' })).toBeVisible()
     await expect(active.getByRole('button', { name: 'Hapus filter Maks. Rp 10.499.000' })).toBeVisible()
     await expect(active.getByRole('button', { name: 'Hapus filter Merek Acer' })).toBeVisible()
+    await expect(page.getByRole('heading', { name: '1 produk dari 51' })).toBeFocused()
     await expectFitsViewport(page)
     if (label === 'pencarian') {
       await page.evaluate(() => window.scrollTo(0, 0))
       await page.screenshot({ path: info.outputPath('pencarian-terfilter.png'), fullPage: true })
     }
 
+    await openFilters()
     await max.fill('7000000')
     await submit.click()
     await expect(page.getByRole('alert')).toContainText('Harga maksimum harus sama dengan atau lebih besar')
@@ -142,6 +168,7 @@ for (const { label, findPath, title } of [
     await expect(max).toBeFocused()
     await expect(resultCount(page)).toHaveText('1 produk dari 51')
     await expect(max).toHaveValue('7000000')
+    if (collapsible) await expect(toggle).toHaveAttribute('aria-expanded', 'true')
 
     await min.fill('90000000')
     await max.fill('')
@@ -156,11 +183,13 @@ for (const { label, findPath, title } of [
     await expect(active).toHaveCount(0)
 
     await page.goBack()
+    await openFilters()
     await expect(min).toHaveValue('90000000')
     await expect(resultCount(page)).toHaveText('0 produk dari 51')
     await page.goBack()
     await expect(resultCount(page)).toHaveText('1 produk dari 51')
     await page.reload()
+    await openFilters()
     await expect(brand).toHaveValue('acer')
     await expect(resultCount(page)).toHaveText('1 produk dari 51')
     await active.getByRole('button', { name: 'Hapus filter Maks. Rp 10.499.000' }).click()

@@ -1,5 +1,5 @@
-import { useEffect, useRef } from 'react'
-import { ArrowLeft, ChevronRight, ListFilter, PackageSearch, SearchX, X } from 'lucide-react'
+import { useEffect, useRef, useState } from 'react'
+import { ArrowLeft, ChevronDown, ChevronRight, ListFilter, PackageSearch, SearchX, SlidersHorizontal, X } from 'lucide-react'
 import { Link, useParams, useSearchParams } from 'react-router'
 import { categories, productsInCategory, searchProducts } from './catalog'
 import type { Category, Product, Subcategory } from './catalog'
@@ -22,6 +22,7 @@ function ProductListing({ context, base }: { context: Context; base: readonly Pr
   const [params, setParams] = useSearchParams()
   const headingRef = useRef<HTMLHeadingElement>(null)
   const resultsRef = useRef<HTMLHeadingElement>(null)
+  const [filtersExpanded, setFiltersExpanded] = useState(false)
   const isSearch = context.kind === 'search'
   const query = isSearch ? context.query : ''
   const category = !isSearch ? context.category : undefined
@@ -65,7 +66,13 @@ function ProductListing({ context, base }: { context: Context; base: readonly Pr
     if (next.toString() !== params.toString()) {
       setParams(next, { preventScrollReset: true })
     }
-    resultsRef.current?.focus()
+    resultsRef.current?.focus({ preventScroll: true })
+    requestAnimationFrame(() => resultsRef.current?.scrollIntoView({ block: 'nearest' }))
+  }
+
+  function applyFromPanel(nextFilters: Filters) {
+    setFiltersExpanded(false)
+    apply(nextFilters)
   }
 
   return (
@@ -83,7 +90,6 @@ function ProductListing({ context, base }: { context: Context; base: readonly Pr
       </div>
 
       <header className={`listing-header ${isSearch ? 'listing-header-search' : ''}`}>
-        <p className="eyebrow listing-kicker">{isSearch ? 'Pencarian katalog' : 'Kategori produk'}</p>
         <h1 ref={headingRef} tabIndex={-1}>{title}</h1>
         {isSearch && <SearchForm key={query} initialQuery={query} />}
         {category && category.children.length > 0 && (
@@ -99,13 +105,29 @@ function ProductListing({ context, base }: { context: Context; base: readonly Pr
 
       <div className={`listing-layout ${base.length ? 'listing-with-filters' : ''}`}>
         {base.length > 0 && (
-          <FilterPanel key={`${category?.id}/${subcategory?.id}/${params}`} filters={filters} brands={brands} onApply={apply} />
+          <div className="filter-controls" data-expanded={filtersExpanded}>
+            <button
+              type="button"
+              className="filter-toggle"
+              aria-controls="filter-produk"
+              aria-expanded={filtersExpanded}
+              onClick={() => setFiltersExpanded(!filtersExpanded)}
+            >
+              <SlidersHorizontal size={18} aria-hidden="true" />
+              Filter produk
+              <ChevronDown size={18} className="filter-chevron" aria-hidden="true" />
+            </button>
+            <FilterPanel key={params.toString()} filters={filters} brands={brands} onApply={applyFromPanel} />
+          </div>
         )}
         <section className="results" aria-labelledby="judul-hasil">
           <div className="results-heading">
-            <h2 id="judul-hasil" ref={resultsRef} tabIndex={-1}>
-              <span role="status">{results.length} produk{active.length ? ` dari ${base.length}` : ''}</span>
-            </h2>
+            <div role="status">
+              <h2 id="judul-hasil" ref={resultsRef} tabIndex={-1}>
+                {results.length} produk{active.length ? ` dari ${base.length}` : ''}
+              </h2>
+            </div>
+            {results.length > 0 && <p>Ilustrasi jenis produk</p>}
           </div>
           {active.length > 0 && (
             <div className="active-filters" role="group" aria-label="Filter aktif">
@@ -160,7 +182,7 @@ function ProductListing({ context, base }: { context: Context; base: readonly Pr
 export function SearchPage() {
   const [params] = useSearchParams()
   const query = params.get('q')?.trim() ?? ''
-  return <ProductListing context={{ kind: 'search', query }} base={searchProducts(query)} />
+  return <ProductListing key={query} context={{ kind: 'search', query }} base={searchProducts(query)} />
 }
 
 export function CategoryPage() {
@@ -170,6 +192,7 @@ export function CategoryPage() {
   const validCategory = subcategoryId && !subcategory ? undefined : category
   return (
     <ProductListing
+      key={`${categoryId}/${subcategoryId ?? ''}`}
       context={{ kind: 'category', category: validCategory, subcategory }}
       base={validCategory ? productsInCategory(validCategory, subcategory) : []}
     />

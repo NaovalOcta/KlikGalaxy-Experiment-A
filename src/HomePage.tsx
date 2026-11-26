@@ -1,5 +1,5 @@
 import { useEffect } from 'react'
-import { ArrowRight, Cable, ChevronRight, Cpu, Grid2X2, HardDrive, Info, Laptop, Megaphone } from 'lucide-react'
+import { ArrowRight, Cable, ChevronRight, Cpu, Grid2X2, Info, Laptop } from 'lucide-react'
 import { Link } from 'react-router'
 import { categories, productsInCategory } from './catalog'
 import { SearchForm } from './SearchForm'
@@ -13,24 +13,16 @@ export function HomePage() {
     <main id="konten" tabIndex={-1}>
       <section className="hero shell" aria-labelledby="judul-beranda">
         <div className="hero-content">
-          <p className="eyebrow hero-kicker">Katalog komputer &amp; perangkat IT</p>
           <h1 id="judul-beranda">Temukan perangkat<br className="hero-break" /> yang Anda cari.</h1>
+          <p className="hero-description">Cari laptop, komponen PC, dan aksesori komputer.</p>
           <SearchForm />
         </div>
-        <div className="hero-art" aria-hidden="true">
-          <div className="art-ring art-ring-outer" />
-          <div className="art-ring art-ring-inner" />
-          <div className="art-tile art-main"><Laptop size={115} strokeWidth={1.05} /></div>
-          <div className="art-tile art-drive"><HardDrive size={30} strokeWidth={1.5} /></div>
-          <div className="art-tile art-chip"><Cpu size={34} strokeWidth={1.5} /></div>
-          <span className="art-dot" />
-        </div>
+        <img className="hero-art" src={`${import.meta.env.BASE_URL}catalog-blueprint.svg`} alt="" width="660" height="360" />
       </section>
 
       <section id="kategori" tabIndex={-1} className="shell category-section" aria-labelledby="judul-kategori">
         <div className="section-heading">
           <h2 id="judul-kategori">Jelajahi kategori</h2>
-          <p>Pilih kelompok produk untuk melihat pilihan yang tersedia.</p>
         </div>
         <div className="category-grid grid">
           {categories.map((category) => {
@@ -40,9 +32,9 @@ export function HomePage() {
               <article className={`category-card tone-${category.id}`} key={category.id}>
                 <h3>
                   <Link to={path} className="category-card-top">
-                    <span className="category-icon"><Icon size={25} aria-hidden="true" /></span>
                     <span>{category.label}<small>{productsInCategory(category).length} produk</small></span>
                     <span className="category-arrow"><ArrowRight size={20} aria-hidden="true" /></span>
+                    <Icon className="category-icon" size={66} strokeWidth={1.25} aria-hidden="true" />
                   </Link>
                 </h3>
                 {category.children.length > 0 && (
@@ -63,14 +55,9 @@ export function HomePage() {
       </section>
 
       <section className="shell support-section" aria-label="Promosi dan informasi katalog">
-        <article className="support-item">
-          <Megaphone size={21} aria-hidden="true" />
-          <div><h2>Promosi</h2><p>Informasi promosi belum tersedia di katalog ini.</p></div>
-        </article>
-        <article className="support-item">
-          <Info size={21} aria-hidden="true" />
-          <div><h2>Informasi katalog</h2><p>Harga pada katalog ini merupakan harga simulasi.</p></div>
-        </article>
+        <Info size={17} aria-hidden="true" />
+        <p>Harga katalog merupakan harga simulasi.</p>
+        <p>Informasi promosi belum tersedia.</p>
       </section>
     </main>
   )
