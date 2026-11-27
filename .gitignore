@@ -12,6 +12,17 @@ dist
 dist-ssr
 *.local
 
+# Local Vercel project configuration
+/.vercel/
+
+# Local environment files
+/.env
+/.env.*
+!/.env.example
+
+# Generated Playwright test output
+/.playwright-results/
+
 # Editor directories and files
 .vscode/*
 !.vscode/extensions.json
