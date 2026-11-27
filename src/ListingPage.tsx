@@ -7,16 +7,13 @@ import { FilterPanel } from './FilterPanel'
 import { filterProducts, formatRupiah, parsePrices } from './filters'
 import type { Filters } from './filters'
 import { ProductCard } from './ProductCard'
-import { SearchForm } from './SearchForm'
+import { subcategoryLabels } from './storefront'
 
 type Context = { kind: 'search'; query: string } | {
   kind: 'category'; category?: Category; subcategory?: Subcategory
 }
 
 const filterKeys = ['min', 'max', 'brand'] as const
-const groups = new Map(categories.flatMap((category) => category.children.map((child) => [
-  `${category.id}/${child.id}`, child.label,
-] as const)))
 
 function ProductListing({ context, base }: { context: Context; base: readonly Product[] }) {
   const [params, setParams] = useSearchParams()
@@ -89,9 +86,8 @@ function ProductListing({ context, base }: { context: Context; base: readonly Pr
         )}
       </div>
 
-      <header className={`listing-header ${isSearch ? 'listing-header-search' : ''}`}>
+      <header className="listing-header">
         <h1 ref={headingRef} tabIndex={-1}>{title}</h1>
-        {isSearch && <SearchForm key={query} initialQuery={query} />}
         {category && category.children.length > 0 && (
           <nav className="subcategory-nav" aria-label={`Subkategori ${category.label}`}>
             {subcategory ? <Link to={categoryPath}>Semua {category.label}</Link>
@@ -127,7 +123,7 @@ function ProductListing({ context, base }: { context: Context; base: readonly Pr
                 {results.length} produk{active.length ? ` dari ${base.length}` : ''}
               </h2>
             </div>
-            {results.length > 0 && <p>Ilustrasi jenis produk</p>}
+            {results.length > 0 && <p>Visual produk berupa ilustrasi representatif.</p>}
           </div>
           {active.length > 0 && (
             <div className="active-filters" role="group" aria-label="Filter aktif">
@@ -143,8 +139,8 @@ function ProductListing({ context, base }: { context: Context; base: readonly Pr
 
           {results.length ? (
             <ul className="product-grid" aria-label="Daftar produk">
-              {results.map((product) => (
-                <li key={product.id}><ProductCard product={product} categoryLabel={groups.get(`${product.category_id}/${product.subcategory_id}`) ?? product.product_type} /></li>
+              {results.map((product, index) => (
+                <li key={product.id}><ProductCard product={product} categoryLabel={subcategoryLabels.get(product.subcategory_id ?? '') ?? product.product_type} eager={index < 4} /></li>
               ))}
             </ul>
           ) : (

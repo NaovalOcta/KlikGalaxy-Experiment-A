@@ -1,6 +1,6 @@
 # KlikGalaxy Experiment A — Homepage Product Discovery UX Redesign
 
-Prototipe frontend akademik untuk membantu pengguna menemukan produk komputer dan perangkat IT dari beranda KlikGalaxy (Galaxy Solusindo). **Eksperimen A menggunakan kondisi PRD-only**. PRD v1.2 menjadi masukan kebutuhan produk, bersama dataset beku, aplikasi starter, dan lingkungan pengerjaan yang sama. Aplikasi ini merupakan hasil eksperimen redesign untuk penelusuran katalog di desktop dan smartphone. Situs KlikGalaxy tetap menjadi objek redesign dan sumber data katalog.
+Prototipe frontend akademik untuk membantu pengguna menemukan produk komputer dan perangkat IT dari beranda KlikGalaxy (Galaxy Solusindo). **Eksperimen A berawal dari kondisi PRD-only** dengan PRD v1.2, dataset beku, dan aplikasi starter. A2 melanjutkan A1 melalui arahan visual **Global Search + Category-first Storefront**, aset sintetis, dan simulasi promosi. Intervensi A2 dicatat pada [laporan A2](docs/a2-evidence/REPORT.md). Situs KlikGalaxy tetap menjadi objek redesign dan sumber data katalog.
 
 ## Masalah dan tujuan redesign
 
@@ -12,12 +12,12 @@ Redesign memprioritaskan Search dan kategori sejak beranda, menjaga konteks pene
 
 | Area | Perilaku yang dapat dicoba |
 | --- | --- |
-| **Beranda** | Mulai dari Search atau dari tiga kategori induk. Kartu kategori menampilkan jumlah produk dan tautan langsung ke subkategori. Keterangan harga simulasi dan status promosi tampil sebagai informasi pendukung. |
-| **Search Results** | Tekan Enter atau tombol **Cari**. Pencarian mengenali nama, model, merek, serta label kategori, subkategori, jenis produk, dan alias dalam katalog. Nama atau model yang cocok persis diprioritaskan. Halaman hasil menampilkan kata kunci, jumlah produk, dan formulir untuk mencari ulang. Jika hasil kosong, tindakan **Ubah kata kunci** mengembalikan fokus ke kolom pencarian. |
+| **Beranda** | Gunakan Search pada header atau pilih salah satu dari tiga kategori bergambar. Beranda menempatkan kategori dan subkategori sebelum kampanye simulasi dan rak Laptop Kerja serta Laptop Gaming. |
+| **Search Results** | Tekan Enter atau tombol **Cari**. Pencarian mengenali nama, model, merek, serta label kategori, subkategori, jenis produk, dan alias dalam katalog. Nama atau model yang cocok persis diprioritaskan. Judul menunjukkan konteks dan header menampilkan kata kunci untuk pencarian ulang. **Ubah kata kunci** pada hasil kosong mengembalikan fokus ke Search global. |
 | **Category Product Listing** | Buka daftar kategori induk atau subkategori. Daftar induk mencakup produk turunannya. Pada daftar subkategori, breadcrumb mengarah ke induk dan navigasi subkategori memungkinkan perpindahan antar kelompok. Tautan kembali mengarah ke bagian kategori di beranda. |
-| **Kartu produk** | Kedua daftar memakai kartu yang sama. Kartu menampilkan nama, label jenis atau subkategori, merek dan model yang tersedia, harga simulasi dalam rupiah, serta ilustrasi generik. |
+| **Kartu produk** | Rak dan kedua jenis daftar memakai kartu yang sama. Kartu menampilkan nama lengkap, subkategori, merek dan model yang tersedia, harga simulasi, serta ilustrasi lokal dengan fallback sesuai subkategori. |
 | **Filter produk** | Pada daftar yang memiliki produk, kombinasikan merek dengan harga minimum dan maksimum. Batas harga bersifat inklusif dan dapat dikosongkan. Filter aktif tercermin di URL melalui `min`, `max`, dan `brand` serta dapat dilepas satu per satu atau sekaligus. Rentang yang keliru memunculkan petunjuk koreksi sambil mempertahankan hasil valid terakhir. Kombinasi valid tanpa kecocokan menyediakan cara memulihkan daftar dalam konteks yang sama. |
-| **Responsivitas dan aksesibilitas** | A1 menampilkan panel filter di sisi daftar pada desktop dan melipatnya pada layar sempit. Filter aktif tetap terlihat ketika panel tertutup. Penerapan filter yang valid menutup panel di smartphone dan memindahkan fokus ke hasil. Kontrol utama mendukung keyboard, indikator fokus terlihat, tautan lompat ke konten, label kontrol, dan pengumuman jumlah hasil. |
+| **Responsivitas dan aksesibilitas** | Panel filter ada di sisi daftar pada desktop dan terlipat pada layar sempit. Filter aktif tetap terlihat ketika panel tertutup. Penerapan filter yang valid menutup panel di smartphone dan memindahkan fokus ke hasil. Kontrol utama mendukung keyboard, indikator fokus terlihat, tautan lompat ke konten, label kontrol, dan pengumuman jumlah hasil. |
 
 ### Alur yang dapat dicoba
 
@@ -27,21 +27,15 @@ Redesign memprioritaskan Search dan kategori sejak beranda, menjaga konteks pene
 | **F-02 — Eksplorasi kategori** untuk menemukan alternatif dalam satu kelompok | Beranda `/` | Pilih **Laptop Gaming** pada kartu **Laptop**. | `/kategori/laptop/laptop-gaming` menampilkan 24 produk dan menyediakan tautan ke kategori induk `/kategori/laptop`. |
 | **F-03 — Penyaringan** untuk membatasi pilihan menurut anggaran dan merek | `/cari?q=laptop` atau `/kategori/laptop` | Buka panel bila terlipat, isi minimum `10000000` dan maksimum `10499000`, pilih **Acer**, lalu klik **Terapkan filter**. | Tersisa satu produk pada masing-masing konteks. Gunakan **Hapus semua filter** untuk memulihkan daftar awal. |
 
-## Pratinjau A1
+## Pratinjau A2
 
-Tangkapan layar A1 menggunakan viewport desktop 1440 × 900 dan smartphone 390 × 844. Contoh di bawah memperlihatkan dua jalur masuk di beranda dan posisi hasil ketika panel filter smartphone tertutup.
-
-| Beranda desktop | Hasil pencarian smartphone |
-| --- | --- |
-| <img src="docs/a1-evidence/a1/beranda-desktop.png" width="560" alt="Beranda A1 di desktop dengan formulir pencarian dan tiga kartu kategori"> | <img src="docs/a1-evidence/a1/pencarian-smartphone.png" width="220" alt="Hasil pencarian laptop di A1 pada smartphone dengan panel filter tertutup dan harga produk pertama terlihat"> |
-
-| Tampilan A1 | Desktop | Smartphone |
+| Tampilan A2 | Desktop 1440 × 900 | Smartphone 390 × 844 |
 | --- | --- | --- |
-| Beranda | [Beranda desktop](docs/a1-evidence/a1/beranda-desktop.png) | [Beranda smartphone](docs/a1-evidence/a1/beranda-smartphone.png) |
-| Hasil pencarian | [Pencarian desktop](docs/a1-evidence/a1/pencarian-desktop.png) | [Pencarian smartphone](docs/a1-evidence/a1/pencarian-smartphone.png) |
-| Daftar kategori | [Laptop Gaming desktop](docs/a1-evidence/a1/kategori-desktop.png) | [Laptop Gaming smartphone](docs/a1-evidence/a1/kategori-smartphone.png) |
+| Beranda | [Viewport awal](docs/a2-evidence/a2/beranda-desktop.png) · [Halaman penuh](docs/a2-evidence/a2/beranda-desktop-penuh.png) | [Viewport awal](docs/a2-evidence/a2/beranda-smartphone.png) · [Halaman penuh](docs/a2-evidence/a2/beranda-smartphone-penuh.png) |
+| Hasil pencarian | [Pencarian laptop](docs/a2-evidence/a2/pencarian-desktop.png) | [Pencarian laptop](docs/a2-evidence/a2/pencarian-smartphone.png) |
+| Daftar kategori | [Laptop Gaming](docs/a2-evidence/a2/kategori-desktop.png) | [Laptop Gaming](docs/a2-evidence/a2/kategori-smartphone.png) |
 
-[Laporan A1](docs/a1-evidence/REPORT.md) menautkan perbandingan A0/A1, keadaan terfilter, dan contoh validasi harga di smartphone.
+[Laporan A2](docs/a2-evidence/REPORT.md) menautkan kondisi hasil kosong, filter aktif, validasi harga, dan perbandingan dengan [bukti historis A0/A1](docs/a1-evidence/REPORT.md).
 
 ## Teknologi
 
@@ -64,12 +58,13 @@ Versi berikut adalah resolusi dari [lockfile](package-lock.json) yang cocok deng
 - [`src/`](src/)
   - `main.tsx` memasang aplikasi dan memuat `index.css`. `App.tsx` mengatur layout bersama dan rute.
   - `HomePage.tsx` memuat beranda. `ListingPage.tsx` memuat hasil pencarian dan daftar kategori melalui satu komponen daftar bersama.
-  - `SearchForm.tsx`, `FilterPanel.tsx`, `ProductCard.tsx`, dan `ProductIllustration.tsx` menyediakan komponen antarmuka yang dapat digunakan ulang.
+  - `SearchForm.tsx`, `FilterPanel.tsx`, `ProductCard.tsx`, dan `Promotions.tsx` menyajikan kontrol dan konten storefront. `storefront.ts` menghubungkan aset, kategori, promosi, dan rak.
   - `catalog.ts` memuat data dan menentukan hasil pencarian atau kategori. `filters.ts` menangani validasi, penyaringan, dan format harga. Pengujian unit berada di `catalog.test.ts` dan `filters.test.ts`.
 - [`shared-data/`](shared-data/) menyimpan data produk, taksonomi, manifest, dan bukti sumber katalog.
-- [`public/`](public/) menyimpan aset statis seperti favicon dan diagram perangkat pada hero A1.
-- [`e2e/`](e2e/) memuat skenario browser di `discovery.e2e.ts`. [`playwright.config.ts`](playwright.config.ts) mengatur browser, viewport, dan server pengujian.
-- [`docs/`](docs/) memuat PRD dan bukti pengerjaan. Folder [`docs/a1-evidence/`](docs/a1-evidence/) berisi laporan serta tangkapan layar A0 dan A1.
+- [`public/assets/`](public/assets/) menyimpan WebP sintetis dan SVG fallback.
+- [`supplemental-data/`](supplemental-data/) menyimpan manifest aset, pemetaan katalog, rak, dan data promosi A2.
+- [`e2e/`](e2e/) memuat skenario browser untuk alur discovery, promosi, rak, dan pemulihan jika gambar gagal dimuat. [Konfigurasi Playwright](playwright.config.ts).
+- [`docs/`](docs/) memuat PRD serta bukti historis dan A2. [Laporan A2](docs/a2-evidence/REPORT.md).
 
 Browser memuat JSON produk dan taksonomi melalui bundel frontend. `catalog.ts` menentukan daftar dasar dari kata kunci atau kategori. Komponen daftar menerapkan filter URL pada daftar dasar, lalu merender jumlah hasil, kartu, atau tindakan pemulihan. Alur ini berjalan di sisi klien.
 
@@ -77,11 +72,9 @@ Browser memuat JSON produk dan taksonomi melalui bundel frontend. `catalog.ts` m
 
 Gunakan **Node.js 24.x dan npm**, kombinasi yang cocok dengan dependensi terkunci. Audit dilakukan pada Node.js 24.20.0 dan npm 11.6.4. Playwright memerlukan Chromium untuk E2E. Untuk menjalankan aplikasi, gunakan browser yang biasa dipakai.
 
-Pada GitHub, cabang default `main` memuat starter. Cabang `development` memuat implementasi A1 seperti pada tangkapan layar. Perintah berikut mengambil cabang `development`.
+Dokumentasi checkpoint v0.2.1 mencatat starter di `main` dan implementasi A1 di `development`. Bukti A2 dibuat dari checkout lokal. Jalankan perintah npm berikut di checkout yang memuat A2.
 
 ```bash
-git clone --branch development https://github.com/NaovalOcta/KlikGalaxy-Experiment-A.git
-cd KlikGalaxy-Experiment-A
 npm ci
 npm run dev
 ```
@@ -102,9 +95,10 @@ Vite menulis hasil build ke `dist/`. Gunakan URL preview yang ditampilkan di ter
 | `npm run dev` | Menjalankan server pengembangan. |
 | `npm run typecheck` | Memeriksa tipe TypeScript untuk aplikasi dan konfigurasi. |
 | `npm run lint` | Memeriksa kode TypeScript dan TSX dengan ESLint. |
-| `npm test` | Menjalankan unit test, termasuk relevansi pencarian, integritas katalog, rentang harga, dan kombinasi filter. |
+| `npm test` | Menjalankan unit test pencarian, filter, integritas katalog, dan manifest aset. |
+| `npm test -- src/storefront.test.ts` | Memeriksa checksum, berkas aset, pemetaan produk, tujuan promosi, dan keanggotaan rak. |
 | `npx playwright install chromium` | Memasang browser Chromium bawaan Playwright. |
-| `npm run test:e2e` | Menjalankan F-01–F-03 pada proyek desktop 1440 × 900 dan smartphone emulasi 390 × 844. |
+| `npm run test:e2e` | Menjalankan F-01–F-03, hierarki A2, dan gambar fallback pada desktop 1440 × 900 dan smartphone emulasi 390 × 844. |
 | `npm run build` | Memeriksa tipe dan membuat bundel produksi lokal. |
 | `npm run preview` | Menyajikan hasil build untuk ditinjau secara lokal. |
 
@@ -141,13 +135,13 @@ Dataset **1.0.0** memuat **100 produk dengan ID unik, 31 merek, 3 kategori induk
 | [`dataset-manifest.json`](shared-data/dataset-manifest.json) | Versi, distribusi, cakupan verifikasi, status beku, dan checksum tiga berkas data. |
 | [`data-provenance.csv`](shared-data/data-provenance.csv) | Jejak sumber dan status verifikasi per produk. |
 
-Identitas produk bersumber dari situs KlikGalaxy dan harga ditampilkan sebagai simulasi. Katalog tidak terhubung ke inventaris aktual. Manifest mencatat 100 referensi gambar serta nol aset foto yang dapat digunakan kembali. Kartu A1 memakai ilustrasi generik berdasarkan jenis produk. Model ditampilkan jika tersedia dalam dataset.
+Identitas dan nama lengkap produk mengikuti snapshot KlikGalaxy. Harga ditampilkan sebagai simulasi. Manifest dataset mencatat 100 referensi gambar dan nol aset foto yang dapat digunakan kembali. A2 menyediakan ilustrasi sintetis berlandaskan konteks katalog dan skema SVG untuk fallback. Kartu menandai visual sebagai ilustrasi produk. [Provenance dan inventaris visual A2](docs/a2-evidence/asset-report.md).
 
 ## Cakupan dan batas evaluasi
 
 Cakupan prototipe meliputi beranda, hasil pencarian, daftar kategori, dan penyaringan pada web desktop serta smartphone. Di luar cakupan PRD terdapat redesign keranjang, redesign menyeluruh halaman detail produk, checkout dan pembayaran, autentikasi dan akun, backend atau API produksi, administrasi serta inventaris katalog, wishlist, fitur sorting atau rekomendasi baru, dan aplikasi mobile terpisah.
 
-Bukti A1 berasal dari pemeriksaan teknis dan visual berbasis Chromium di Edge dengan emulasi smartphone. Safari, Firefox, perangkat fisik, serta pembaca layar aktual berada di luar pengujian yang tercatat. Keberhasilan tugas, durasi, dan persepsi kemudahan masih perlu diukur lewat pengujian peserta.
+Bukti A2 berasal dari Chromium headless, termasuk emulasi smartphone dan viewport tablet. Kesetiaan terhadap mockup visual tidak dapat diperiksa karena lampiran yang tersedia hanya memuat arahan tertulis. Pengujian Safari, Firefox, perangkat fisik, pembaca layar aktual, dan peserta belum dilakukan. Ukur keberhasilan tugas, durasi, dan persepsi kemudahan melalui pengujian peserta.
 
 ## Milestone dan status versi
 
@@ -155,16 +149,18 @@ Bukti A1 berasal dari pemeriksaan teknis dan visual berbasis Chromium di Edge de
 | --- | --- | --- |
 | **A0 — Implementasi awal sekali jalan** | Baseline fungsional yang dihasilkan dari masukan Eksperimen A. | Menghadirkan Search, navigasi kategori dan subkategori, kartu produk, filter harga dan merek, pemulihan hasil kosong, serta pengujian awal. |
 | **A1 — Iterasi UI/UX terkontrol** | Penyempurnaan implementasi A0 dengan katalog dan skenario penelusuran yang sama. | Menata ulang hero dan kategori, memperjelas hierarki kartu serta harga, memperkenalkan lima ilustrasi generik, merapatkan daftar, dan melipat panel filter smartphone sambil mempertahankan status filter. |
+| **A2 — Global Search + Category-first Storefront** | Iterasi dari A1 dengan komposisi visual yang disetujui dan aset sintetis. | Memindahkan Search ke header, mengutamakan kategori bergambar, menambahkan kampanye simulasi dan rak, serta menyatukan tampilan kartu di seluruh katalog. |
 
 | Identitas | Status |
 | --- | --- |
-| Versi pengembangan internal saat ini | **0.2.1**, checkpoint dokumentasi dan pemeliharaan. |
-| Milestone fungsional terbaru | **A1**, pada **0.2.0** sebagai versi pengembangan frontend substansial terbaru. |
+| Versi pengembangan internal saat ini | **0.3.0**, checkpoint lokal A2. |
+| Milestone fungsional terbaru | **A2**. Checkpoint dokumentasi sebelumnya **0.2.1**, dengan implementasi A1 **0.2.0**. |
 | Versi PRD | **1.2**. |
 | Versi dataset beku | **1.0.0**. |
 | Rilis publik | Belum terkonfirmasi. |
 | Tag Git | Belum terkonfirmasi. |
-| Metadata paket npm | **0.0.0** di `package.json` dan metadata akar `package-lock.json`. |
+| Paket aset A2 | **1.0.0**. |
+| Metadata paket npm | **0.3.0** di `package.json` dan kedua bidang versi akar `package-lock.json`. |
 
 | Versi pengembangan | Checkpoint |
 | --- | --- |
@@ -172,6 +168,7 @@ Bukti A1 berasal dari pemeriksaan teknis dan visual berbasis Chromium di Edge de
 | [v0.1.0](CHANGELOG.md#v0-1-0) | Implementasi awal A0. |
 | [v0.2.0](CHANGELOG.md#v0-2-0) | Penyempurnaan UI/UX A1. |
 | [v0.2.1](CHANGELOG.md#v0-2-1) | Dokumentasi dan pemeliharaan. |
+| [v0.3.0](CHANGELOG.md#v0-3-0) | Storefront A2 dan aset katalog representatif. |
 
 Versi pengembangan ditetapkan pada checkpoint internal yang telah selesai. Penomorannya terinspirasi SemVer dan dapat digunakan sebelum publikasi, deployment, atau pemberian tag. Aturan MAJOR, MINOR, PATCH, dan penggunaan **Unreleased** tercantum di [kebijakan versi pengembangan](CHANGELOG.md#kebijakan-versi-pengembangan).
 
@@ -179,6 +176,7 @@ Versi pengembangan ditetapkan pada checkpoint internal yang telah selesai. Penom
 
 - [PRD v1.2](docs/PRD.md) memuat dasar riset, kebutuhan, ruang lingkup, dan Acceptance Criteria.
 - [Laporan A1 dan galeri A0/A1](docs/a1-evidence/REPORT.md) memuat checkpoint, hasil verifikasi, dan batas evaluasi.
+- [Laporan A2](docs/a2-evidence/REPORT.md), [matriks ketertelusuran](docs/a2-evidence/traceability-matrix.md), dan [manifest aset](supplemental-data/asset-manifest.json).
 - [Manifest dataset](shared-data/dataset-manifest.json) dan [provenance](shared-data/data-provenance.csv) mendokumentasikan isi dan asal katalog.
 - [CHANGELOG](CHANGELOG.md) memuat riwayat perubahan dan kebijakan versi aplikasi.
 

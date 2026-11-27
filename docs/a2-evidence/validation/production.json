@@ -1,0 +1,103 @@
+{
+  "browser": "159.0.8154.6",
+  "renderedCatalogCards": 100,
+  "results": [
+    {
+      "path": "laptop/laptop-kerja",
+      "decoded": 27,
+      "distinctImages": [
+        "/assets/products/work-compact.webp",
+        "/assets/products/work-full.webp",
+        "/assets/products/work-slim.webp"
+      ]
+    },
+    {
+      "path": "laptop/laptop-gaming",
+      "decoded": 24,
+      "distinctImages": [
+        "/assets/products/gaming-standard.webp",
+        "/assets/products/gaming-large.webp",
+        "/assets/fallback/laptop-gaming.svg"
+      ]
+    },
+    {
+      "path": "komponen-pc/ssd",
+      "decoded": 26,
+      "distinctImages": [
+        "/assets/products/ssd-m2.webp",
+        "/assets/products/ssd-sata.webp",
+        "/assets/fallback/ssd.svg"
+      ]
+    },
+    {
+      "path": "aksesori/kabel-daya",
+      "decoded": 20,
+      "distinctImages": [
+        "/assets/products/cable-c-c.webp",
+        "/assets/products/cable-ac.webp",
+        "/assets/products/cable-neutral.webp",
+        "/assets/products/cable-a-c.webp"
+      ]
+    },
+    {
+      "path": "aksesori/dudukan-laptop",
+      "decoded": 3,
+      "distinctImages": [
+        "/assets/products/stand-arm.webp",
+        "/assets/fallback/dudukan-laptop.svg",
+        "/assets/products/stand-folding.webp"
+      ]
+    }
+  ],
+  "contrast": [
+    {
+      "label": "Tautan header",
+      "fg": "rgb(255, 255, 255)",
+      "bg": "rgb(16, 30, 54)",
+      "ratio": 16.65
+    },
+    {
+      "label": "Tombol Cari",
+      "fg": "rgb(16, 29, 50)",
+      "bg": "rgb(255, 206, 86)",
+      "ratio": 11.43
+    },
+    {
+      "label": "Placeholder Search",
+      "fg": "rgb(78, 92, 112)",
+      "bg": "rgb(255, 255, 255)",
+      "ratio": 6.8
+    },
+    {
+      "label": "Teks pendukung",
+      "fg": "rgb(78, 92, 112)",
+      "bg": "rgb(245, 247, 250)",
+      "ratio": 6.33
+    },
+    {
+      "label": "Tautan footer",
+      "fg": "rgb(210, 222, 242)",
+      "bg": "rgb(16, 30, 54)",
+      "ratio": 12.27
+    },
+    {
+      "label": "Harga kartu",
+      "fg": "rgb(18, 52, 129)",
+      "bg": "rgb(255, 255, 255)",
+      "ratio": 11.45
+    },
+    {
+      "label": "Label ilustrasi",
+      "fg": "rgb(16, 29, 50)",
+      "bg": "rgb(243, 246, 251)",
+      "ratio": 15.59
+    },
+    {
+      "label": "Tombol Terapkan filter",
+      "fg": "rgb(255, 255, 255)",
+      "bg": "rgb(23, 70, 168)",
+      "ratio": 8.47
+    }
+  ],
+  "errors": []
+}

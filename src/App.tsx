@@ -4,12 +4,13 @@ import { createBrowserRouter, Link, Navigate, Outlet, useLocation } from 'react-
 import { RouterProvider } from 'react-router/dom'
 import { HomePage } from './HomePage'
 import { CategoryPage, SearchPage } from './ListingPage'
+import { SearchForm } from './SearchForm'
 
 function Layout() {
   const { pathname, hash, search } = useLocation()
   const onHome = pathname === '/'
   const onCategory = pathname.startsWith('/kategori/') || (onHome && hash === '#kategori')
-  const query = pathname === '/cari' ? new URLSearchParams(search).get('q') : null
+  const query = pathname === '/cari' ? new URLSearchParams(search).get('q')?.trim() ?? '' : null
 
   useLayoutEffect(() => {
     if (!hash) {
@@ -30,8 +31,9 @@ function Layout() {
         <div className="shell header-inner">
           <Link to="/" className="wordmark" aria-label="KlikGalaxy, beranda">
             <span className="brand-icon"><Zap aria-hidden="true" size={21} fill="currentColor" /></span>
-            <span>Klik<span>Galaxy</span><small>Galaxy Solusindo</small></span>
+            <span>Klik<span>Galaxy</span><small>Katalog komputer & IT</small></span>
           </Link>
+          <SearchForm key={`${pathname}:${query ?? ''}`} initialQuery={query ?? ''} />
           <nav aria-label="Navigasi utama" className="main-nav">
             <Link to="/" aria-current={onHome && !hash ? 'page' : undefined}>Beranda</Link>
             <Link to="/#kategori" aria-current={onCategory ? 'location' : undefined}>Kategori</Link>
@@ -41,8 +43,22 @@ function Layout() {
       <Outlet />
       <footer className="site-footer">
         <div className="shell footer-inner">
-          <span className="footer-brand">KlikGalaxy</span>
-          <span>Galaxy Solusindo · Katalog simulasi</span>
+          <div>
+            <p className="footer-brand">Klik<span>Galaxy</span></p>
+            <p>Katalog komputer & IT untuk prototipe akademik.</p>
+          </div>
+          <div>
+            <p className="footer-title">Jelajahi katalog</p>
+            <nav aria-label="Navigasi kaki halaman">
+              <Link to="/">Beranda KlikGalaxy</Link>
+              <Link to="/#kategori">Semua kategori</Link>
+            </nav>
+          </div>
+          <div>
+            <p className="footer-title">Tentang prototipe</p>
+            <p>Harga dan promosi adalah simulasi. Gambar produk merupakan ilustrasi representatif.</p>
+            <a href="https://klikgalaxy.com/">Situs Galaxy Solusindo</a>
+          </div>
         </div>
       </footer>
     </>

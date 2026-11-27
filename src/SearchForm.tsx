@@ -22,7 +22,7 @@ export function SearchForm({ initialQuery = '' }: { initialQuery?: string }) {
 
   return (
     <form role="search" onSubmit={submit} className="search-form">
-      <label htmlFor="kata-kunci" className="search-label">Cari produk</label>
+      <label htmlFor="kata-kunci" className="sr-only">Cari produk</label>
       <div className="search-input-row">
         <Search size={21} aria-hidden="true" className="search-field-icon" />
         <input

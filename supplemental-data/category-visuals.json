@@ -1,0 +1,40 @@
+[
+  {
+    "category_id": "laptop",
+    "asset_id": "category-laptop",
+    "subcategories": [
+      {
+        "subcategory_id": "laptop-kerja",
+        "fallback_asset_id": "fallback-laptop-kerja"
+      },
+      {
+        "subcategory_id": "laptop-gaming",
+        "fallback_asset_id": "fallback-laptop-gaming"
+      }
+    ]
+  },
+  {
+    "category_id": "komponen-pc",
+    "asset_id": "category-komponen-pc",
+    "subcategories": [
+      {
+        "subcategory_id": "ssd",
+        "fallback_asset_id": "fallback-ssd"
+      }
+    ]
+  },
+  {
+    "category_id": "aksesori",
+    "asset_id": "category-aksesori",
+    "subcategories": [
+      {
+        "subcategory_id": "kabel-daya",
+        "fallback_asset_id": "fallback-kabel-daya"
+      },
+      {
+        "subcategory_id": "dudukan-laptop",
+        "fallback_asset_id": "fallback-dudukan-laptop"
+      }
+    ]
+  }
+]

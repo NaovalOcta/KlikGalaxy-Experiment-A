@@ -4,7 +4,35 @@ Riwayat perubahan KlikGalaxy Experiment A dikelompokkan menurut checkpoint penge
 
 ## [Unreleased]
 
-Bagian ini menampung perubahan yang belum masuk checkpoint pengembangan internal. Belum ada perubahan tambahan yang dicatat setelah v0.2.1.
+Bagian ini menampung perubahan setelah checkpoint pengembangan internal terakhir.
+
+<a id="v0-3-0"></a>
+
+## [v0.3.0] - 2026-11-27
+
+**A2 · Global Search + Category-first Storefront.** Checkpoint pengembangan lokal. A2 menggunakan arahan Alternative 2, aset sintetis, dan materi kampanye simulasi sebagai intervensi tambahan terhadap baseline A1. PRD v1.2 dan dataset beku v1.0.0 tetap menjadi rujukan produk.
+
+### Ditambahkan
+
+- Menyimpan 13 ilustrasi raster produk, tiga ilustrasi kategori, lima karya promosi, dan lima SVG fallback lokal. Manifest merekam asal, metode, dimensi, ukuran dan SHA-256. Pemetaan visual mencakup semua 100 ID katalog.
+- Menambahkan lima kampanye eksplorasi yang diberi label simulasi. Tiga komposisi ditampilkan langsung dan dua dapat dibuka melalui **Inspirasi lainnya**. Seluruh CTA membuka daftar kategori yang sudah tersedia.
+- Menambahkan rak Laptop Kerja dan Laptop Gaming berisi empat produk per rak. Kurasi menggunakan keanggotaan taksonomi, gambar yang tersedia, variasi merek, dan urutan dataset.
+- Menambahkan pengujian struktur storefront dan fallback di Playwright serta pengujian checksum, pemetaan, rute promosi, dan rak di Vitest. Menyimpan bukti visual dan matriks PRD/A2. [Laporan A2](docs/a2-evidence/REPORT.md).
+
+### Diubah
+
+- Memindahkan Search dari hero beranda dan area judul Search Results ke header bersama. Search mengisi ulang kueri dari URL dan dapat dipakai langsung dalam ketiga jenis halaman.
+- Mengganti ikon kategori dengan komposisi perangkat yang sesuai dengan masing-masing kelompok. Kartu menayangkan jumlah katalog yang dihitung dari data dan menyediakan tautan anak di bawah identitas kategori.
+- Menyamakan kartu di beranda, Search Results, dan Category Product Listing. Nama produk lengkap, metadata, dan harga beku tetap tersedia. Label ilustrasi menyertai gambar lokal.
+- Memadatkan judul daftar, memakai grid empat kolom saat ruang memadai, dan menjaga kartu hasil horizontal di smartphone. Daftar tetap memakai panel filter desktop dan filter lipat pada lebar 700 piksel ke bawah.
+- Memuat gambar kategori serta kampanye utama sejak awal dan menunda gambar daftar di luar bagian awal. Menyediakan dimensi intrinsik gambar dan reaksi terbatas untuk kegagalan pemuatan.
+- Menambah konteks akademik, tautan navigasi, serta keterangan harga, ilustrasi, dan promosi pada bagian pendukung dan footer.
+- Menyinkronkan versi aplikasi lokal pada manifest npm dan bagian akar lockfile, dengan resolusi dependensi yang sama.
+
+### Diperbaiki
+
+- Memusatkan tindakan **Ubah kata kunci** pada satu formulir pencarian. Menjaga fokus keyboard, status filter aktif, konteks daftar, serta pemulihan ketika hasil atau kata kunci tidak menemukan produk.
+- Mengganti petunjuk input harga maksimum yang terpotong pada tablet dengan teks singkat. Validasi rentang dan batas harga inklusif tetap berlaku.
 
 <a name="v0-2-1"></a>
 
@@ -111,4 +139,4 @@ KlikGalaxy memakai `MAJOR.MINOR.PATCH` sebagai kebijakan versi internal yang ter
 
 Checkpoint yang selesai dapat diberi versi secara retrospektif sebelum publikasi, deployment, atau pemberian tag. A0 dan A1 tetap mengidentifikasi milestone eksperimen. Tahap A1-0 hingga A1-5 tercakup dalam v0.2.0. **Unreleased** hanya menampung perubahan yang belum masuk checkpoint internal.
 
-Versi internal saat ini **0.2.1**. Metadata npm di [`package.json`](package.json) dan akar [`package-lock.json`](package-lock.json) masih **0.0.0**. PRD berada pada versi **1.2** dan dataset beku pada versi **1.0.0**. Status rilis publik dan tag Git belum terkonfirmasi. [Ringkasan status versi di README](README.md#milestone-dan-status-versi).
+Versi internal saat ini **0.3.0** untuk checkpoint lokal A2, tersinkron pada [`package.json`](package.json) dan akar [`package-lock.json`](package-lock.json). PRD berada pada versi **1.2**, dataset beku **1.0.0**, dan paket aset A2 **1.0.0**. Referensi publikasi GitHub, rilis, dan tag A2 belum tersedia. [Ringkasan status versi di README](README.md#milestone-dan-status-versi).

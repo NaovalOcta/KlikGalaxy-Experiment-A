@@ -1,0 +1,786 @@
+{
+  "browser": "159.0.8154.6",
+  "metrics": [
+    {
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 900,
+      "view": "beranda",
+      "scrollWidth": 1440,
+      "windowWidth": 1440,
+      "search": {
+        "top": 16,
+        "bottom": 68,
+        "width": 886,
+        "height": 52
+      },
+      "firstName": null,
+      "firstPrice": null,
+      "firstCategory": {
+        "top": 199,
+        "bottom": 315,
+        "width": 414,
+        "height": 116
+      },
+      "lastSubcategory": {
+        "top": 315,
+        "bottom": 369,
+        "width": 414,
+        "height": 54
+      },
+      "campaign": {
+        "top": 454,
+        "bottom": 753,
+        "width": 1280,
+        "height": 300
+      },
+      "filterToggleVisible": false,
+      "failedImages": []
+    },
+    {
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 900,
+      "view": "pencarian",
+      "scrollWidth": 1440,
+      "windowWidth": 1440,
+      "search": {
+        "top": 16,
+        "bottom": 68,
+        "width": 886,
+        "height": 52
+      },
+      "firstName": {
+        "top": 554,
+        "bottom": 614,
+        "width": 214,
+        "height": 60
+      },
+      "firstPrice": {
+        "top": 676,
+        "bottom": 706,
+        "width": 214,
+        "height": 30
+      },
+      "firstCategory": null,
+      "lastSubcategory": null,
+      "campaign": null,
+      "filterToggleVisible": false,
+      "failedImages": []
+    },
+    {
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 900,
+      "view": "kategori",
+      "scrollWidth": 1440,
+      "windowWidth": 1440,
+      "search": {
+        "top": 16,
+        "bottom": 68,
+        "width": 886,
+        "height": 52
+      },
+      "firstName": {
+        "top": 554,
+        "bottom": 594,
+        "width": 214,
+        "height": 40
+      },
+      "firstPrice": {
+        "top": 636,
+        "bottom": 666,
+        "width": 214,
+        "height": 30
+      },
+      "firstCategory": null,
+      "lastSubcategory": null,
+      "campaign": null,
+      "filterToggleVisible": false,
+      "failedImages": []
+    },
+    {
+      "viewport": "smartphone",
+      "width": 390,
+      "height": 844,
+      "view": "beranda",
+      "scrollWidth": 390,
+      "windowWidth": 390,
+      "search": {
+        "top": 54,
+        "bottom": 106,
+        "width": 362,
+        "height": 52
+      },
+      "firstName": null,
+      "firstPrice": null,
+      "firstCategory": {
+        "top": 249,
+        "bottom": 324,
+        "width": 360,
+        "height": 75
+      },
+      "lastSubcategory": {
+        "top": 586,
+        "bottom": 630,
+        "width": 360,
+        "height": 44
+      },
+      "campaign": {
+        "top": 728,
+        "bottom": 1174,
+        "width": 362,
+        "height": 446
+      },
+      "filterToggleVisible": false,
+      "failedImages": []
+    },
+    {
+      "viewport": "smartphone",
+      "width": 390,
+      "height": 844,
+      "view": "pencarian",
+      "scrollWidth": 390,
+      "windowWidth": 390,
+      "search": {
+        "top": 54,
+        "bottom": 106,
+        "width": 362,
+        "height": 52
+      },
+      "firstName": {
+        "top": 391,
+        "bottom": 446,
+        "width": 227,
+        "height": 56
+      },
+      "firstPrice": {
+        "top": 489,
+        "bottom": 513,
+        "width": 227,
+        "height": 24
+      },
+      "firstCategory": null,
+      "lastSubcategory": null,
+      "campaign": null,
+      "filterToggleVisible": true,
+      "failedImages": []
+    },
+    {
+      "viewport": "smartphone",
+      "width": 390,
+      "height": 844,
+      "view": "kategori",
+      "scrollWidth": 390,
+      "windowWidth": 390,
+      "search": {
+        "top": 54,
+        "bottom": 106,
+        "width": 362,
+        "height": 52
+      },
+      "firstName": {
+        "top": 488,
+        "bottom": 506,
+        "width": 227,
+        "height": 19
+      },
+      "firstPrice": {
+        "top": 548,
+        "bottom": 572,
+        "width": 227,
+        "height": 24
+      },
+      "firstCategory": null,
+      "lastSubcategory": null,
+      "campaign": null,
+      "filterToggleVisible": true,
+      "failedImages": []
+    },
+    {
+      "viewport": "tablet",
+      "width": 768,
+      "height": 1024,
+      "view": "beranda",
+      "scrollWidth": 768,
+      "windowWidth": 768,
+      "search": {
+        "top": 16,
+        "bottom": 68,
+        "width": 391,
+        "height": 52
+      },
+      "firstName": null,
+      "firstPrice": null,
+      "firstCategory": {
+        "top": 186,
+        "bottom": 280,
+        "width": 234,
+        "height": 94
+      },
+      "lastSubcategory": {
+        "top": 280,
+        "bottom": 379,
+        "width": 234,
+        "height": 99
+      },
+      "campaign": {
+        "top": 457,
+        "bottom": 776,
+        "width": 728,
+        "height": 319
+      },
+      "filterToggleVisible": false,
+      "failedImages": []
+    },
+    {
+      "viewport": "tablet",
+      "width": 768,
+      "height": 1024,
+      "view": "pencarian",
+      "scrollWidth": 768,
+      "windowWidth": 768,
+      "search": {
+        "top": 16,
+        "bottom": 68,
+        "width": 391,
+        "height": 52
+      },
+      "firstName": {
+        "top": 530,
+        "bottom": 589,
+        "width": 207,
+        "height": 60
+      },
+      "firstPrice": {
+        "top": 632,
+        "bottom": 656,
+        "width": 207,
+        "height": 24
+      },
+      "firstCategory": null,
+      "lastSubcategory": null,
+      "campaign": null,
+      "filterToggleVisible": false,
+      "failedImages": []
+    },
+    {
+      "viewport": "tablet",
+      "width": 768,
+      "height": 1024,
+      "view": "kategori",
+      "scrollWidth": 768,
+      "windowWidth": 768,
+      "search": {
+        "top": 16,
+        "bottom": 68,
+        "width": 391,
+        "height": 52
+      },
+      "firstName": {
+        "top": 540,
+        "bottom": 580,
+        "width": 207,
+        "height": 40
+      },
+      "firstPrice": {
+        "top": 622,
+        "bottom": 646,
+        "width": 207,
+        "height": 24
+      },
+      "firstCategory": null,
+      "lastSubcategory": null,
+      "campaign": null,
+      "filterToggleVisible": false,
+      "failedImages": []
+    },
+    {
+      "viewport": "compact",
+      "width": 360,
+      "height": 800,
+      "view": "beranda",
+      "scrollWidth": 360,
+      "windowWidth": 360,
+      "search": {
+        "top": 54,
+        "bottom": 106,
+        "width": 332,
+        "height": 52
+      },
+      "firstName": null,
+      "firstPrice": null,
+      "firstCategory": {
+        "top": 270,
+        "bottom": 345,
+        "width": 330,
+        "height": 75
+      },
+      "lastSubcategory": {
+        "top": 607,
+        "bottom": 651,
+        "width": 330,
+        "height": 44
+      },
+      "campaign": {
+        "top": 749,
+        "bottom": 1211,
+        "width": 332,
+        "height": 462
+      },
+      "filterToggleVisible": false,
+      "failedImages": []
+    },
+    {
+      "viewport": "compact",
+      "width": 360,
+      "height": 800,
+      "view": "pencarian",
+      "scrollWidth": 360,
+      "windowWidth": 360,
+      "search": {
+        "top": 54,
+        "bottom": 106,
+        "width": 332,
+        "height": 52
+      },
+      "firstName": {
+        "top": 414,
+        "bottom": 469,
+        "width": 206,
+        "height": 56
+      },
+      "firstPrice": {
+        "top": 512,
+        "bottom": 536,
+        "width": 206,
+        "height": 24
+      },
+      "firstCategory": null,
+      "lastSubcategory": null,
+      "campaign": null,
+      "filterToggleVisible": true,
+      "failedImages": []
+    },
+    {
+      "viewport": "compact",
+      "width": 360,
+      "height": 800,
+      "view": "kategori",
+      "scrollWidth": 360,
+      "windowWidth": 360,
+      "search": {
+        "top": 54,
+        "bottom": 106,
+        "width": 332,
+        "height": 52
+      },
+      "firstName": {
+        "top": 511,
+        "bottom": 548,
+        "width": 206,
+        "height": 37
+      },
+      "firstPrice": {
+        "top": 590,
+        "bottom": 614,
+        "width": 206,
+        "height": 24
+      },
+      "firstCategory": null,
+      "lastSubcategory": null,
+      "campaign": null,
+      "filterToggleVisible": true,
+      "failedImages": []
+    },
+    {
+      "viewport": "intermediate",
+      "width": 1024,
+      "height": 768,
+      "view": "beranda",
+      "scrollWidth": 1024,
+      "windowWidth": 1024,
+      "search": {
+        "top": 16,
+        "bottom": 68,
+        "width": 583,
+        "height": 52
+      },
+      "firstName": null,
+      "firstPrice": null,
+      "firstCategory": {
+        "top": 186,
+        "bottom": 302,
+        "width": 305,
+        "height": 116
+      },
+      "lastSubcategory": {
+        "top": 302,
+        "bottom": 356,
+        "width": 305,
+        "height": 54
+      },
+      "campaign": {
+        "top": 435,
+        "bottom": 728,
+        "width": 952,
+        "height": 293
+      },
+      "filterToggleVisible": false,
+      "failedImages": []
+    },
+    {
+      "viewport": "intermediate",
+      "width": 1024,
+      "height": 768,
+      "view": "pencarian",
+      "scrollWidth": 1024,
+      "windowWidth": 1024,
+      "search": {
+        "top": 16,
+        "bottom": 68,
+        "width": 583,
+        "height": 52
+      },
+      "firstName": {
+        "top": 515,
+        "bottom": 595,
+        "width": 189,
+        "height": 80
+      },
+      "firstPrice": {
+        "top": 637,
+        "bottom": 661,
+        "width": 189,
+        "height": 24
+      },
+      "firstCategory": null,
+      "lastSubcategory": null,
+      "campaign": null,
+      "filterToggleVisible": false,
+      "failedImages": []
+    },
+    {
+      "viewport": "intermediate",
+      "width": 1024,
+      "height": 768,
+      "view": "kategori",
+      "scrollWidth": 1024,
+      "windowWidth": 1024,
+      "search": {
+        "top": 16,
+        "bottom": 68,
+        "width": 583,
+        "height": 52
+      },
+      "firstName": {
+        "top": 522,
+        "bottom": 562,
+        "width": 189,
+        "height": 40
+      },
+      "firstPrice": {
+        "top": 604,
+        "bottom": 628,
+        "width": 189,
+        "height": 24
+      },
+      "firstCategory": null,
+      "lastSubcategory": null,
+      "campaign": null,
+      "filterToggleVisible": false,
+      "failedImages": []
+    },
+    {
+      "viewport": "wide",
+      "width": 1920,
+      "height": 1080,
+      "view": "beranda",
+      "scrollWidth": 1920,
+      "windowWidth": 1920,
+      "search": {
+        "top": 16,
+        "bottom": 68,
+        "width": 877,
+        "height": 52
+      },
+      "firstName": null,
+      "firstPrice": null,
+      "firstCategory": {
+        "top": 199,
+        "bottom": 315,
+        "width": 414,
+        "height": 116
+      },
+      "lastSubcategory": {
+        "top": 315,
+        "bottom": 369,
+        "width": 414,
+        "height": 54
+      },
+      "campaign": {
+        "top": 456,
+        "bottom": 759,
+        "width": 1280,
+        "height": 303
+      },
+      "filterToggleVisible": false,
+      "failedImages": []
+    },
+    {
+      "viewport": "wide",
+      "width": 1920,
+      "height": 1080,
+      "view": "pencarian",
+      "scrollWidth": 1920,
+      "windowWidth": 1920,
+      "search": {
+        "top": 16,
+        "bottom": 68,
+        "width": 877,
+        "height": 52
+      },
+      "firstName": {
+        "top": 555,
+        "bottom": 615,
+        "width": 214,
+        "height": 60
+      },
+      "firstPrice": {
+        "top": 677,
+        "bottom": 707,
+        "width": 214,
+        "height": 30
+      },
+      "firstCategory": null,
+      "lastSubcategory": null,
+      "campaign": null,
+      "filterToggleVisible": false,
+      "failedImages": []
+    },
+    {
+      "viewport": "wide",
+      "width": 1920,
+      "height": 1080,
+      "view": "kategori",
+      "scrollWidth": 1920,
+      "windowWidth": 1920,
+      "search": {
+        "top": 16,
+        "bottom": 68,
+        "width": 877,
+        "height": 52
+      },
+      "firstName": {
+        "top": 555,
+        "bottom": 595,
+        "width": 214,
+        "height": 40
+      },
+      "firstPrice": {
+        "top": 637,
+        "bottom": 667,
+        "width": 214,
+        "height": 30
+      },
+      "firstCategory": null,
+      "lastSubcategory": null,
+      "campaign": null,
+      "filterToggleVisible": false,
+      "failedImages": []
+    }
+  ],
+  "imageResults": [
+    {
+      "asset": "work-compact",
+      "width": 720,
+      "height": 720,
+      "dimensionsMatch": true
+    },
+    {
+      "asset": "work-full",
+      "width": 624,
+      "height": 624,
+      "dimensionsMatch": true
+    },
+    {
+      "asset": "work-slim",
+      "width": 624,
+      "height": 624,
+      "dimensionsMatch": true
+    },
+    {
+      "asset": "gaming-standard",
+      "width": 624,
+      "height": 624,
+      "dimensionsMatch": true
+    },
+    {
+      "asset": "gaming-large",
+      "width": 624,
+      "height": 624,
+      "dimensionsMatch": true
+    },
+    {
+      "asset": "ssd-m2",
+      "width": 624,
+      "height": 624,
+      "dimensionsMatch": true
+    },
+    {
+      "asset": "ssd-sata",
+      "width": 624,
+      "height": 624,
+      "dimensionsMatch": true
+    },
+    {
+      "asset": "cable-neutral",
+      "width": 624,
+      "height": 624,
+      "dimensionsMatch": true
+    },
+    {
+      "asset": "cable-c-c",
+      "width": 624,
+      "height": 624,
+      "dimensionsMatch": true
+    },
+    {
+      "asset": "cable-a-c",
+      "width": 624,
+      "height": 624,
+      "dimensionsMatch": true
+    },
+    {
+      "asset": "cable-ac",
+      "width": 624,
+      "height": 624,
+      "dimensionsMatch": true
+    },
+    {
+      "asset": "stand-folding",
+      "width": 624,
+      "height": 624,
+      "dimensionsMatch": true
+    },
+    {
+      "asset": "stand-arm",
+      "width": 593,
+      "height": 521,
+      "dimensionsMatch": true
+    },
+    {
+      "asset": "fallback-laptop-kerja",
+      "width": 320,
+      "height": 208,
+      "dimensionsMatch": true
+    },
+    {
+      "asset": "fallback-laptop-gaming",
+      "width": 320,
+      "height": 208,
+      "dimensionsMatch": true
+    },
+    {
+      "asset": "fallback-ssd",
+      "width": 320,
+      "height": 208,
+      "dimensionsMatch": true
+    },
+    {
+      "asset": "fallback-kabel-daya",
+      "width": 320,
+      "height": 208,
+      "dimensionsMatch": true
+    },
+    {
+      "asset": "fallback-dudukan-laptop",
+      "width": 320,
+      "height": 208,
+      "dimensionsMatch": true
+    },
+    {
+      "asset": "category-laptop",
+      "width": 550,
+      "height": 452,
+      "dimensionsMatch": true
+    },
+    {
+      "asset": "category-komponen-pc",
+      "width": 462,
+      "height": 460,
+      "dimensionsMatch": true
+    },
+    {
+      "asset": "category-aksesori",
+      "width": 484,
+      "height": 460,
+      "dimensionsMatch": true
+    },
+    {
+      "asset": "promo-work-hero",
+      "width": 1150,
+      "height": 757,
+      "dimensionsMatch": true
+    },
+    {
+      "asset": "promo-gaming",
+      "width": 616,
+      "height": 496,
+      "dimensionsMatch": true
+    },
+    {
+      "asset": "promo-storage",
+      "width": 538,
+      "height": 500,
+      "dimensionsMatch": true
+    },
+    {
+      "asset": "promo-accessories",
+      "width": 559,
+      "height": 500,
+      "dimensionsMatch": true
+    },
+    {
+      "asset": "promo-work-select",
+      "width": 610,
+      "height": 484,
+      "dimensionsMatch": true
+    }
+  ],
+  "errors": [],
+  "screenshots": [
+    "beranda-compact.png",
+    "beranda-desktop-penuh.png",
+    "beranda-desktop.png",
+    "beranda-intermediate.png",
+    "beranda-smartphone-penuh.png",
+    "beranda-smartphone.png",
+    "beranda-tablet.png",
+    "beranda-wide.png",
+    "filter-invalid-desktop.png",
+    "filter-invalid-smartphone.png",
+    "filter-terbuka-smartphone.png",
+    "inspirasi-lainnya-desktop.png",
+    "kategori-compact.png",
+    "kategori-desktop.png",
+    "kategori-intermediate.png",
+    "kategori-kosong-desktop.png",
+    "kategori-kosong-smartphone.png",
+    "kategori-smartphone.png",
+    "kategori-tablet.png",
+    "kategori-wide.png",
+    "kosong-desktop.png",
+    "kosong-smartphone.png",
+    "kueri-tanpa-hasil-desktop.png",
+    "kueri-tanpa-hasil-smartphone.png",
+    "pencarian-compact.png",
+    "pencarian-desktop.png",
+    "pencarian-intermediate.png",
+    "pencarian-smartphone.png",
+    "pencarian-tablet.png",
+    "pencarian-wide.png",
+    "terfilter-desktop.png",
+    "terfilter-smartphone.png"
+  ]
+}

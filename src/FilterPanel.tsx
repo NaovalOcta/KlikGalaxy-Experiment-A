@@ -44,7 +44,7 @@ export function FilterPanel({ filters, brands, onApply }: {
                     name={field}
                     inputMode="numeric"
                     defaultValue={filters[field] ?? ''}
-                    placeholder={field === 'min' ? '0' : 'Tanpa batas'}
+                    placeholder={field === 'min' ? '0' : 'Opsional'}
                     aria-invalid={error?.field === field || undefined}
                     aria-describedby={error?.field === field ? 'price-hint price-error' : 'price-hint'}
                   />

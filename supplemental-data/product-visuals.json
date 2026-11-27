@@ -1,0 +1,2602 @@
+[
+  {
+    "product_id": "kg-acer-al14-44p-r1xh",
+    "frozen_name": "ACER ASPIRE LITE 14 AL14-44P-R1XH - Ryzen 7 7730U 512GB SSD 8GB RAM - Silver",
+    "brand": "Acer",
+    "category_id": "laptop",
+    "category_label": "Laptop",
+    "subcategory_id": "laptop-kerja",
+    "subcategory_label": "Laptop Kerja",
+    "model": "AL14-44P-R1XH",
+    "product_type": "laptop",
+    "archetype_id": "work-compact",
+    "primary_asset_id": "work-compact",
+    "fallback_asset_id": "fallback-laptop-kerja",
+    "representation_type": "CONTEXT_AWARE_SYNTHETIC",
+    "contextual_basis": "Kelas notebook ringkas ditunjukkan oleh keluarga dan kelas layar di judul beku atau nilai display yang tersimpan.",
+    "verified_characteristics": [
+      "Laptop Kerja",
+      "Kelas notebook ringkas ditunjukkan oleh keluarga dan kelas layar di judul beku atau nilai display yang tersimpan."
+    ],
+    "unknown_characteristics": [
+      "Kecocokan rupa fisik SKU",
+      "Detail bentuk, tata letak, warna dan tanda perangkat pada visual sintetis"
+    ],
+    "alt_text": "Ilustrasi representatif laptop kerja",
+    "readiness_status": "SIAP"
+  },
+  {
+    "product_id": "kg-acer-aspire-lite-14-al14-44p-r64e-ryzen-5-5-7430u-512gb-ssd-8gb-ram-silver",
+    "frozen_name": "ACER ASPIRE LITE 14 AL14-44P-R64E - Ryzen 5 5 7430U 512GB SSD 8GB RAM - Silver",
+    "brand": "Acer",
+    "category_id": "laptop",
+    "category_label": "Laptop",
+    "subcategory_id": "laptop-kerja",
+    "subcategory_label": "Laptop Kerja",
+    "model": "AL14-44P-R64E",
+    "product_type": "laptop",
+    "archetype_id": "work-compact",
+    "primary_asset_id": "work-compact",
+    "fallback_asset_id": "fallback-laptop-kerja",
+    "representation_type": "CONTEXT_AWARE_SYNTHETIC",
+    "contextual_basis": "Kelas notebook ringkas ditunjukkan oleh keluarga dan kelas layar di judul beku atau nilai display yang tersimpan.",
+    "verified_characteristics": [
+      "Laptop Kerja",
+      "Kelas notebook ringkas ditunjukkan oleh keluarga dan kelas layar di judul beku atau nilai display yang tersimpan."
+    ],
+    "unknown_characteristics": [
+      "Kecocokan rupa fisik SKU",
+      "Detail bentuk, tata letak, warna dan tanda perangkat pada visual sintetis"
+    ],
+    "alt_text": "Ilustrasi representatif laptop kerja",
+    "readiness_status": "SIAP"
+  },
+  {
+    "product_id": "kg-acer-aspire-lite-14-al14-45p-r1qh-ryzen-3-5400u-512gb-ssd-8gb-ram-rose-sakura",
+    "frozen_name": "ACER ASPIRE LITE 14 AL14-45P-R1QH - Ryzen 3 5400U 512GB SSD 8GB RAM - Rose Sakura",
+    "brand": "Acer",
+    "category_id": "laptop",
+    "category_label": "Laptop",
+    "subcategory_id": "laptop-kerja",
+    "subcategory_label": "Laptop Kerja",
+    "model": "AL14-45P-R1QH",
+    "product_type": "laptop",
+    "archetype_id": "work-compact",
+    "primary_asset_id": "work-compact",
+    "fallback_asset_id": "fallback-laptop-kerja",
+    "representation_type": "CONTEXT_AWARE_SYNTHETIC",
+    "contextual_basis": "Kelas notebook ringkas ditunjukkan oleh keluarga dan kelas layar di judul beku atau nilai display yang tersimpan.",
+    "verified_characteristics": [
+      "Laptop Kerja",
+      "Kelas notebook ringkas ditunjukkan oleh keluarga dan kelas layar di judul beku atau nilai display yang tersimpan."
+    ],
+    "unknown_characteristics": [
+      "Kecocokan rupa fisik SKU",
+      "Detail bentuk, tata letak, warna dan tanda perangkat pada visual sintetis"
+    ],
+    "alt_text": "Ilustrasi representatif laptop kerja",
+    "readiness_status": "SIAP"
+  },
+  {
+    "product_id": "kg-acer-aspire-lite-14-al14-45p-r8jn-ryzen-3-5400u-512gb-ssd-8gb-ram-silver",
+    "frozen_name": "ACER ASPIRE LITE 14 AL14-45P-R8JN - Ryzen 3 5400U 512GB SSD 8GB RAM - Silver",
+    "brand": "Acer",
+    "category_id": "laptop",
+    "category_label": "Laptop",
+    "subcategory_id": "laptop-kerja",
+    "subcategory_label": "Laptop Kerja",
+    "model": "AL14-45P-R8JN",
+    "product_type": "laptop",
+    "archetype_id": "work-compact",
+    "primary_asset_id": "work-compact",
+    "fallback_asset_id": "fallback-laptop-kerja",
+    "representation_type": "CONTEXT_AWARE_SYNTHETIC",
+    "contextual_basis": "Kelas notebook ringkas ditunjukkan oleh keluarga dan kelas layar di judul beku atau nilai display yang tersimpan.",
+    "verified_characteristics": [
+      "Laptop Kerja",
+      "Kelas notebook ringkas ditunjukkan oleh keluarga dan kelas layar di judul beku atau nilai display yang tersimpan."
+    ],
+    "unknown_characteristics": [
+      "Kecocokan rupa fisik SKU",
+      "Detail bentuk, tata letak, warna dan tanda perangkat pada visual sintetis"
+    ],
+    "alt_text": "Ilustrasi representatif laptop kerja",
+    "readiness_status": "SIAP"
+  },
+  {
+    "product_id": "kg-acer-nitro-v15-anv15-52-71pz",
+    "frozen_name": "ACER NITRO V15 ANV15-52-71PZ",
+    "brand": "Acer",
+    "category_id": "laptop",
+    "category_label": "Laptop",
+    "subcategory_id": "laptop-gaming",
+    "subcategory_label": "Laptop Gaming",
+    "model": "ANV15-52-71PZ",
+    "product_type": "laptop",
+    "archetype_id": "gaming-standard",
+    "primary_asset_id": "gaming-standard",
+    "fallback_asset_id": "fallback-laptop-gaming",
+    "representation_type": "PRODUCT_TYPE_ILLUSTRATION",
+    "contextual_basis": "Jenis gaming notebook terverifikasi lewat kategori sumber. Bentuk dan pencahayaan hanya ilustratif.",
+    "verified_characteristics": [
+      "Laptop Gaming",
+      "Jenis gaming notebook terverifikasi lewat kategori sumber. Bentuk dan pencahayaan hanya ilustratif."
+    ],
+    "unknown_characteristics": [
+      "Kecocokan rupa fisik SKU",
+      "Detail bentuk, tata letak, warna dan tanda perangkat pada visual sintetis"
+    ],
+    "alt_text": "Ilustrasi representatif laptop gaming",
+    "readiness_status": "SIAP"
+  },
+  {
+    "product_id": "kg-acer-swift-14-ai-sf14-51-70ml-core-ultra-7-258v-1tb-ssd-32gb-ram",
+    "frozen_name": "ACER SWIFT 14 AI SF14-51-70ML - Core Ultra 7 258V 1TB SSD 32GB RAM",
+    "brand": "Acer",
+    "category_id": "laptop",
+    "category_label": "Laptop",
+    "subcategory_id": "laptop-kerja",
+    "subcategory_label": "Laptop Kerja",
+    "model": "SF14-51-70ML",
+    "product_type": "laptop",
+    "archetype_id": "work-compact",
+    "primary_asset_id": "work-compact",
+    "fallback_asset_id": "fallback-laptop-kerja",
+    "representation_type": "CONTEXT_AWARE_SYNTHETIC",
+    "contextual_basis": "Kelas notebook ringkas ditunjukkan oleh keluarga dan kelas layar di judul beku atau nilai display yang tersimpan.",
+    "verified_characteristics": [
+      "Laptop Kerja",
+      "Kelas notebook ringkas ditunjukkan oleh keluarga dan kelas layar di judul beku atau nilai display yang tersimpan."
+    ],
+    "unknown_characteristics": [
+      "Kecocokan rupa fisik SKU",
+      "Detail bentuk, tata letak, warna dan tanda perangkat pada visual sintetis"
+    ],
+    "alt_text": "Ilustrasi representatif laptop kerja",
+    "readiness_status": "SIAP"
+  },
+  {
+    "product_id": "kg-adata-legend-710-1tb-m-2-nvme-pcie-gen3x4-ssd",
+    "frozen_name": "Adata LEGEND 710 1TB M.2 NVMe PCIe Gen3x4 SSD",
+    "brand": "ADATA",
+    "category_id": "komponen-pc",
+    "category_label": "Komponen PC",
+    "subcategory_id": "ssd",
+    "subcategory_label": "SSD",
+    "model": "LEGEND 710",
+    "product_type": "ssd",
+    "archetype_id": "ssd-m2",
+    "primary_asset_id": "ssd-m2",
+    "fallback_asset_id": "fallback-ssd",
+    "representation_type": "CONTEXT_AWARE_SYNTHETIC",
+    "contextual_basis": "Spesifikasi beku form_factor: M.2 2280.",
+    "verified_characteristics": [
+      "SSD",
+      "Spesifikasi beku form_factor: M.2 2280."
+    ],
+    "unknown_characteristics": [
+      "Kecocokan rupa fisik SKU",
+      "Detail bentuk, tata letak, warna dan tanda perangkat pada visual sintetis"
+    ],
+    "alt_text": "Ilustrasi representatif ssd",
+    "readiness_status": "SIAP"
+  },
+  {
+    "product_id": "kg-adata-legend-710-256gb-m-2-nvme-pcie-gen3x4-ssd",
+    "frozen_name": "Adata LEGEND 710 256GB M.2 NVMe PCIe Gen3x4 SSD",
+    "brand": "ADATA",
+    "category_id": "komponen-pc",
+    "category_label": "Komponen PC",
+    "subcategory_id": "ssd",
+    "subcategory_label": "SSD",
+    "model": "LEGEND 710",
+    "product_type": "ssd",
+    "archetype_id": "ssd-m2",
+    "primary_asset_id": "ssd-m2",
+    "fallback_asset_id": "fallback-ssd",
+    "representation_type": "CONTEXT_AWARE_SYNTHETIC",
+    "contextual_basis": "Spesifikasi beku form_factor: M.2 2280.",
+    "verified_characteristics": [
+      "SSD",
+      "Spesifikasi beku form_factor: M.2 2280."
+    ],
+    "unknown_characteristics": [
+      "Kecocokan rupa fisik SKU",
+      "Detail bentuk, tata letak, warna dan tanda perangkat pada visual sintetis"
+    ],
+    "alt_text": "Ilustrasi representatif ssd",
+    "readiness_status": "SIAP"
+  },
+  {
+    "product_id": "kg-advan-360-go-ryzen-3-3200u-256gb-ssd-8gb-ram-touchscreen",
+    "frozen_name": "ADVAN 360 GO - Ryzen 3 3200U 256GB SSD 8GB RAM Touchscreen",
+    "brand": "Advan",
+    "category_id": "laptop",
+    "category_label": "Laptop",
+    "subcategory_id": "laptop-kerja",
+    "subcategory_label": "Laptop Kerja",
+    "model": "360 GO",
+    "product_type": "laptop",
+    "archetype_id": "work-full",
+    "primary_asset_id": "work-full",
+    "fallback_asset_id": "fallback-laptop-kerja",
+    "representation_type": "PRODUCT_TYPE_ILLUSTRATION",
+    "contextual_basis": "Jenis laptop kerja didukung taksonomi beku. Tidak ada kelas ukuran yang dipakai untuk menentukan visual.",
+    "verified_characteristics": [
+      "Laptop Kerja",
+      "Jenis laptop kerja didukung taksonomi beku. Tidak ada kelas ukuran yang dipakai untuk menentukan visual."
+    ],
+    "unknown_characteristics": [
+      "Kecocokan rupa fisik SKU",
+      "Detail bentuk, tata letak, warna dan tanda perangkat pada visual sintetis"
+    ],
+    "alt_text": "Ilustrasi representatif laptop kerja",
+    "readiness_status": "SIAP"
+  },
+  {
+    "product_id": "kg-advan-ai-gen-ultra-t-core-ultra-5-115u-256gb-ssd-16gb-ram-touchscreen-vaganza",
+    "frozen_name": "ADVAN AI Gen Ultra T - Core Ultra 5 115U 256GB SSD 16GB RAM Touchscreen - VAGANZA",
+    "brand": "Advan",
+    "category_id": "laptop",
+    "category_label": "Laptop",
+    "subcategory_id": "laptop-kerja",
+    "subcategory_label": "Laptop Kerja",
+    "model": "AI Gen Ultra T",
+    "product_type": "laptop",
+    "archetype_id": "work-full",
+    "primary_asset_id": "work-full",
+    "fallback_asset_id": "fallback-laptop-kerja",
+    "representation_type": "PRODUCT_TYPE_ILLUSTRATION",
+    "contextual_basis": "Jenis laptop kerja didukung taksonomi beku. Tidak ada kelas ukuran yang dipakai untuk menentukan visual.",
+    "verified_characteristics": [
+      "Laptop Kerja",
+      "Jenis laptop kerja didukung taksonomi beku. Tidak ada kelas ukuran yang dipakai untuk menentukan visual."
+    ],
+    "unknown_characteristics": [
+      "Kecocokan rupa fisik SKU",
+      "Detail bentuk, tata letak, warna dan tanda perangkat pada visual sintetis"
+    ],
+    "alt_text": "Ilustrasi representatif laptop kerja",
+    "readiness_status": "SIAP"
+  },
+  {
+    "product_id": "kg-advan-air-neo-core-3-304-256gb-ssd-8gb-ram-silver-vaganza",
+    "frozen_name": "ADVAN Air Neo - Core 3 304 256GB SSD 8GB RAM - Silver VAGANZA",
+    "brand": "Advan",
+    "category_id": "laptop",
+    "category_label": "Laptop",
+    "subcategory_id": "laptop-kerja",
+    "subcategory_label": "Laptop Kerja",
+    "model": "Air Neo",
+    "product_type": "laptop",
+    "archetype_id": "work-full",
+    "primary_asset_id": "work-full",
+    "fallback_asset_id": "fallback-laptop-kerja",
+    "representation_type": "PRODUCT_TYPE_ILLUSTRATION",
+    "contextual_basis": "Jenis laptop kerja didukung taksonomi beku. Tidak ada kelas ukuran yang dipakai untuk menentukan visual.",
+    "verified_characteristics": [
+      "Laptop Kerja",
+      "Jenis laptop kerja didukung taksonomi beku. Tidak ada kelas ukuran yang dipakai untuk menentukan visual."
+    ],
+    "unknown_characteristics": [
+      "Kecocokan rupa fisik SKU",
+      "Detail bentuk, tata letak, warna dan tanda perangkat pada visual sintetis"
+    ],
+    "alt_text": "Ilustrasi representatif laptop kerja",
+    "readiness_status": "SIAP"
+  },
+  {
+    "product_id": "kg-advan-air-neo-core-5-320-256gb-ssd-8gb-ram-silver-vaganza",
+    "frozen_name": "ADVAN Air Neo - Core 5 320 256GB SSD 8GB RAM - Silver VAGANZA",
+    "brand": "Advan",
+    "category_id": "laptop",
+    "category_label": "Laptop",
+    "subcategory_id": "laptop-kerja",
+    "subcategory_label": "Laptop Kerja",
+    "model": "Air Neo",
+    "product_type": "laptop",
+    "archetype_id": "work-full",
+    "primary_asset_id": "work-full",
+    "fallback_asset_id": "fallback-laptop-kerja",
+    "representation_type": "PRODUCT_TYPE_ILLUSTRATION",
+    "contextual_basis": "Jenis laptop kerja didukung taksonomi beku. Tidak ada kelas ukuran yang dipakai untuk menentukan visual.",
+    "verified_characteristics": [
+      "Laptop Kerja",
+      "Jenis laptop kerja didukung taksonomi beku. Tidak ada kelas ukuran yang dipakai untuk menentukan visual."
+    ],
+    "unknown_characteristics": [
+      "Kecocokan rupa fisik SKU",
+      "Detail bentuk, tata letak, warna dan tanda perangkat pada visual sintetis"
+    ],
+    "alt_text": "Ilustrasi representatif laptop kerja",
+    "readiness_status": "SIAP"
+  },
+  {
+    "product_id": "kg-advan-soulmate-x2-athlon-3050c-128gb-ssd-8gb-ram-white",
+    "frozen_name": "Advan Soulmate X2 - Athlon 3050C 128GB SSD 8GB RAM - White",
+    "brand": "Advan",
+    "category_id": "laptop",
+    "category_label": "Laptop",
+    "subcategory_id": "laptop-kerja",
+    "subcategory_label": "Laptop Kerja",
+    "model": "Soulmate X2",
+    "product_type": "laptop",
+    "archetype_id": "work-full",
+    "primary_asset_id": "work-full",
+    "fallback_asset_id": "fallback-laptop-kerja",
+    "representation_type": "PRODUCT_TYPE_ILLUSTRATION",
+    "contextual_basis": "Jenis laptop kerja didukung taksonomi beku. Tidak ada kelas ukuran yang dipakai untuk menentukan visual.",
+    "verified_characteristics": [
+      "Laptop Kerja",
+      "Jenis laptop kerja didukung taksonomi beku. Tidak ada kelas ukuran yang dipakai untuk menentukan visual."
+    ],
+    "unknown_characteristics": [
+      "Kecocokan rupa fisik SKU",
+      "Detail bentuk, tata letak, warna dan tanda perangkat pada visual sintetis"
+    ],
+    "alt_text": "Ilustrasi representatif laptop kerja",
+    "readiness_status": "SIAP"
+  },
+  {
+    "product_id": "kg-anker-322-usb-type-c-to-type-c-pd-60w-mfi-cable-0-9m",
+    "frozen_name": "ANKER 322 USB Type-C To Type-C PD 60W MFi Cable - 0.9M",
+    "brand": "Anker",
+    "category_id": "aksesori",
+    "category_label": "Aksesori",
+    "subcategory_id": "kabel-daya",
+    "subcategory_label": "Kabel Daya",
+    "model": "322",
+    "product_type": "kabel-daya",
+    "archetype_id": "cable-c-c",
+    "primary_asset_id": "cable-c-c",
+    "fallback_asset_id": "fallback-kabel-daya",
+    "representation_type": "CONTEXT_AWARE_SYNTHETIC",
+    "contextual_basis": "Spesifikasi beku connector: USB Type-C To Type-C.",
+    "verified_characteristics": [
+      "Kabel Daya",
+      "Spesifikasi beku connector: USB Type-C To Type-C."
+    ],
+    "unknown_characteristics": [
+      "Kecocokan rupa fisik SKU",
+      "Detail bentuk, tata letak, warna dan tanda perangkat pada visual sintetis"
+    ],
+    "alt_text": "Ilustrasi representatif kabel daya",
+    "readiness_status": "SIAP"
+  },
+  {
+    "product_id": "kg-anker-zolo-a8060-type-c-to-type-c-240w-braided-fast-charging-data-cable-1m-black",
+    "frozen_name": "ANKER Zolo A8060 Type-C to Type-C 240W Braided Fast Charging Data Cable - 1M Black",
+    "brand": "Anker",
+    "category_id": "aksesori",
+    "category_label": "Aksesori",
+    "subcategory_id": "kabel-daya",
+    "subcategory_label": "Kabel Daya",
+    "model": "A8060",
+    "product_type": "kabel-daya",
+    "archetype_id": "cable-c-c",
+    "primary_asset_id": "cable-c-c",
+    "fallback_asset_id": "fallback-kabel-daya",
+    "representation_type": "CONTEXT_AWARE_SYNTHETIC",
+    "contextual_basis": "Spesifikasi beku connector: USB-C ke USB-C.",
+    "verified_characteristics": [
+      "Kabel Daya",
+      "Spesifikasi beku connector: USB-C ke USB-C."
+    ],
+    "unknown_characteristics": [
+      "Kecocokan rupa fisik SKU",
+      "Detail bentuk, tata letak, warna dan tanda perangkat pada visual sintetis"
+    ],
+    "alt_text": "Ilustrasi representatif kabel daya",
+    "readiness_status": "SIAP"
+  },
+  {
+    "product_id": "kg-anker-zolo-a8060-type-c-to-type-c-240w-braided-fast-charging-data-cable-1m-blue",
+    "frozen_name": "ANKER Zolo A8060 Type-C to Type-C 240W Braided Fast Charging Data Cable - 1M Blue",
+    "brand": "Anker",
+    "category_id": "aksesori",
+    "category_label": "Aksesori",
+    "subcategory_id": "kabel-daya",
+    "subcategory_label": "Kabel Daya",
+    "model": "A8060",
+    "product_type": "kabel-daya",
+    "archetype_id": "cable-c-c",
+    "primary_asset_id": "cable-c-c",
+    "fallback_asset_id": "fallback-kabel-daya",
+    "representation_type": "CONTEXT_AWARE_SYNTHETIC",
+    "contextual_basis": "Spesifikasi beku connector: USB-C ke USB-C.",
+    "verified_characteristics": [
+      "Kabel Daya",
+      "Spesifikasi beku connector: USB-C ke USB-C."
+    ],
+    "unknown_characteristics": [
+      "Kecocokan rupa fisik SKU",
+      "Detail bentuk, tata letak, warna dan tanda perangkat pada visual sintetis"
+    ],
+    "alt_text": "Ilustrasi representatif kabel daya",
+    "readiness_status": "SIAP"
+  },
+  {
+    "product_id": "kg-anker-zolo-a8060-type-c-to-type-c-240w-braided-fast-charging-data-cable-1m-pink",
+    "frozen_name": "ANKER Zolo A8060 Type-C to Type-C 240W Braided Fast Charging Data Cable - 1M Pink",
+    "brand": "Anker",
+    "category_id": "aksesori",
+    "category_label": "Aksesori",
+    "subcategory_id": "kabel-daya",
+    "subcategory_label": "Kabel Daya",
+    "model": "A8060",
+    "product_type": "kabel-daya",
+    "archetype_id": "cable-c-c",
+    "primary_asset_id": "cable-c-c",
+    "fallback_asset_id": "fallback-kabel-daya",
+    "representation_type": "CONTEXT_AWARE_SYNTHETIC",
+    "contextual_basis": "Spesifikasi beku connector: USB-C ke USB-C.",
+    "verified_characteristics": [
+      "Kabel Daya",
+      "Spesifikasi beku connector: USB-C ke USB-C."
+    ],
+    "unknown_characteristics": [
+      "Kecocokan rupa fisik SKU",
+      "Detail bentuk, tata letak, warna dan tanda perangkat pada visual sintetis"
+    ],
+    "alt_text": "Ilustrasi representatif kabel daya",
+    "readiness_status": "SIAP"
+  },
+  {
+    "product_id": "kg-apacer-as2280p4-512gb-m-2-nvme-pcie-gen3-x4-ssd",
+    "frozen_name": "Apacer AS2280P4 512GB M.2 NVMe PCIe Gen3 x4 SSD",
+    "brand": "Apacer",
+    "category_id": "komponen-pc",
+    "category_label": "Komponen PC",
+    "subcategory_id": "ssd",
+    "subcategory_label": "SSD",
+    "model": "AS2280P4",
+    "product_type": "ssd",
+    "archetype_id": "ssd-m2",
+    "primary_asset_id": "ssd-m2",
+    "fallback_asset_id": "fallback-ssd",
+    "representation_type": "CONTEXT_AWARE_SYNTHETIC",
+    "contextual_basis": "Spesifikasi beku form_factor: M.2.",
+    "verified_characteristics": [
+      "SSD",
+      "Spesifikasi beku form_factor: M.2."
+    ],
+    "unknown_characteristics": [
+      "Kecocokan rupa fisik SKU",
+      "Detail bentuk, tata letak, warna dan tanda perangkat pada visual sintetis"
+    ],
+    "alt_text": "Ilustrasi representatif ssd",
+    "readiness_status": "SIAP"
+  },
+  {
+    "product_id": "kg-apacer-as2280q4-500gb-m-2-nvme-pcie-gen4-x4-ssd",
+    "frozen_name": "Apacer AS2280Q4 500GB M.2 NVMe PCIe Gen4 x4 SSD",
+    "brand": "Apacer",
+    "category_id": "komponen-pc",
+    "category_label": "Komponen PC",
+    "subcategory_id": "ssd",
+    "subcategory_label": "SSD",
+    "model": "AS2280Q4",
+    "product_type": "ssd",
+    "archetype_id": "ssd-m2",
+    "primary_asset_id": "ssd-m2",
+    "fallback_asset_id": "fallback-ssd",
+    "representation_type": "CONTEXT_AWARE_SYNTHETIC",
+    "contextual_basis": "Spesifikasi beku form_factor: M.2.",
+    "verified_characteristics": [
+      "SSD",
+      "Spesifikasi beku form_factor: M.2."
+    ],
+    "unknown_characteristics": [
+      "Kecocokan rupa fisik SKU",
+      "Detail bentuk, tata letak, warna dan tanda perangkat pada visual sintetis"
+    ],
+    "alt_text": "Ilustrasi representatif ssd",
+    "readiness_status": "SIAP"
+  },
+  {
+    "product_id": "kg-apple-macbook-air-m5-chip-13-inch-512gb-ssd-16gb-ram-sky-blue",
+    "frozen_name": "APPLE MacBook Air M5 Chip 13 Inch 512GB SSD 16GB RAM - Sky Blue",
+    "brand": "Apple",
+    "category_id": "laptop",
+    "category_label": "Laptop",
+    "subcategory_id": "laptop-kerja",
+    "subcategory_label": "Laptop Kerja",
+    "model": "MacBook Air",
+    "product_type": "laptop",
+    "archetype_id": "work-slim",
+    "primary_asset_id": "work-slim",
+    "fallback_asset_id": "fallback-laptop-kerja",
+    "representation_type": "CONTEXT_AWARE_SYNTHETIC",
+    "contextual_basis": "Spesifikasi beku display menyebut kelas 13 inci.",
+    "verified_characteristics": [
+      "Laptop Kerja",
+      "Spesifikasi beku display menyebut kelas 13 inci."
+    ],
+    "unknown_characteristics": [
+      "Kecocokan rupa fisik SKU",
+      "Detail bentuk, tata letak, warna dan tanda perangkat pada visual sintetis"
+    ],
+    "alt_text": "Ilustrasi representatif laptop kerja",
+    "readiness_status": "SIAP"
+  },
+  {
+    "product_id": "kg-apple-macbook-neo-a18-pro-chip-13-inch-256gb-ssd-8gb-ram-blush",
+    "frozen_name": "APPLE MacBook Neo A18 Pro Chip 13 Inch 256GB SSD 8GB RAM - Blush",
+    "brand": "Apple",
+    "category_id": "laptop",
+    "category_label": "Laptop",
+    "subcategory_id": "laptop-kerja",
+    "subcategory_label": "Laptop Kerja",
+    "model": "MacBook Neo",
+    "product_type": "laptop",
+    "archetype_id": "work-slim",
+    "primary_asset_id": "work-slim",
+    "fallback_asset_id": "fallback-laptop-kerja",
+    "representation_type": "CONTEXT_AWARE_SYNTHETIC",
+    "contextual_basis": "Spesifikasi beku display menyebut kelas 13 inci.",
+    "verified_characteristics": [
+      "Laptop Kerja",
+      "Spesifikasi beku display menyebut kelas 13 inci."
+    ],
+    "unknown_characteristics": [
+      "Kecocokan rupa fisik SKU",
+      "Detail bentuk, tata letak, warna dan tanda perangkat pada visual sintetis"
+    ],
+    "alt_text": "Ilustrasi representatif laptop kerja",
+    "readiness_status": "SIAP"
+  },
+  {
+    "product_id": "kg-apple-macbook-neo-a18-pro-chip-13-inch-256gb-ssd-8gb-ram-indigo",
+    "frozen_name": "APPLE MacBook Neo A18 Pro Chip 13 Inch 256GB SSD 8GB RAM - Indigo",
+    "brand": "Apple",
+    "category_id": "laptop",
+    "category_label": "Laptop",
+    "subcategory_id": "laptop-kerja",
+    "subcategory_label": "Laptop Kerja",
+    "model": "MacBook Neo",
+    "product_type": "laptop",
+    "archetype_id": "work-slim",
+    "primary_asset_id": "work-slim",
+    "fallback_asset_id": "fallback-laptop-kerja",
+    "representation_type": "CONTEXT_AWARE_SYNTHETIC",
+    "contextual_basis": "Spesifikasi beku display menyebut kelas 13 inci.",
+    "verified_characteristics": [
+      "Laptop Kerja",
+      "Spesifikasi beku display menyebut kelas 13 inci."
+    ],
+    "unknown_characteristics": [
+      "Kecocokan rupa fisik SKU",
+      "Detail bentuk, tata letak, warna dan tanda perangkat pada visual sintetis"
+    ],
+    "alt_text": "Ilustrasi representatif laptop kerja",
+    "readiness_status": "SIAP"
+  },
+  {
+    "product_id": "kg-apple-macbook-neo-a18-pro-chip-13-inch-256gb-ssd-8gb-ram-silver",
+    "frozen_name": "APPLE MacBook Neo A18 Pro Chip 13 Inch 256GB SSD 8GB RAM - Silver",
+    "brand": "Apple",
+    "category_id": "laptop",
+    "category_label": "Laptop",
+    "subcategory_id": "laptop-kerja",
+    "subcategory_label": "Laptop Kerja",
+    "model": "MacBook Neo",
+    "product_type": "laptop",
+    "archetype_id": "work-slim",
+    "primary_asset_id": "work-slim",
+    "fallback_asset_id": "fallback-laptop-kerja",
+    "representation_type": "CONTEXT_AWARE_SYNTHETIC",
+    "contextual_basis": "Spesifikasi beku display menyebut kelas 13 inci.",
+    "verified_characteristics": [
+      "Laptop Kerja",
+      "Spesifikasi beku display menyebut kelas 13 inci."
+    ],
+    "unknown_characteristics": [
+      "Kecocokan rupa fisik SKU",
+      "Detail bentuk, tata letak, warna dan tanda perangkat pada visual sintetis"
+    ],
+    "alt_text": "Ilustrasi representatif laptop kerja",
+    "readiness_status": "SIAP"
+  },
+  {
+    "product_id": "kg-apple-macbook-neo-a18-pro-chip-13-inch-512gb-ssd-8gb-ram-blush",
+    "frozen_name": "APPLE MacBook Neo A18 Pro Chip 13 Inch 512GB SSD 8GB RAM - Blush",
+    "brand": "Apple",
+    "category_id": "laptop",
+    "category_label": "Laptop",
+    "subcategory_id": "laptop-kerja",
+    "subcategory_label": "Laptop Kerja",
+    "model": "MacBook Neo",
+    "product_type": "laptop",
+    "archetype_id": "work-slim",
+    "primary_asset_id": "work-slim",
+    "fallback_asset_id": "fallback-laptop-kerja",
+    "representation_type": "CONTEXT_AWARE_SYNTHETIC",
+    "contextual_basis": "Spesifikasi beku display menyebut kelas 13 inci.",
+    "verified_characteristics": [
+      "Laptop Kerja",
+      "Spesifikasi beku display menyebut kelas 13 inci."
+    ],
+    "unknown_characteristics": [
+      "Kecocokan rupa fisik SKU",
+      "Detail bentuk, tata letak, warna dan tanda perangkat pada visual sintetis"
+    ],
+    "alt_text": "Ilustrasi representatif laptop kerja",
+    "readiness_status": "SIAP"
+  },
+  {
+    "product_id": "kg-asenno-as25-512gb-2-5-sata-iii-ssd",
+    "frozen_name": "ASENNO AS25 512GB 2.5\" SATA III SSD",
+    "brand": "ASENNO",
+    "category_id": "komponen-pc",
+    "category_label": "Komponen PC",
+    "subcategory_id": "ssd",
+    "subcategory_label": "SSD",
+    "model": "AS25",
+    "product_type": "ssd",
+    "archetype_id": "ssd-sata",
+    "primary_asset_id": "ssd-sata",
+    "fallback_asset_id": "fallback-ssd",
+    "representation_type": "CONTEXT_AWARE_SYNTHETIC",
+    "contextual_basis": "Spesifikasi beku form_factor: 2.5\".",
+    "verified_characteristics": [
+      "SSD",
+      "Spesifikasi beku form_factor: 2.5\"."
+    ],
+    "unknown_characteristics": [
+      "Kecocokan rupa fisik SKU",
+      "Detail bentuk, tata letak, warna dan tanda perangkat pada visual sintetis"
+    ],
+    "alt_text": "Ilustrasi representatif ssd",
+    "readiness_status": "SIAP"
+  },
+  {
+    "product_id": "kg-asus-creator-n6506cu-oleds9211m-core-ultra-9-285h-1tb-ssd-24gb-ram-rtx-4050-6gb-earl-grey",
+    "frozen_name": "ASUS CREATOR N6506CU-OLEDS9211M - Core Ultra 9 285H 1TB SSD 24GB RAM RTX 4050 6GB - Earl Grey",
+    "brand": "ASUS",
+    "category_id": "laptop",
+    "category_label": "Laptop",
+    "subcategory_id": "laptop-kerja",
+    "subcategory_label": "Laptop Kerja",
+    "model": "N6506CU-OLEDS9211M",
+    "product_type": "laptop",
+    "archetype_id": "work-full",
+    "primary_asset_id": "work-full",
+    "fallback_asset_id": "fallback-laptop-kerja",
+    "representation_type": "PRODUCT_TYPE_ILLUSTRATION",
+    "contextual_basis": "Jenis laptop kerja didukung taksonomi beku. Tidak ada kelas ukuran yang dipakai untuk menentukan visual.",
+    "verified_characteristics": [
+      "Laptop Kerja",
+      "Jenis laptop kerja didukung taksonomi beku. Tidak ada kelas ukuran yang dipakai untuk menentukan visual."
+    ],
+    "unknown_characteristics": [
+      "Kecocokan rupa fisik SKU",
+      "Detail bentuk, tata letak, warna dan tanda perangkat pada visual sintetis"
+    ],
+    "alt_text": "Ilustrasi representatif laptop kerja",
+    "readiness_status": "SIAP"
+  },
+  {
+    "product_id": "kg-asus-expertbook-p1-pm1403cda-s65851ws-ryzen-5-150-512gb-ssd-8gb-ram-grey",
+    "frozen_name": "ASUS ExpertBook P1 PM1403CDA-S65851WS - Ryzen 5 150 512GB SSD 8GB RAM - Grey",
+    "brand": "ASUS",
+    "category_id": "laptop",
+    "category_label": "Laptop",
+    "subcategory_id": "laptop-kerja",
+    "subcategory_label": "Laptop Kerja",
+    "model": "PM1403CDA-S65851WS",
+    "product_type": "laptop",
+    "archetype_id": "work-full",
+    "primary_asset_id": "work-full",
+    "fallback_asset_id": "fallback-laptop-kerja",
+    "representation_type": "PRODUCT_TYPE_ILLUSTRATION",
+    "contextual_basis": "Jenis laptop kerja didukung taksonomi beku. Tidak ada kelas ukuran yang dipakai untuk menentukan visual.",
+    "verified_characteristics": [
+      "Laptop Kerja",
+      "Jenis laptop kerja didukung taksonomi beku. Tidak ada kelas ukuran yang dipakai untuk menentukan visual."
+    ],
+    "unknown_characteristics": [
+      "Kecocokan rupa fisik SKU",
+      "Detail bentuk, tata letak, warna dan tanda perangkat pada visual sintetis"
+    ],
+    "alt_text": "Ilustrasi representatif laptop kerja",
+    "readiness_status": "SIAP"
+  },
+  {
+    "product_id": "kg-asus-gaming-v16-v3607vh-i5n55k6t-hm",
+    "frozen_name": "ASUS Gaming V16 V3607VH-I5N55K6T-HM",
+    "brand": "ASUS",
+    "category_id": "laptop",
+    "category_label": "Laptop",
+    "subcategory_id": "laptop-gaming",
+    "subcategory_label": "Laptop Gaming",
+    "model": "V3607VH-I5N55K6T-HM",
+    "product_type": "laptop",
+    "archetype_id": "gaming-large",
+    "primary_asset_id": "gaming-large",
+    "fallback_asset_id": "fallback-laptop-gaming",
+    "representation_type": "CONTEXT_AWARE_SYNTHETIC",
+    "contextual_basis": "Nama keluarga gaming dari judul beku menunjukkan konteks kelas 16. Tidak menyimpulkan dimensi sasis.",
+    "verified_characteristics": [
+      "Laptop Gaming",
+      "Nama keluarga gaming dari judul beku menunjukkan konteks kelas 16. Tidak menyimpulkan dimensi sasis."
+    ],
+    "unknown_characteristics": [
+      "Kecocokan rupa fisik SKU",
+      "Detail bentuk, tata letak, warna dan tanda perangkat pada visual sintetis"
+    ],
+    "alt_text": "Ilustrasi representatif laptop gaming",
+    "readiness_status": "SIAP"
+  },
+  {
+    "product_id": "kg-asus-gaming-v16-v3607vj-i535k1t-hm",
+    "frozen_name": "ASUS Gaming V16 V3607VJ-I535K1T-HM",
+    "brand": "ASUS",
+    "category_id": "laptop",
+    "category_label": "Laptop",
+    "subcategory_id": "laptop-gaming",
+    "subcategory_label": "Laptop Gaming",
+    "model": "V3607VJ-I535K1T-HM",
+    "product_type": "laptop",
+    "archetype_id": "gaming-large",
+    "primary_asset_id": "gaming-large",
+    "fallback_asset_id": "fallback-laptop-gaming",
+    "representation_type": "CONTEXT_AWARE_SYNTHETIC",
+    "contextual_basis": "Nama keluarga gaming dari judul beku menunjukkan konteks kelas 16. Tidak menyimpulkan dimensi sasis.",
+    "verified_characteristics": [
+      "Laptop Gaming",
+      "Nama keluarga gaming dari judul beku menunjukkan konteks kelas 16. Tidak menyimpulkan dimensi sasis."
+    ],
+    "unknown_characteristics": [
+      "Kecocokan rupa fisik SKU",
+      "Detail bentuk, tata letak, warna dan tanda perangkat pada visual sintetis"
+    ],
+    "alt_text": "Ilustrasi representatif laptop gaming",
+    "readiness_status": "SIAP"
+  },
+  {
+    "product_id": "kg-asus-gaming-v16-v3607vu-i545k6t-hm",
+    "frozen_name": "ASUS Gaming V16 V3607VU-I545K6T-HM",
+    "brand": "ASUS",
+    "category_id": "laptop",
+    "category_label": "Laptop",
+    "subcategory_id": "laptop-gaming",
+    "subcategory_label": "Laptop Gaming",
+    "model": "V3607VU-I545K6T-HM",
+    "product_type": "laptop",
+    "archetype_id": "gaming-large",
+    "primary_asset_id": "gaming-large",
+    "fallback_asset_id": "fallback-laptop-gaming",
+    "representation_type": "CONTEXT_AWARE_SYNTHETIC",
+    "contextual_basis": "Nama keluarga gaming dari judul beku menunjukkan konteks kelas 16. Tidak menyimpulkan dimensi sasis.",
+    "verified_characteristics": [
+      "Laptop Gaming",
+      "Nama keluarga gaming dari judul beku menunjukkan konteks kelas 16. Tidak menyimpulkan dimensi sasis."
+    ],
+    "unknown_characteristics": [
+      "Kecocokan rupa fisik SKU",
+      "Detail bentuk, tata letak, warna dan tanda perangkat pada visual sintetis"
+    ],
+    "alt_text": "Ilustrasi representatif laptop gaming",
+    "readiness_status": "SIAP"
+  },
+  {
+    "product_id": "kg-asus-rog-flow-z13-gz302ea-rza86n6g-hm",
+    "frozen_name": "ASUS ROG Flow Z13 GZ302EA-RZA86N6G-HM",
+    "brand": "ASUS",
+    "category_id": "laptop",
+    "category_label": "Laptop",
+    "subcategory_id": "laptop-gaming",
+    "subcategory_label": "Laptop Gaming",
+    "model": "GZ302EA-RZA86N6G-HM",
+    "product_type": "laptop",
+    "archetype_id": "fallback-laptop-gaming",
+    "primary_asset_id": "fallback-laptop-gaming",
+    "fallback_asset_id": "fallback-laptop-gaming",
+    "representation_type": "SUBCATEGORY_FALLBACK",
+    "contextual_basis": "Keluarga Flow Z13 tercatat. Bentuk sasis tidak ditetapkan dari spesifikasi beku.",
+    "verified_characteristics": [
+      "Laptop Gaming",
+      "Keluarga Flow Z13 tercatat. Bentuk sasis tidak ditetapkan dari spesifikasi beku."
+    ],
+    "unknown_characteristics": [
+      "Kecocokan rupa fisik SKU",
+      "Detail bentuk, tata letak, warna dan tanda perangkat pada visual sintetis"
+    ],
+    "alt_text": "Ilustrasi representatif laptop gaming",
+    "readiness_status": "SIAP"
+  },
+  {
+    "product_id": "kg-asus-rog-flow-z13-gz302ea-rza86n9g-hm",
+    "frozen_name": "ASUS ROG Flow Z13 GZ302EA-RZA86N9G-HM",
+    "brand": "ASUS",
+    "category_id": "laptop",
+    "category_label": "Laptop",
+    "subcategory_id": "laptop-gaming",
+    "subcategory_label": "Laptop Gaming",
+    "model": "GZ302EA-RZA86N9G-HM",
+    "product_type": "laptop",
+    "archetype_id": "fallback-laptop-gaming",
+    "primary_asset_id": "fallback-laptop-gaming",
+    "fallback_asset_id": "fallback-laptop-gaming",
+    "representation_type": "SUBCATEGORY_FALLBACK",
+    "contextual_basis": "Keluarga Flow Z13 tercatat. Bentuk sasis tidak ditetapkan dari spesifikasi beku.",
+    "verified_characteristics": [
+      "Laptop Gaming",
+      "Keluarga Flow Z13 tercatat. Bentuk sasis tidak ditetapkan dari spesifikasi beku."
+    ],
+    "unknown_characteristics": [
+      "Kecocokan rupa fisik SKU",
+      "Detail bentuk, tata letak, warna dan tanda perangkat pada visual sintetis"
+    ],
+    "alt_text": "Ilustrasi representatif laptop gaming",
+    "readiness_status": "SIAP"
+  },
+  {
+    "product_id": "kg-asus-rog-strix-g16-g614ph-r9n55j6g-hm",
+    "frozen_name": "ASUS ROG STRIX G16 G614PH-R9N55J6G-HM",
+    "brand": "ASUS",
+    "category_id": "laptop",
+    "category_label": "Laptop",
+    "subcategory_id": "laptop-gaming",
+    "subcategory_label": "Laptop Gaming",
+    "model": "G614PH-R9N55J6G-HM",
+    "product_type": "laptop",
+    "archetype_id": "gaming-large",
+    "primary_asset_id": "gaming-large",
+    "fallback_asset_id": "fallback-laptop-gaming",
+    "representation_type": "CONTEXT_AWARE_SYNTHETIC",
+    "contextual_basis": "Nama keluarga gaming dari judul beku menunjukkan konteks kelas 16. Tidak menyimpulkan dimensi sasis.",
+    "verified_characteristics": [
+      "Laptop Gaming",
+      "Nama keluarga gaming dari judul beku menunjukkan konteks kelas 16. Tidak menyimpulkan dimensi sasis."
+    ],
+    "unknown_characteristics": [
+      "Kecocokan rupa fisik SKU",
+      "Detail bentuk, tata letak, warna dan tanda perangkat pada visual sintetis"
+    ],
+    "alt_text": "Ilustrasi representatif laptop gaming",
+    "readiness_status": "SIAP"
+  },
+  {
+    "product_id": "kg-asus-rog-strix-scar-16-g634jzr-i948m6g-o",
+    "frozen_name": "ASUS ROG STRIX SCAR 16 G634JZR-I948M6G-O",
+    "brand": "ASUS",
+    "category_id": "laptop",
+    "category_label": "Laptop",
+    "subcategory_id": "laptop-gaming",
+    "subcategory_label": "Laptop Gaming",
+    "model": "G634JZR-I948M6G-O",
+    "product_type": "laptop",
+    "archetype_id": "gaming-large",
+    "primary_asset_id": "gaming-large",
+    "fallback_asset_id": "fallback-laptop-gaming",
+    "representation_type": "CONTEXT_AWARE_SYNTHETIC",
+    "contextual_basis": "Nama keluarga gaming dari judul beku menunjukkan konteks kelas 16. Tidak menyimpulkan dimensi sasis.",
+    "verified_characteristics": [
+      "Laptop Gaming",
+      "Nama keluarga gaming dari judul beku menunjukkan konteks kelas 16. Tidak menyimpulkan dimensi sasis."
+    ],
+    "unknown_characteristics": [
+      "Kecocokan rupa fisik SKU",
+      "Detail bentuk, tata letak, warna dan tanda perangkat pada visual sintetis"
+    ],
+    "alt_text": "Ilustrasi representatif laptop gaming",
+    "readiness_status": "SIAP"
+  },
+  {
+    "product_id": "kg-asus-tuf-a15-fa506ncq-r735b1t-hm",
+    "frozen_name": "ASUS TUF A15 FA506NCQ-R735B1T-HM",
+    "brand": "ASUS",
+    "category_id": "laptop",
+    "category_label": "Laptop",
+    "subcategory_id": "laptop-gaming",
+    "subcategory_label": "Laptop Gaming",
+    "model": "FA506NCQ-R735B1T-HM",
+    "product_type": "laptop",
+    "archetype_id": "gaming-standard",
+    "primary_asset_id": "gaming-standard",
+    "fallback_asset_id": "fallback-laptop-gaming",
+    "representation_type": "PRODUCT_TYPE_ILLUSTRATION",
+    "contextual_basis": "Jenis gaming notebook terverifikasi lewat kategori sumber. Bentuk dan pencahayaan hanya ilustratif.",
+    "verified_characteristics": [
+      "Laptop Gaming",
+      "Jenis gaming notebook terverifikasi lewat kategori sumber. Bentuk dan pencahayaan hanya ilustratif."
+    ],
+    "unknown_characteristics": [
+      "Kecocokan rupa fisik SKU",
+      "Detail bentuk, tata letak, warna dan tanda perangkat pada visual sintetis"
+    ],
+    "alt_text": "Ilustrasi representatif laptop gaming",
+    "readiness_status": "SIAP"
+  },
+  {
+    "product_id": "kg-asus-tuf-a15-fa506ncq-r735b6t-hm",
+    "frozen_name": "ASUS TUF A15 FA506NCQ-R735B6T-HM",
+    "brand": "ASUS",
+    "category_id": "laptop",
+    "category_label": "Laptop",
+    "subcategory_id": "laptop-gaming",
+    "subcategory_label": "Laptop Gaming",
+    "model": "FA506NCQ-R735B6T-HM",
+    "product_type": "laptop",
+    "archetype_id": "gaming-standard",
+    "primary_asset_id": "gaming-standard",
+    "fallback_asset_id": "fallback-laptop-gaming",
+    "representation_type": "PRODUCT_TYPE_ILLUSTRATION",
+    "contextual_basis": "Jenis gaming notebook terverifikasi lewat kategori sumber. Bentuk dan pencahayaan hanya ilustratif.",
+    "verified_characteristics": [
+      "Laptop Gaming",
+      "Jenis gaming notebook terverifikasi lewat kategori sumber. Bentuk dan pencahayaan hanya ilustratif."
+    ],
+    "unknown_characteristics": [
+      "Kecocokan rupa fisik SKU",
+      "Detail bentuk, tata letak, warna dan tanda perangkat pada visual sintetis"
+    ],
+    "alt_text": "Ilustrasi representatif laptop gaming",
+    "readiness_status": "SIAP"
+  },
+  {
+    "product_id": "kg-asus-vivobook-14-a1404va-vips3853m-core-i3-1315u-512gb-ssd-8gb-ram-silver",
+    "frozen_name": "Asus Vivobook 14 A1404VA-VIPS3853M - Core i3-1315U 512GB SSD 8GB RAM - Silver",
+    "brand": "ASUS",
+    "category_id": "laptop",
+    "category_label": "Laptop",
+    "subcategory_id": "laptop-kerja",
+    "subcategory_label": "Laptop Kerja",
+    "model": "A1404VA-VIPS3853M",
+    "product_type": "laptop",
+    "archetype_id": "work-compact",
+    "primary_asset_id": "work-compact",
+    "fallback_asset_id": "fallback-laptop-kerja",
+    "representation_type": "CONTEXT_AWARE_SYNTHETIC",
+    "contextual_basis": "Kelas notebook ringkas ditunjukkan oleh keluarga dan kelas layar di judul beku atau nilai display yang tersimpan.",
+    "verified_characteristics": [
+      "Laptop Kerja",
+      "Kelas notebook ringkas ditunjukkan oleh keluarga dan kelas layar di judul beku atau nilai display yang tersimpan."
+    ],
+    "unknown_characteristics": [
+      "Kecocokan rupa fisik SKU",
+      "Detail bentuk, tata letak, warna dan tanda perangkat pada visual sintetis"
+    ],
+    "alt_text": "Ilustrasi representatif laptop kerja",
+    "readiness_status": "SIAP"
+  },
+  {
+    "product_id": "kg-asus-vivobook-14-a1404va-vips3855m-core-i3-1315u-512gb-ssd-8gb-ram-terra-cotta",
+    "frozen_name": "Asus Vivobook 14 A1404VA-VIPS3855M - Core i3-1315U 512GB SSD 8GB RAM - Terra Cotta",
+    "brand": "ASUS",
+    "category_id": "laptop",
+    "category_label": "Laptop",
+    "subcategory_id": "laptop-kerja",
+    "subcategory_label": "Laptop Kerja",
+    "model": "A1404VA-VIPS3855M",
+    "product_type": "laptop",
+    "archetype_id": "work-compact",
+    "primary_asset_id": "work-compact",
+    "fallback_asset_id": "fallback-laptop-kerja",
+    "representation_type": "CONTEXT_AWARE_SYNTHETIC",
+    "contextual_basis": "Kelas notebook ringkas ditunjukkan oleh keluarga dan kelas layar di judul beku atau nilai display yang tersimpan.",
+    "verified_characteristics": [
+      "Laptop Kerja",
+      "Kelas notebook ringkas ditunjukkan oleh keluarga dan kelas layar di judul beku atau nilai display yang tersimpan."
+    ],
+    "unknown_characteristics": [
+      "Kecocokan rupa fisik SKU",
+      "Detail bentuk, tata letak, warna dan tanda perangkat pada visual sintetis"
+    ],
+    "alt_text": "Ilustrasi representatif laptop kerja",
+    "readiness_status": "SIAP"
+  },
+  {
+    "product_id": "kg-asus-vivobook-14-a1404vap-vips3851m-core-3-100u-512gb-ssd-8gb-ram-quiet-blue-abg-promo",
+    "frozen_name": "ASUS Vivobook 14 A1404VAP-VIPS3851M - Core 3-100U 512GB SSD 8GB RAM - Quiet Blue ABG Promo",
+    "brand": "ASUS",
+    "category_id": "laptop",
+    "category_label": "Laptop",
+    "subcategory_id": "laptop-kerja",
+    "subcategory_label": "Laptop Kerja",
+    "model": "A1404VAP-VIPS3851M",
+    "product_type": "laptop",
+    "archetype_id": "work-compact",
+    "primary_asset_id": "work-compact",
+    "fallback_asset_id": "fallback-laptop-kerja",
+    "representation_type": "CONTEXT_AWARE_SYNTHETIC",
+    "contextual_basis": "Kelas notebook ringkas ditunjukkan oleh keluarga dan kelas layar di judul beku atau nilai display yang tersimpan.",
+    "verified_characteristics": [
+      "Laptop Kerja",
+      "Kelas notebook ringkas ditunjukkan oleh keluarga dan kelas layar di judul beku atau nilai display yang tersimpan."
+    ],
+    "unknown_characteristics": [
+      "Kecocokan rupa fisik SKU",
+      "Detail bentuk, tata letak, warna dan tanda perangkat pada visual sintetis"
+    ],
+    "alt_text": "Ilustrasi representatif laptop kerja",
+    "readiness_status": "SIAP"
+  },
+  {
+    "product_id": "kg-colorful-rimbook-s1-core-i5-12450h-512gb-ssd-16gb-ram-uhd-graphics-grey",
+    "frozen_name": "COLORFUL RIMBOOK S1 - Core i5-12450H 512GB SSD 16GB RAM UHD Graphics - Grey",
+    "brand": "Colorful",
+    "category_id": "laptop",
+    "category_label": "Laptop",
+    "subcategory_id": "laptop-kerja",
+    "subcategory_label": "Laptop Kerja",
+    "model": "RIMBOOK S1",
+    "product_type": "laptop",
+    "archetype_id": "work-full",
+    "primary_asset_id": "work-full",
+    "fallback_asset_id": "fallback-laptop-kerja",
+    "representation_type": "PRODUCT_TYPE_ILLUSTRATION",
+    "contextual_basis": "Jenis laptop kerja didukung taksonomi beku. Tidak ada kelas ukuran yang dipakai untuk menentukan visual.",
+    "verified_characteristics": [
+      "Laptop Kerja",
+      "Jenis laptop kerja didukung taksonomi beku. Tidak ada kelas ukuran yang dipakai untuk menentukan visual."
+    ],
+    "unknown_characteristics": [
+      "Kecocokan rupa fisik SKU",
+      "Detail bentuk, tata letak, warna dan tanda perangkat pada visual sintetis"
+    ],
+    "alt_text": "Ilustrasi representatif laptop kerja",
+    "readiness_status": "SIAP"
+  },
+  {
+    "product_id": "kg-colorful-rimbook-s1-core-i5-12450h-512gb-ssd-16gb-ram-uhd-graphics-silver",
+    "frozen_name": "COLORFUL RIMBOOK S1 - Core i5-12450H 512GB SSD 16GB RAM UHD Graphics - Silver",
+    "brand": "Colorful",
+    "category_id": "laptop",
+    "category_label": "Laptop",
+    "subcategory_id": "laptop-kerja",
+    "subcategory_label": "Laptop Kerja",
+    "model": "RIMBOOK S1",
+    "product_type": "laptop",
+    "archetype_id": "work-full",
+    "primary_asset_id": "work-full",
+    "fallback_asset_id": "fallback-laptop-kerja",
+    "representation_type": "PRODUCT_TYPE_ILLUSTRATION",
+    "contextual_basis": "Jenis laptop kerja didukung taksonomi beku. Tidak ada kelas ukuran yang dipakai untuk menentukan visual.",
+    "verified_characteristics": [
+      "Laptop Kerja",
+      "Jenis laptop kerja didukung taksonomi beku. Tidak ada kelas ukuran yang dipakai untuk menentukan visual."
+    ],
+    "unknown_characteristics": [
+      "Kecocokan rupa fisik SKU",
+      "Detail bentuk, tata letak, warna dan tanda perangkat pada visual sintetis"
+    ],
+    "alt_text": "Ilustrasi representatif laptop kerja",
+    "readiness_status": "SIAP"
+  },
+  {
+    "product_id": "kg-datafast-kabel-power-laptop-1-8m",
+    "frozen_name": "DATAFAST Kabel Power Laptop 1.8M",
+    "brand": "Datafast",
+    "category_id": "aksesori",
+    "category_label": "Aksesori",
+    "subcategory_id": "kabel-daya",
+    "subcategory_label": "Kabel Daya",
+    "model": null,
+    "product_type": "kabel-daya",
+    "archetype_id": "cable-ac",
+    "primary_asset_id": "cable-ac",
+    "fallback_asset_id": "fallback-kabel-daya",
+    "representation_type": "CONTEXT_AWARE_SYNTHETIC",
+    "contextual_basis": "Judul sumber dan taksonomi beku mendukung kabel daya untuk perangkat. Ujung disembunyikan.",
+    "verified_characteristics": [
+      "Kabel Daya",
+      "Judul sumber dan taksonomi beku mendukung kabel daya untuk perangkat. Ujung disembunyikan."
+    ],
+    "unknown_characteristics": [
+      "Kecocokan rupa fisik SKU",
+      "Detail bentuk, tata letak, warna dan tanda perangkat pada visual sintetis"
+    ],
+    "alt_text": "Ilustrasi representatif kabel daya",
+    "readiness_status": "SIAP"
+  },
+  {
+    "product_id": "kg-datafast-kabel-power-supply-cpu-komputer-1-8m",
+    "frozen_name": "DATAFAST Kabel Power Supply CPU Komputer 1.8M",
+    "brand": "Datafast",
+    "category_id": "aksesori",
+    "category_label": "Aksesori",
+    "subcategory_id": "kabel-daya",
+    "subcategory_label": "Kabel Daya",
+    "model": null,
+    "product_type": "kabel-daya",
+    "archetype_id": "cable-ac",
+    "primary_asset_id": "cable-ac",
+    "fallback_asset_id": "fallback-kabel-daya",
+    "representation_type": "CONTEXT_AWARE_SYNTHETIC",
+    "contextual_basis": "Judul sumber dan taksonomi beku mendukung kabel daya untuk perangkat. Ujung disembunyikan.",
+    "verified_characteristics": [
+      "Kabel Daya",
+      "Judul sumber dan taksonomi beku mendukung kabel daya untuk perangkat. Ujung disembunyikan."
+    ],
+    "unknown_characteristics": [
+      "Kecocokan rupa fisik SKU",
+      "Detail bentuk, tata letak, warna dan tanda perangkat pada visual sintetis"
+    ],
+    "alt_text": "Ilustrasi representatif kabel daya",
+    "readiness_status": "SIAP"
+  },
+  {
+    "product_id": "kg-datafast-kabel-power-supply-cpu-komputer-3m",
+    "frozen_name": "DATAFAST Kabel Power Supply CPU Komputer 3M",
+    "brand": "Datafast",
+    "category_id": "aksesori",
+    "category_label": "Aksesori",
+    "subcategory_id": "kabel-daya",
+    "subcategory_label": "Kabel Daya",
+    "model": null,
+    "product_type": "kabel-daya",
+    "archetype_id": "cable-ac",
+    "primary_asset_id": "cable-ac",
+    "fallback_asset_id": "fallback-kabel-daya",
+    "representation_type": "CONTEXT_AWARE_SYNTHETIC",
+    "contextual_basis": "Judul sumber dan taksonomi beku mendukung kabel daya untuk perangkat. Ujung disembunyikan.",
+    "verified_characteristics": [
+      "Kabel Daya",
+      "Judul sumber dan taksonomi beku mendukung kabel daya untuk perangkat. Ujung disembunyikan."
+    ],
+    "unknown_characteristics": [
+      "Kecocokan rupa fisik SKU",
+      "Detail bentuk, tata letak, warna dan tanda perangkat pada visual sintetis"
+    ],
+    "alt_text": "Ilustrasi representatif kabel daya",
+    "readiness_status": "SIAP"
+  },
+  {
+    "product_id": "kg-datafast-kabel-power-supply-cpu-komputer-5m",
+    "frozen_name": "DATAFAST Kabel Power Supply CPU Komputer 5M",
+    "brand": "Datafast",
+    "category_id": "aksesori",
+    "category_label": "Aksesori",
+    "subcategory_id": "kabel-daya",
+    "subcategory_label": "Kabel Daya",
+    "model": null,
+    "product_type": "kabel-daya",
+    "archetype_id": "cable-ac",
+    "primary_asset_id": "cable-ac",
+    "fallback_asset_id": "fallback-kabel-daya",
+    "representation_type": "CONTEXT_AWARE_SYNTHETIC",
+    "contextual_basis": "Judul sumber dan taksonomi beku mendukung kabel daya untuk perangkat. Ujung disembunyikan.",
+    "verified_characteristics": [
+      "Kabel Daya",
+      "Judul sumber dan taksonomi beku mendukung kabel daya untuk perangkat. Ujung disembunyikan."
+    ],
+    "unknown_characteristics": [
+      "Kecocokan rupa fisik SKU",
+      "Detail bentuk, tata letak, warna dan tanda perangkat pada visual sintetis"
+    ],
+    "alt_text": "Ilustrasi representatif kabel daya",
+    "readiness_status": "SIAP"
+  },
+  {
+    "product_id": "kg-hp-14-em0320au-ryzen-3-7320u-512gb-ssd-8gb-ram-silver-gratis-gopay",
+    "frozen_name": "HP 14-EM0320AU - Ryzen 3-7320U 512GB SSD 8GB RAM - Silver Gratis Gopay",
+    "brand": "HP",
+    "category_id": "laptop",
+    "category_label": "Laptop",
+    "subcategory_id": "laptop-kerja",
+    "subcategory_label": "Laptop Kerja",
+    "model": "14-EM0320AU",
+    "product_type": "laptop",
+    "archetype_id": "work-compact",
+    "primary_asset_id": "work-compact",
+    "fallback_asset_id": "fallback-laptop-kerja",
+    "representation_type": "CONTEXT_AWARE_SYNTHETIC",
+    "contextual_basis": "Kelas notebook ringkas ditunjukkan oleh keluarga dan kelas layar di judul beku atau nilai display yang tersimpan.",
+    "verified_characteristics": [
+      "Laptop Kerja",
+      "Kelas notebook ringkas ditunjukkan oleh keluarga dan kelas layar di judul beku atau nilai display yang tersimpan."
+    ],
+    "unknown_characteristics": [
+      "Kecocokan rupa fisik SKU",
+      "Detail bentuk, tata letak, warna dan tanda perangkat pada visual sintetis"
+    ],
+    "alt_text": "Ilustrasi representatif laptop kerja",
+    "readiness_status": "SIAP"
+  },
+  {
+    "product_id": "kg-hp-14-em0321au-ryzen-3-7320u-512gb-ssd-8gb-ram-gold-gratis-gopay",
+    "frozen_name": "HP 14-EM0321AU Ryzen 3-7320U 512GB SSD 8GB RAM - Gold Gratis Gopay",
+    "brand": "HP",
+    "category_id": "laptop",
+    "category_label": "Laptop",
+    "subcategory_id": "laptop-kerja",
+    "subcategory_label": "Laptop Kerja",
+    "model": "14-EM0321AU",
+    "product_type": "laptop",
+    "archetype_id": "work-compact",
+    "primary_asset_id": "work-compact",
+    "fallback_asset_id": "fallback-laptop-kerja",
+    "representation_type": "CONTEXT_AWARE_SYNTHETIC",
+    "contextual_basis": "Kelas notebook ringkas ditunjukkan oleh keluarga dan kelas layar di judul beku atau nilai display yang tersimpan.",
+    "verified_characteristics": [
+      "Laptop Kerja",
+      "Kelas notebook ringkas ditunjukkan oleh keluarga dan kelas layar di judul beku atau nilai display yang tersimpan."
+    ],
+    "unknown_characteristics": [
+      "Kecocokan rupa fisik SKU",
+      "Detail bentuk, tata letak, warna dan tanda perangkat pada visual sintetis"
+    ],
+    "alt_text": "Ilustrasi representatif laptop kerja",
+    "readiness_status": "SIAP"
+  },
+  {
+    "product_id": "kg-hp-14-em0530au-ryzen-5-7530u-512gb-ssd-8gb-ram-silver",
+    "frozen_name": "HP 14-EM0530AU - Ryzen 5 7530U 512GB SSD 8GB RAM - Silver",
+    "brand": "HP",
+    "category_id": "laptop",
+    "category_label": "Laptop",
+    "subcategory_id": "laptop-kerja",
+    "subcategory_label": "Laptop Kerja",
+    "model": "14-EM0530AU",
+    "product_type": "laptop",
+    "archetype_id": "work-compact",
+    "primary_asset_id": "work-compact",
+    "fallback_asset_id": "fallback-laptop-kerja",
+    "representation_type": "CONTEXT_AWARE_SYNTHETIC",
+    "contextual_basis": "Kelas notebook ringkas ditunjukkan oleh keluarga dan kelas layar di judul beku atau nilai display yang tersimpan.",
+    "verified_characteristics": [
+      "Laptop Kerja",
+      "Kelas notebook ringkas ditunjukkan oleh keluarga dan kelas layar di judul beku atau nilai display yang tersimpan."
+    ],
+    "unknown_characteristics": [
+      "Kecocokan rupa fisik SKU",
+      "Detail bentuk, tata letak, warna dan tanda perangkat pada visual sintetis"
+    ],
+    "alt_text": "Ilustrasi representatif laptop kerja",
+    "readiness_status": "SIAP"
+  },
+  {
+    "product_id": "kg-hp-14-em0531au-ryzen-5-7530u-512gb-ssd-8gb-ram-gold",
+    "frozen_name": "HP 14-EM0531AU - Ryzen 5 7530U 512GB SSD 8GB RAM - Gold",
+    "brand": "HP",
+    "category_id": "laptop",
+    "category_label": "Laptop",
+    "subcategory_id": "laptop-kerja",
+    "subcategory_label": "Laptop Kerja",
+    "model": "14-EM0531AU",
+    "product_type": "laptop",
+    "archetype_id": "work-compact",
+    "primary_asset_id": "work-compact",
+    "fallback_asset_id": "fallback-laptop-kerja",
+    "representation_type": "CONTEXT_AWARE_SYNTHETIC",
+    "contextual_basis": "Kelas notebook ringkas ditunjukkan oleh keluarga dan kelas layar di judul beku atau nilai display yang tersimpan.",
+    "verified_characteristics": [
+      "Laptop Kerja",
+      "Kelas notebook ringkas ditunjukkan oleh keluarga dan kelas layar di judul beku atau nilai display yang tersimpan."
+    ],
+    "unknown_characteristics": [
+      "Kecocokan rupa fisik SKU",
+      "Detail bentuk, tata letak, warna dan tanda perangkat pada visual sintetis"
+    ],
+    "alt_text": "Ilustrasi representatif laptop kerja",
+    "readiness_status": "SIAP"
+  },
+  {
+    "product_id": "kg-hp-14-ep0261tu-core-i3-1315u-512gb-ssd-8gb-ram-silver",
+    "frozen_name": "HP 14-EP0261TU - Core i3-1315U 512GB SSD 8GB RAM - Silver",
+    "brand": "HP",
+    "category_id": "laptop",
+    "category_label": "Laptop",
+    "subcategory_id": "laptop-kerja",
+    "subcategory_label": "Laptop Kerja",
+    "model": "14-EP0261TU",
+    "product_type": "laptop",
+    "archetype_id": "work-compact",
+    "primary_asset_id": "work-compact",
+    "fallback_asset_id": "fallback-laptop-kerja",
+    "representation_type": "CONTEXT_AWARE_SYNTHETIC",
+    "contextual_basis": "Kelas notebook ringkas ditunjukkan oleh keluarga dan kelas layar di judul beku atau nilai display yang tersimpan.",
+    "verified_characteristics": [
+      "Laptop Kerja",
+      "Kelas notebook ringkas ditunjukkan oleh keluarga dan kelas layar di judul beku atau nilai display yang tersimpan."
+    ],
+    "unknown_characteristics": [
+      "Kecocokan rupa fisik SKU",
+      "Detail bentuk, tata letak, warna dan tanda perangkat pada visual sintetis"
+    ],
+    "alt_text": "Ilustrasi representatif laptop kerja",
+    "readiness_status": "SIAP"
+  },
+  {
+    "product_id": "kg-hp-hyperx-omen-16-ap1888ax-valorant-limited-edition-gratis-gopay",
+    "frozen_name": "HP HyperX OMEN 16 AP1888AX - VALORANT Limited Edition Gratis Gopay",
+    "brand": "HP",
+    "category_id": "laptop",
+    "category_label": "Laptop",
+    "subcategory_id": "laptop-gaming",
+    "subcategory_label": "Laptop Gaming",
+    "model": "AP1888AX",
+    "product_type": "laptop",
+    "archetype_id": "gaming-large",
+    "primary_asset_id": "gaming-large",
+    "fallback_asset_id": "fallback-laptop-gaming",
+    "representation_type": "CONTEXT_AWARE_SYNTHETIC",
+    "contextual_basis": "Nama keluarga gaming dari judul beku menunjukkan konteks kelas 16. Tidak menyimpulkan dimensi sasis.",
+    "verified_characteristics": [
+      "Laptop Gaming",
+      "Nama keluarga gaming dari judul beku menunjukkan konteks kelas 16. Tidak menyimpulkan dimensi sasis."
+    ],
+    "unknown_characteristics": [
+      "Kecocokan rupa fisik SKU",
+      "Detail bentuk, tata letak, warna dan tanda perangkat pada visual sintetis"
+    ],
+    "alt_text": "Ilustrasi representatif laptop gaming",
+    "readiness_status": "SIAP"
+  },
+  {
+    "product_id": "kg-hp-victus-15-fa2666tx",
+    "frozen_name": "HP VICTUS 15 FA2666TX",
+    "brand": "HP",
+    "category_id": "laptop",
+    "category_label": "Laptop",
+    "subcategory_id": "laptop-gaming",
+    "subcategory_label": "Laptop Gaming",
+    "model": "FA2666TX",
+    "product_type": "laptop",
+    "archetype_id": "gaming-standard",
+    "primary_asset_id": "gaming-standard",
+    "fallback_asset_id": "fallback-laptop-gaming",
+    "representation_type": "PRODUCT_TYPE_ILLUSTRATION",
+    "contextual_basis": "Jenis gaming notebook terverifikasi lewat kategori sumber. Bentuk dan pencahayaan hanya ilustratif.",
+    "verified_characteristics": [
+      "Laptop Gaming",
+      "Jenis gaming notebook terverifikasi lewat kategori sumber. Bentuk dan pencahayaan hanya ilustratif."
+    ],
+    "unknown_characteristics": [
+      "Kecocokan rupa fisik SKU",
+      "Detail bentuk, tata letak, warna dan tanda perangkat pada visual sintetis"
+    ],
+    "alt_text": "Ilustrasi representatif laptop gaming",
+    "readiness_status": "SIAP"
+  },
+  {
+    "product_id": "kg-kingston-nv3-1tb-m-2-2280-nvme-pcie-gen4-x4-ssd",
+    "frozen_name": "Kingston NV3 1TB M.2 2280 NVMe PCIe Gen4 X4 SSD",
+    "brand": "Kingston",
+    "category_id": "komponen-pc",
+    "category_label": "Komponen PC",
+    "subcategory_id": "ssd",
+    "subcategory_label": "SSD",
+    "model": "NV3",
+    "product_type": "ssd",
+    "archetype_id": "ssd-m2",
+    "primary_asset_id": "ssd-m2",
+    "fallback_asset_id": "fallback-ssd",
+    "representation_type": "CONTEXT_AWARE_SYNTHETIC",
+    "contextual_basis": "Spesifikasi beku form_factor: M.2 2280.",
+    "verified_characteristics": [
+      "SSD",
+      "Spesifikasi beku form_factor: M.2 2280."
+    ],
+    "unknown_characteristics": [
+      "Kecocokan rupa fisik SKU",
+      "Detail bentuk, tata letak, warna dan tanda perangkat pada visual sintetis"
+    ],
+    "alt_text": "Ilustrasi representatif ssd",
+    "readiness_status": "SIAP"
+  },
+  {
+    "product_id": "kg-kingston-nv3-500gb-m-2-2280-nvme-pcie-gen4-x4-ssd",
+    "frozen_name": "Kingston NV3 500GB M.2 2280 NVMe PCIe Gen4 X4 SSD",
+    "brand": "Kingston",
+    "category_id": "komponen-pc",
+    "category_label": "Komponen PC",
+    "subcategory_id": "ssd",
+    "subcategory_label": "SSD",
+    "model": "NV3",
+    "product_type": "ssd",
+    "archetype_id": "ssd-m2",
+    "primary_asset_id": "ssd-m2",
+    "fallback_asset_id": "fallback-ssd",
+    "representation_type": "CONTEXT_AWARE_SYNTHETIC",
+    "contextual_basis": "Spesifikasi beku form_factor: M.2 2280.",
+    "verified_characteristics": [
+      "SSD",
+      "Spesifikasi beku form_factor: M.2 2280."
+    ],
+    "unknown_characteristics": [
+      "Kecocokan rupa fisik SKU",
+      "Detail bentuk, tata letak, warna dan tanda perangkat pada visual sintetis"
+    ],
+    "alt_text": "Ilustrasi representatif ssd",
+    "readiness_status": "SIAP"
+  },
+  {
+    "product_id": "kg-lenovo-legion-5-15iax10-64id",
+    "frozen_name": "LENOVO LEGION 5 15IAX10-64ID",
+    "brand": "Lenovo",
+    "category_id": "laptop",
+    "category_label": "Laptop",
+    "subcategory_id": "laptop-gaming",
+    "subcategory_label": "Laptop Gaming",
+    "model": "15IAX10-64ID",
+    "product_type": "laptop",
+    "archetype_id": "gaming-standard",
+    "primary_asset_id": "gaming-standard",
+    "fallback_asset_id": "fallback-laptop-gaming",
+    "representation_type": "PRODUCT_TYPE_ILLUSTRATION",
+    "contextual_basis": "Jenis gaming notebook terverifikasi lewat kategori sumber. Bentuk dan pencahayaan hanya ilustratif.",
+    "verified_characteristics": [
+      "Laptop Gaming",
+      "Jenis gaming notebook terverifikasi lewat kategori sumber. Bentuk dan pencahayaan hanya ilustratif."
+    ],
+    "unknown_characteristics": [
+      "Kecocokan rupa fisik SKU",
+      "Detail bentuk, tata letak, warna dan tanda perangkat pada visual sintetis"
+    ],
+    "alt_text": "Ilustrasi representatif laptop gaming",
+    "readiness_status": "SIAP"
+  },
+  {
+    "product_id": "kg-lenovo-legion-5-15iax11-14id",
+    "frozen_name": "LENOVO LEGION 5 15IAX11-14ID",
+    "brand": "Lenovo",
+    "category_id": "laptop",
+    "category_label": "Laptop",
+    "subcategory_id": "laptop-gaming",
+    "subcategory_label": "Laptop Gaming",
+    "model": "15IAX11-14ID",
+    "product_type": "laptop",
+    "archetype_id": "gaming-standard",
+    "primary_asset_id": "gaming-standard",
+    "fallback_asset_id": "fallback-laptop-gaming",
+    "representation_type": "PRODUCT_TYPE_ILLUSTRATION",
+    "contextual_basis": "Jenis gaming notebook terverifikasi lewat kategori sumber. Bentuk dan pencahayaan hanya ilustratif.",
+    "verified_characteristics": [
+      "Laptop Gaming",
+      "Jenis gaming notebook terverifikasi lewat kategori sumber. Bentuk dan pencahayaan hanya ilustratif."
+    ],
+    "unknown_characteristics": [
+      "Kecocokan rupa fisik SKU",
+      "Detail bentuk, tata letak, warna dan tanda perangkat pada visual sintetis"
+    ],
+    "alt_text": "Ilustrasi representatif laptop gaming",
+    "readiness_status": "SIAP"
+  },
+  {
+    "product_id": "kg-lenovo-legion-7-16iax10-6aid",
+    "frozen_name": "LENOVO LEGION 7 16IAX10-6AID",
+    "brand": "Lenovo",
+    "category_id": "laptop",
+    "category_label": "Laptop",
+    "subcategory_id": "laptop-gaming",
+    "subcategory_label": "Laptop Gaming",
+    "model": "16IAX10-6AID",
+    "product_type": "laptop",
+    "archetype_id": "gaming-standard",
+    "primary_asset_id": "gaming-standard",
+    "fallback_asset_id": "fallback-laptop-gaming",
+    "representation_type": "PRODUCT_TYPE_ILLUSTRATION",
+    "contextual_basis": "Jenis gaming notebook terverifikasi lewat kategori sumber. Bentuk dan pencahayaan hanya ilustratif.",
+    "verified_characteristics": [
+      "Laptop Gaming",
+      "Jenis gaming notebook terverifikasi lewat kategori sumber. Bentuk dan pencahayaan hanya ilustratif."
+    ],
+    "unknown_characteristics": [
+      "Kecocokan rupa fisik SKU",
+      "Detail bentuk, tata letak, warna dan tanda perangkat pada visual sintetis"
+    ],
+    "alt_text": "Ilustrasi representatif laptop gaming",
+    "readiness_status": "SIAP"
+  },
+  {
+    "product_id": "kg-lenovo-loq-15ahp11-0sid",
+    "frozen_name": "LENOVO LOQ 15AHP11-0SID",
+    "brand": "Lenovo",
+    "category_id": "laptop",
+    "category_label": "Laptop",
+    "subcategory_id": "laptop-gaming",
+    "subcategory_label": "Laptop Gaming",
+    "model": "15AHP11-0SID",
+    "product_type": "laptop",
+    "archetype_id": "gaming-standard",
+    "primary_asset_id": "gaming-standard",
+    "fallback_asset_id": "fallback-laptop-gaming",
+    "representation_type": "PRODUCT_TYPE_ILLUSTRATION",
+    "contextual_basis": "Jenis gaming notebook terverifikasi lewat kategori sumber. Bentuk dan pencahayaan hanya ilustratif.",
+    "verified_characteristics": [
+      "Laptop Gaming",
+      "Jenis gaming notebook terverifikasi lewat kategori sumber. Bentuk dan pencahayaan hanya ilustratif."
+    ],
+    "unknown_characteristics": [
+      "Kecocokan rupa fisik SKU",
+      "Detail bentuk, tata letak, warna dan tanda perangkat pada visual sintetis"
+    ],
+    "alt_text": "Ilustrasi representatif laptop gaming",
+    "readiness_status": "SIAP"
+  },
+  {
+    "product_id": "kg-lenovo-loq-15ahp11-0tid",
+    "frozen_name": "LENOVO LOQ 15AHP11-0TID",
+    "brand": "Lenovo",
+    "category_id": "laptop",
+    "category_label": "Laptop",
+    "subcategory_id": "laptop-gaming",
+    "subcategory_label": "Laptop Gaming",
+    "model": "15AHP11-0TID",
+    "product_type": "laptop",
+    "archetype_id": "gaming-standard",
+    "primary_asset_id": "gaming-standard",
+    "fallback_asset_id": "fallback-laptop-gaming",
+    "representation_type": "PRODUCT_TYPE_ILLUSTRATION",
+    "contextual_basis": "Jenis gaming notebook terverifikasi lewat kategori sumber. Bentuk dan pencahayaan hanya ilustratif.",
+    "verified_characteristics": [
+      "Laptop Gaming",
+      "Jenis gaming notebook terverifikasi lewat kategori sumber. Bentuk dan pencahayaan hanya ilustratif."
+    ],
+    "unknown_characteristics": [
+      "Kecocokan rupa fisik SKU",
+      "Detail bentuk, tata letak, warna dan tanda perangkat pada visual sintetis"
+    ],
+    "alt_text": "Ilustrasi representatif laptop gaming",
+    "readiness_status": "SIAP"
+  },
+  {
+    "product_id": "kg-lenovo-loq-15arp10e-1bid",
+    "frozen_name": "LENOVO LOQ 15ARP10E-1BID",
+    "brand": "Lenovo",
+    "category_id": "laptop",
+    "category_label": "Laptop",
+    "subcategory_id": "laptop-gaming",
+    "subcategory_label": "Laptop Gaming",
+    "model": "15ARP10E-1BID",
+    "product_type": "laptop",
+    "archetype_id": "gaming-standard",
+    "primary_asset_id": "gaming-standard",
+    "fallback_asset_id": "fallback-laptop-gaming",
+    "representation_type": "PRODUCT_TYPE_ILLUSTRATION",
+    "contextual_basis": "Jenis gaming notebook terverifikasi lewat kategori sumber. Bentuk dan pencahayaan hanya ilustratif.",
+    "verified_characteristics": [
+      "Laptop Gaming",
+      "Jenis gaming notebook terverifikasi lewat kategori sumber. Bentuk dan pencahayaan hanya ilustratif."
+    ],
+    "unknown_characteristics": [
+      "Kecocokan rupa fisik SKU",
+      "Detail bentuk, tata letak, warna dan tanda perangkat pada visual sintetis"
+    ],
+    "alt_text": "Ilustrasi representatif laptop gaming",
+    "readiness_status": "SIAP"
+  },
+  {
+    "product_id": "kg-lenovo-loq-15iph11e-0did",
+    "frozen_name": "LENOVO LOQ 15IPH11E-0DID",
+    "brand": "Lenovo",
+    "category_id": "laptop",
+    "category_label": "Laptop",
+    "subcategory_id": "laptop-gaming",
+    "subcategory_label": "Laptop Gaming",
+    "model": "15IPH11E-0DID",
+    "product_type": "laptop",
+    "archetype_id": "gaming-standard",
+    "primary_asset_id": "gaming-standard",
+    "fallback_asset_id": "fallback-laptop-gaming",
+    "representation_type": "PRODUCT_TYPE_ILLUSTRATION",
+    "contextual_basis": "Jenis gaming notebook terverifikasi lewat kategori sumber. Bentuk dan pencahayaan hanya ilustratif.",
+    "verified_characteristics": [
+      "Laptop Gaming",
+      "Jenis gaming notebook terverifikasi lewat kategori sumber. Bentuk dan pencahayaan hanya ilustratif."
+    ],
+    "unknown_characteristics": [
+      "Kecocokan rupa fisik SKU",
+      "Detail bentuk, tata letak, warna dan tanda perangkat pada visual sintetis"
+    ],
+    "alt_text": "Ilustrasi representatif laptop gaming",
+    "readiness_status": "SIAP"
+  },
+  {
+    "product_id": "kg-lenovo-loq-15irh11e-50id",
+    "frozen_name": "LENOVO LOQ 15IRH11E-50ID",
+    "brand": "Lenovo",
+    "category_id": "laptop",
+    "category_label": "Laptop",
+    "subcategory_id": "laptop-gaming",
+    "subcategory_label": "Laptop Gaming",
+    "model": "15IRH11E-50ID",
+    "product_type": "laptop",
+    "archetype_id": "gaming-standard",
+    "primary_asset_id": "gaming-standard",
+    "fallback_asset_id": "fallback-laptop-gaming",
+    "representation_type": "PRODUCT_TYPE_ILLUSTRATION",
+    "contextual_basis": "Jenis gaming notebook terverifikasi lewat kategori sumber. Bentuk dan pencahayaan hanya ilustratif.",
+    "verified_characteristics": [
+      "Laptop Gaming",
+      "Jenis gaming notebook terverifikasi lewat kategori sumber. Bentuk dan pencahayaan hanya ilustratif."
+    ],
+    "unknown_characteristics": [
+      "Kecocokan rupa fisik SKU",
+      "Detail bentuk, tata letak, warna dan tanda perangkat pada visual sintetis"
+    ],
+    "alt_text": "Ilustrasi representatif laptop gaming",
+    "readiness_status": "SIAP"
+  },
+  {
+    "product_id": "kg-lexar-nq780-2tb-m-2-nvme-pcie-gen4-x4-ssd",
+    "frozen_name": "Lexar NQ780 2TB M.2 NVMe PCIe Gen4 x4 SSD",
+    "brand": "Lexar",
+    "category_id": "komponen-pc",
+    "category_label": "Komponen PC",
+    "subcategory_id": "ssd",
+    "subcategory_label": "SSD",
+    "model": "NQ780",
+    "product_type": "ssd",
+    "archetype_id": "ssd-m2",
+    "primary_asset_id": "ssd-m2",
+    "fallback_asset_id": "fallback-ssd",
+    "representation_type": "CONTEXT_AWARE_SYNTHETIC",
+    "contextual_basis": "Spesifikasi beku form_factor: M.2 2280.",
+    "verified_characteristics": [
+      "SSD",
+      "Spesifikasi beku form_factor: M.2 2280."
+    ],
+    "unknown_characteristics": [
+      "Kecocokan rupa fisik SKU",
+      "Detail bentuk, tata letak, warna dan tanda perangkat pada visual sintetis"
+    ],
+    "alt_text": "Ilustrasi representatif ssd",
+    "readiness_status": "SIAP"
+  },
+  {
+    "product_id": "kg-lexar-ns100-256gb-2-5-sata-3-6gbps-ssd",
+    "frozen_name": "Lexar NS100 256GB 2.5 SATA 3 6Gbps SSD",
+    "brand": "Lexar",
+    "category_id": "komponen-pc",
+    "category_label": "Komponen PC",
+    "subcategory_id": "ssd",
+    "subcategory_label": "SSD",
+    "model": "NS100",
+    "product_type": "ssd",
+    "archetype_id": "ssd-sata",
+    "primary_asset_id": "ssd-sata",
+    "fallback_asset_id": "fallback-ssd",
+    "representation_type": "CONTEXT_AWARE_SYNTHETIC",
+    "contextual_basis": "Spesifikasi beku form_factor: 2.5.",
+    "verified_characteristics": [
+      "SSD",
+      "Spesifikasi beku form_factor: 2.5."
+    ],
+    "unknown_characteristics": [
+      "Kecocokan rupa fisik SKU",
+      "Detail bentuk, tata letak, warna dan tanda perangkat pada visual sintetis"
+    ],
+    "alt_text": "Ilustrasi representatif ssd",
+    "readiness_status": "SIAP"
+  },
+  {
+    "product_id": "kg-msi-15-a13ve-2470id-cyborg",
+    "frozen_name": "MSI 15 A13VE-2470ID - CYBORG",
+    "brand": "MSI",
+    "category_id": "laptop",
+    "category_label": "Laptop",
+    "subcategory_id": "laptop-gaming",
+    "subcategory_label": "Laptop Gaming",
+    "model": "A13VE-2470ID",
+    "product_type": "laptop",
+    "archetype_id": "gaming-standard",
+    "primary_asset_id": "gaming-standard",
+    "fallback_asset_id": "fallback-laptop-gaming",
+    "representation_type": "PRODUCT_TYPE_ILLUSTRATION",
+    "contextual_basis": "Jenis gaming notebook terverifikasi lewat kategori sumber. Bentuk dan pencahayaan hanya ilustratif.",
+    "verified_characteristics": [
+      "Laptop Gaming",
+      "Jenis gaming notebook terverifikasi lewat kategori sumber. Bentuk dan pencahayaan hanya ilustratif."
+    ],
+    "unknown_characteristics": [
+      "Kecocokan rupa fisik SKU",
+      "Detail bentuk, tata letak, warna dan tanda perangkat pada visual sintetis"
+    ],
+    "alt_text": "Ilustrasi representatif laptop gaming",
+    "readiness_status": "SIAP"
+  },
+  {
+    "product_id": "kg-msi-15-max-c13wfo-694id-cyborg",
+    "frozen_name": "MSI 15 MAX C13WFO-694ID - CYBORG",
+    "brand": "MSI",
+    "category_id": "laptop",
+    "category_label": "Laptop",
+    "subcategory_id": "laptop-gaming",
+    "subcategory_label": "Laptop Gaming",
+    "model": "C13WFO-694ID",
+    "product_type": "laptop",
+    "archetype_id": "gaming-standard",
+    "primary_asset_id": "gaming-standard",
+    "fallback_asset_id": "fallback-laptop-gaming",
+    "representation_type": "PRODUCT_TYPE_ILLUSTRATION",
+    "contextual_basis": "Jenis gaming notebook terverifikasi lewat kategori sumber. Bentuk dan pencahayaan hanya ilustratif.",
+    "verified_characteristics": [
+      "Laptop Gaming",
+      "Jenis gaming notebook terverifikasi lewat kategori sumber. Bentuk dan pencahayaan hanya ilustratif."
+    ],
+    "unknown_characteristics": [
+      "Kecocokan rupa fisik SKU",
+      "Detail bentuk, tata letak, warna dan tanda perangkat pada visual sintetis"
+    ],
+    "alt_text": "Ilustrasi representatif laptop gaming",
+    "readiness_status": "SIAP"
+  },
+  {
+    "product_id": "kg-msi-16-hx-b2wh-253id-raider",
+    "frozen_name": "MSI 16 HX B2WH-253ID - RAIDER",
+    "brand": "MSI",
+    "category_id": "laptop",
+    "category_label": "Laptop",
+    "subcategory_id": "laptop-gaming",
+    "subcategory_label": "Laptop Gaming",
+    "model": "B2WH-253ID",
+    "product_type": "laptop",
+    "archetype_id": "gaming-standard",
+    "primary_asset_id": "gaming-standard",
+    "fallback_asset_id": "fallback-laptop-gaming",
+    "representation_type": "PRODUCT_TYPE_ILLUSTRATION",
+    "contextual_basis": "Jenis gaming notebook terverifikasi lewat kategori sumber. Bentuk dan pencahayaan hanya ilustratif.",
+    "verified_characteristics": [
+      "Laptop Gaming",
+      "Jenis gaming notebook terverifikasi lewat kategori sumber. Bentuk dan pencahayaan hanya ilustratif."
+    ],
+    "unknown_characteristics": [
+      "Kecocokan rupa fisik SKU",
+      "Detail bentuk, tata letak, warna dan tanda perangkat pada visual sintetis"
+    ],
+    "alt_text": "Ilustrasi representatif laptop gaming",
+    "readiness_status": "SIAP"
+  },
+  {
+    "product_id": "kg-msi-16-hx-e14wfk-090id-crosshair",
+    "frozen_name": "MSI 16 HX E14WFK-090ID - CROSSHAIR",
+    "brand": "MSI",
+    "category_id": "laptop",
+    "category_label": "Laptop",
+    "subcategory_id": "laptop-gaming",
+    "subcategory_label": "Laptop Gaming",
+    "model": "E14WFK-090ID",
+    "product_type": "laptop",
+    "archetype_id": "gaming-standard",
+    "primary_asset_id": "gaming-standard",
+    "fallback_asset_id": "fallback-laptop-gaming",
+    "representation_type": "PRODUCT_TYPE_ILLUSTRATION",
+    "contextual_basis": "Jenis gaming notebook terverifikasi lewat kategori sumber. Bentuk dan pencahayaan hanya ilustratif.",
+    "verified_characteristics": [
+      "Laptop Gaming",
+      "Jenis gaming notebook terverifikasi lewat kategori sumber. Bentuk dan pencahayaan hanya ilustratif."
+    ],
+    "unknown_characteristics": [
+      "Kecocokan rupa fisik SKU",
+      "Detail bentuk, tata letak, warna dan tanda perangkat pada visual sintetis"
+    ],
+    "alt_text": "Ilustrasi representatif laptop gaming",
+    "readiness_status": "SIAP"
+  },
+  {
+    "product_id": "kg-msi-spatium-m450-1tb-m-2-nvme-pcie-gen4-x4-v1-ssd",
+    "frozen_name": "MSI SPATIUM M450 1TB M.2 NVMe PCIe Gen4 X4 V1 SSD",
+    "brand": "MSI",
+    "category_id": "komponen-pc",
+    "category_label": "Komponen PC",
+    "subcategory_id": "ssd",
+    "subcategory_label": "SSD",
+    "model": "SPATIUM M450",
+    "product_type": "ssd",
+    "archetype_id": "ssd-m2",
+    "primary_asset_id": "ssd-m2",
+    "fallback_asset_id": "fallback-ssd",
+    "representation_type": "CONTEXT_AWARE_SYNTHETIC",
+    "contextual_basis": "Spesifikasi beku form_factor: M.2 2280.",
+    "verified_characteristics": [
+      "SSD",
+      "Spesifikasi beku form_factor: M.2 2280."
+    ],
+    "unknown_characteristics": [
+      "Kecocokan rupa fisik SKU",
+      "Detail bentuk, tata letak, warna dan tanda perangkat pada visual sintetis"
+    ],
+    "alt_text": "Ilustrasi representatif ssd",
+    "readiness_status": "SIAP"
+  },
+  {
+    "product_id": "kg-msi-spatium-m450-500gb-m-2-nvme-pcie-gen4-x4-ssd",
+    "frozen_name": "MSI SPATIUM M450 500GB M.2 NVMe PCIe Gen4 X4 SSD",
+    "brand": "MSI",
+    "category_id": "komponen-pc",
+    "category_label": "Komponen PC",
+    "subcategory_id": "ssd",
+    "subcategory_label": "SSD",
+    "model": "SPATIUM M450",
+    "product_type": "ssd",
+    "archetype_id": "ssd-m2",
+    "primary_asset_id": "ssd-m2",
+    "fallback_asset_id": "fallback-ssd",
+    "representation_type": "CONTEXT_AWARE_SYNTHETIC",
+    "contextual_basis": "Spesifikasi beku form_factor: M.2 2280.",
+    "verified_characteristics": [
+      "SSD",
+      "Spesifikasi beku form_factor: M.2 2280."
+    ],
+    "unknown_characteristics": [
+      "Kecocokan rupa fisik SKU",
+      "Detail bentuk, tata letak, warna dan tanda perangkat pada visual sintetis"
+    ],
+    "alt_text": "Ilustrasi representatif ssd",
+    "readiness_status": "SIAP"
+  },
+  {
+    "product_id": "kg-nyk-cable-power-ac-1-5m",
+    "frozen_name": "NYK Cable Power AC 1.5M",
+    "brand": "NYK",
+    "category_id": "aksesori",
+    "category_label": "Aksesori",
+    "subcategory_id": "kabel-daya",
+    "subcategory_label": "Kabel Daya",
+    "model": null,
+    "product_type": "kabel-daya",
+    "archetype_id": "cable-ac",
+    "primary_asset_id": "cable-ac",
+    "fallback_asset_id": "fallback-kabel-daya",
+    "representation_type": "CONTEXT_AWARE_SYNTHETIC",
+    "contextual_basis": "Judul sumber dan taksonomi beku mendukung kabel daya untuk perangkat. Ujung disembunyikan.",
+    "verified_characteristics": [
+      "Kabel Daya",
+      "Judul sumber dan taksonomi beku mendukung kabel daya untuk perangkat. Ujung disembunyikan."
+    ],
+    "unknown_characteristics": [
+      "Kecocokan rupa fisik SKU",
+      "Detail bentuk, tata letak, warna dan tanda perangkat pada visual sintetis"
+    ],
+    "alt_text": "Ilustrasi representatif kabel daya",
+    "readiness_status": "SIAP"
+  },
+  {
+    "product_id": "kg-nyk-cable-power-ac-3m",
+    "frozen_name": "NYK Cable Power AC 3M",
+    "brand": "NYK",
+    "category_id": "aksesori",
+    "category_label": "Aksesori",
+    "subcategory_id": "kabel-daya",
+    "subcategory_label": "Kabel Daya",
+    "model": null,
+    "product_type": "kabel-daya",
+    "archetype_id": "cable-ac",
+    "primary_asset_id": "cable-ac",
+    "fallback_asset_id": "fallback-kabel-daya",
+    "representation_type": "CONTEXT_AWARE_SYNTHETIC",
+    "contextual_basis": "Judul sumber dan taksonomi beku mendukung kabel daya untuk perangkat. Ujung disembunyikan.",
+    "verified_characteristics": [
+      "Kabel Daya",
+      "Judul sumber dan taksonomi beku mendukung kabel daya untuk perangkat. Ujung disembunyikan."
+    ],
+    "unknown_characteristics": [
+      "Kecocokan rupa fisik SKU",
+      "Detail bentuk, tata letak, warna dan tanda perangkat pada visual sintetis"
+    ],
+    "alt_text": "Ilustrasi representatif kabel daya",
+    "readiness_status": "SIAP"
+  },
+  {
+    "product_id": "kg-nyk-cable-power-laptop-3m",
+    "frozen_name": "NYK Cable Power Laptop 3M",
+    "brand": "NYK",
+    "category_id": "aksesori",
+    "category_label": "Aksesori",
+    "subcategory_id": "kabel-daya",
+    "subcategory_label": "Kabel Daya",
+    "model": null,
+    "product_type": "kabel-daya",
+    "archetype_id": "cable-ac",
+    "primary_asset_id": "cable-ac",
+    "fallback_asset_id": "fallback-kabel-daya",
+    "representation_type": "CONTEXT_AWARE_SYNTHETIC",
+    "contextual_basis": "Judul sumber dan taksonomi beku mendukung kabel daya untuk perangkat. Ujung disembunyikan.",
+    "verified_characteristics": [
+      "Kabel Daya",
+      "Judul sumber dan taksonomi beku mendukung kabel daya untuk perangkat. Ujung disembunyikan."
+    ],
+    "unknown_characteristics": [
+      "Kecocokan rupa fisik SKU",
+      "Detail bentuk, tata letak, warna dan tanda perangkat pada visual sintetis"
+    ],
+    "alt_text": "Ilustrasi representatif kabel daya",
+    "readiness_status": "SIAP"
+  },
+  {
+    "product_id": "kg-olike-d104-66w-3in1-usb-micro-type-c-lightning-fast-charging-cable",
+    "frozen_name": "OLIKE D104 66W 3in1 USB Micro Type-C Lightning Fast Charging Cable",
+    "brand": "Olike",
+    "category_id": "aksesori",
+    "category_label": "Aksesori",
+    "subcategory_id": "kabel-daya",
+    "subcategory_label": "Kabel Daya",
+    "model": "D104",
+    "product_type": "kabel-daya",
+    "archetype_id": "cable-neutral",
+    "primary_asset_id": "cable-neutral",
+    "fallback_asset_id": "fallback-kabel-daya",
+    "representation_type": "PRODUCT_TYPE_ILLUSTRATION",
+    "contextual_basis": "Kabel pengisian sesuai taksonomi. Ilustrasi netral untuk konektor lain atau belum lengkap.",
+    "verified_characteristics": [
+      "Kabel Daya",
+      "Kabel pengisian sesuai taksonomi. Ilustrasi netral untuk konektor lain atau belum lengkap."
+    ],
+    "unknown_characteristics": [
+      "Kecocokan rupa fisik SKU",
+      "Detail bentuk, tata letak, warna dan tanda perangkat pada visual sintetis"
+    ],
+    "alt_text": "Ilustrasi representatif kabel daya",
+    "readiness_status": "SIAP"
+  },
+  {
+    "product_id": "kg-olike-d107cl-27w-mfi-usb-type-c-to-lightning-fast-charging-cable-1m",
+    "frozen_name": "OLIKE D107CL 27W MFI USB Type-C to Lightning Fast Charging Cable - 1M",
+    "brand": "Olike",
+    "category_id": "aksesori",
+    "category_label": "Aksesori",
+    "subcategory_id": "kabel-daya",
+    "subcategory_label": "Kabel Daya",
+    "model": "D107CL",
+    "product_type": "kabel-daya",
+    "archetype_id": "cable-neutral",
+    "primary_asset_id": "cable-neutral",
+    "fallback_asset_id": "fallback-kabel-daya",
+    "representation_type": "PRODUCT_TYPE_ILLUSTRATION",
+    "contextual_basis": "Kabel pengisian sesuai taksonomi. Ilustrasi netral untuk konektor lain atau belum lengkap.",
+    "verified_characteristics": [
+      "Kabel Daya",
+      "Kabel pengisian sesuai taksonomi. Ilustrasi netral untuk konektor lain atau belum lengkap."
+    ],
+    "unknown_characteristics": [
+      "Kecocokan rupa fisik SKU",
+      "Detail bentuk, tata letak, warna dan tanda perangkat pada visual sintetis"
+    ],
+    "alt_text": "Ilustrasi representatif kabel daya",
+    "readiness_status": "SIAP"
+  },
+  {
+    "product_id": "kg-patriot-p210-256gb-2-5-sata-iii-ssd",
+    "frozen_name": "PATRIOT P210 256GB 2.5\" SATA III SSD",
+    "brand": "Patriot",
+    "category_id": "komponen-pc",
+    "category_label": "Komponen PC",
+    "subcategory_id": "ssd",
+    "subcategory_label": "SSD",
+    "model": "P210",
+    "product_type": "ssd",
+    "archetype_id": "ssd-sata",
+    "primary_asset_id": "ssd-sata",
+    "fallback_asset_id": "fallback-ssd",
+    "representation_type": "CONTEXT_AWARE_SYNTHETIC",
+    "contextual_basis": "Spesifikasi beku form_factor: 2.5\".",
+    "verified_characteristics": [
+      "SSD",
+      "Spesifikasi beku form_factor: 2.5\"."
+    ],
+    "unknown_characteristics": [
+      "Kecocokan rupa fisik SKU",
+      "Detail bentuk, tata letak, warna dan tanda perangkat pada visual sintetis"
+    ],
+    "alt_text": "Ilustrasi representatif ssd",
+    "readiness_status": "SIAP"
+  },
+  {
+    "product_id": "kg-patriot-p210-512gb-2-5-sata-iii-ssd",
+    "frozen_name": "PATRIOT P210 512GB 2.5\" SATA III SSD",
+    "brand": "Patriot",
+    "category_id": "komponen-pc",
+    "category_label": "Komponen PC",
+    "subcategory_id": "ssd",
+    "subcategory_label": "SSD",
+    "model": "P210",
+    "product_type": "ssd",
+    "archetype_id": "ssd-sata",
+    "primary_asset_id": "ssd-sata",
+    "fallback_asset_id": "fallback-ssd",
+    "representation_type": "CONTEXT_AWARE_SYNTHETIC",
+    "contextual_basis": "Spesifikasi beku form_factor: 2.5\".",
+    "verified_characteristics": [
+      "SSD",
+      "Spesifikasi beku form_factor: 2.5\"."
+    ],
+    "unknown_characteristics": [
+      "Kecocokan rupa fisik SKU",
+      "Detail bentuk, tata letak, warna dan tanda perangkat pada visual sintetis"
+    ],
+    "alt_text": "Ilustrasi representatif ssd",
+    "readiness_status": "SIAP"
+  },
+  {
+    "product_id": "kg-pny-cs1031-500gb-m-2-nvme-pcie-gen3-x4-ssd",
+    "frozen_name": "PNY CS1031 500GB M.2 NVMe PCIe Gen3 x4 SSD",
+    "brand": "PNY",
+    "category_id": "komponen-pc",
+    "category_label": "Komponen PC",
+    "subcategory_id": "ssd",
+    "subcategory_label": "SSD",
+    "model": "CS1031",
+    "product_type": "ssd",
+    "archetype_id": "ssd-m2",
+    "primary_asset_id": "ssd-m2",
+    "fallback_asset_id": "fallback-ssd",
+    "representation_type": "CONTEXT_AWARE_SYNTHETIC",
+    "contextual_basis": "Spesifikasi beku form_factor: M.2.",
+    "verified_characteristics": [
+      "SSD",
+      "Spesifikasi beku form_factor: M.2."
+    ],
+    "unknown_characteristics": [
+      "Kecocokan rupa fisik SKU",
+      "Detail bentuk, tata letak, warna dan tanda perangkat pada visual sintetis"
+    ],
+    "alt_text": "Ilustrasi representatif ssd",
+    "readiness_status": "SIAP"
+  },
+  {
+    "product_id": "kg-pny-cs900-250gb-2-5-sata-iii-ssd",
+    "frozen_name": "PNY CS900 250GB 2.5\" SATA III SSD",
+    "brand": "PNY",
+    "category_id": "komponen-pc",
+    "category_label": "Komponen PC",
+    "subcategory_id": "ssd",
+    "subcategory_label": "SSD",
+    "model": "CS900",
+    "product_type": "ssd",
+    "archetype_id": "ssd-sata",
+    "primary_asset_id": "ssd-sata",
+    "fallback_asset_id": "fallback-ssd",
+    "representation_type": "CONTEXT_AWARE_SYNTHETIC",
+    "contextual_basis": "Spesifikasi beku form_factor: 2.5 inch.",
+    "verified_characteristics": [
+      "SSD",
+      "Spesifikasi beku form_factor: 2.5 inch."
+    ],
+    "unknown_characteristics": [
+      "Kecocokan rupa fisik SKU",
+      "Detail bentuk, tata letak, warna dan tanda perangkat pada visual sintetis"
+    ],
+    "alt_text": "Ilustrasi representatif ssd",
+    "readiness_status": "SIAP"
+  },
+  {
+    "product_id": "kg-rexus-cb10-usb-a-to-type-c-65w-fast-charging-silicone-cable-1m",
+    "frozen_name": "Rexus CB10 USB A To Type-C 65W Fast Charging Silicone Cable - 1M",
+    "brand": "Rexus",
+    "category_id": "aksesori",
+    "category_label": "Aksesori",
+    "subcategory_id": "kabel-daya",
+    "subcategory_label": "Kabel Daya",
+    "model": "CB10",
+    "product_type": "kabel-daya",
+    "archetype_id": "cable-a-c",
+    "primary_asset_id": "cable-a-c",
+    "fallback_asset_id": "fallback-kabel-daya",
+    "representation_type": "CONTEXT_AWARE_SYNTHETIC",
+    "contextual_basis": "Spesifikasi beku connector: USB A To Type-C.",
+    "verified_characteristics": [
+      "Kabel Daya",
+      "Spesifikasi beku connector: USB A To Type-C."
+    ],
+    "unknown_characteristics": [
+      "Kecocokan rupa fisik SKU",
+      "Detail bentuk, tata letak, warna dan tanda perangkat pada visual sintetis"
+    ],
+    "alt_text": "Ilustrasi representatif kabel daya",
+    "readiness_status": "SIAP"
+  },
+  {
+    "product_id": "kg-rexus-cb10-usb-type-c-to-type-c-65w-fast-charging-silicone-cable-1m",
+    "frozen_name": "Rexus CB10 USB Type-C To Type-C 65W Fast Charging Silicone Cable - 1M",
+    "brand": "Rexus",
+    "category_id": "aksesori",
+    "category_label": "Aksesori",
+    "subcategory_id": "kabel-daya",
+    "subcategory_label": "Kabel Daya",
+    "model": "CB10",
+    "product_type": "kabel-daya",
+    "archetype_id": "cable-c-c",
+    "primary_asset_id": "cable-c-c",
+    "fallback_asset_id": "fallback-kabel-daya",
+    "representation_type": "CONTEXT_AWARE_SYNTHETIC",
+    "contextual_basis": "Spesifikasi beku connector: USB Type-C To Type-C.",
+    "verified_characteristics": [
+      "Kabel Daya",
+      "Spesifikasi beku connector: USB Type-C To Type-C."
+    ],
+    "unknown_characteristics": [
+      "Kecocokan rupa fisik SKU",
+      "Detail bentuk, tata letak, warna dan tanda perangkat pada visual sintetis"
+    ],
+    "alt_text": "Ilustrasi representatif kabel daya",
+    "readiness_status": "SIAP"
+  },
+  {
+    "product_id": "kg-rexus-cb145c-cable-data-type-c-usb-fast-charging-1-meter",
+    "frozen_name": "Rexus CB145C Cable Data Type-C USB Fast Charging - 1 Meter",
+    "brand": "Rexus",
+    "category_id": "aksesori",
+    "category_label": "Aksesori",
+    "subcategory_id": "kabel-daya",
+    "subcategory_label": "Kabel Daya",
+    "model": "CB145C",
+    "product_type": "kabel-daya",
+    "archetype_id": "cable-neutral",
+    "primary_asset_id": "cable-neutral",
+    "fallback_asset_id": "fallback-kabel-daya",
+    "representation_type": "PRODUCT_TYPE_ILLUSTRATION",
+    "contextual_basis": "Kabel pengisian sesuai taksonomi. Ilustrasi netral untuk konektor lain atau belum lengkap.",
+    "verified_characteristics": [
+      "Kabel Daya",
+      "Kabel pengisian sesuai taksonomi. Ilustrasi netral untuk konektor lain atau belum lengkap."
+    ],
+    "unknown_characteristics": [
+      "Kecocokan rupa fisik SKU",
+      "Detail bentuk, tata letak, warna dan tanda perangkat pada visual sintetis"
+    ],
+    "alt_text": "Ilustrasi representatif kabel daya",
+    "readiness_status": "SIAP"
+  },
+  {
+    "product_id": "kg-rexus-cb170p-cable-type-c-usb-fast-charging-1-meter",
+    "frozen_name": "Rexus CB170P Cable Type-C USB Fast Charging - 1 Meter",
+    "brand": "Rexus",
+    "category_id": "aksesori",
+    "category_label": "Aksesori",
+    "subcategory_id": "kabel-daya",
+    "subcategory_label": "Kabel Daya",
+    "model": "CB170P",
+    "product_type": "kabel-daya",
+    "archetype_id": "cable-neutral",
+    "primary_asset_id": "cable-neutral",
+    "fallback_asset_id": "fallback-kabel-daya",
+    "representation_type": "PRODUCT_TYPE_ILLUSTRATION",
+    "contextual_basis": "Kabel pengisian sesuai taksonomi. Ilustrasi netral untuk konektor lain atau belum lengkap.",
+    "verified_characteristics": [
+      "Kabel Daya",
+      "Kabel pengisian sesuai taksonomi. Ilustrasi netral untuk konektor lain atau belum lengkap."
+    ],
+    "unknown_characteristics": [
+      "Kecocokan rupa fisik SKU",
+      "Detail bentuk, tata letak, warna dan tanda perangkat pada visual sintetis"
+    ],
+    "alt_text": "Ilustrasi representatif kabel daya",
+    "readiness_status": "SIAP"
+  },
+  {
+    "product_id": "kg-rexus-dbm-03-17-32-inch-single-arm-monitor-bracket-with-laptop-stand",
+    "frozen_name": "Rexus DBM-03 17-32 Inch Single Arm Monitor Bracket With Laptop Stand",
+    "brand": "Rexus",
+    "category_id": "aksesori",
+    "category_label": "Aksesori",
+    "subcategory_id": "dudukan-laptop",
+    "subcategory_label": "Dudukan Laptop",
+    "model": "DBM-03",
+    "product_type": "dudukan-laptop",
+    "archetype_id": "stand-arm",
+    "primary_asset_id": "stand-arm",
+    "fallback_asset_id": "fallback-dudukan-laptop",
+    "representation_type": "CONTEXT_AWARE_SYNTHETIC",
+    "contextual_basis": "Spesifikasi beku feature menyatakan satu lengan dan compatibility menyebut laptop.",
+    "verified_characteristics": [
+      "Dudukan Laptop",
+      "Spesifikasi beku feature menyatakan satu lengan dan compatibility menyebut laptop."
+    ],
+    "unknown_characteristics": [
+      "Kecocokan rupa fisik SKU",
+      "Detail bentuk, tata letak, warna dan tanda perangkat pada visual sintetis"
+    ],
+    "alt_text": "Ilustrasi representatif dudukan laptop",
+    "readiness_status": "SIAP"
+  },
+  {
+    "product_id": "kg-rexus-decha-fp04-metal-360-laptop-stand-grey",
+    "frozen_name": "Rexus Decha FP04 Metal 360 Laptop Stand - Grey",
+    "brand": "Rexus",
+    "category_id": "aksesori",
+    "category_label": "Aksesori",
+    "subcategory_id": "dudukan-laptop",
+    "subcategory_label": "Dudukan Laptop",
+    "model": "FP04",
+    "product_type": "dudukan-laptop",
+    "archetype_id": "fallback-dudukan-laptop",
+    "primary_asset_id": "fallback-dudukan-laptop",
+    "fallback_asset_id": "fallback-dudukan-laptop",
+    "representation_type": "SUBCATEGORY_FALLBACK",
+    "contextual_basis": "Kategori dudukan laptop terverifikasi. Mekanisme spesifik tidak divisualkan.",
+    "verified_characteristics": [
+      "Dudukan Laptop",
+      "Kategori dudukan laptop terverifikasi. Mekanisme spesifik tidak divisualkan."
+    ],
+    "unknown_characteristics": [
+      "Kecocokan rupa fisik SKU",
+      "Detail bentuk, tata letak, warna dan tanda perangkat pada visual sintetis"
+    ],
+    "alt_text": "Ilustrasi representatif dudukan laptop",
+    "readiness_status": "SIAP"
+  },
+  {
+    "product_id": "kg-rexus-tetra-fp08-compact-foldable-laptop-stand",
+    "frozen_name": "Rexus Tetra FP08 Compact Foldable Laptop Stand",
+    "brand": "Rexus",
+    "category_id": "aksesori",
+    "category_label": "Aksesori",
+    "subcategory_id": "dudukan-laptop",
+    "subcategory_label": "Dudukan Laptop",
+    "model": "FP08",
+    "product_type": "dudukan-laptop",
+    "archetype_id": "stand-folding",
+    "primary_asset_id": "stand-folding",
+    "fallback_asset_id": "fallback-dudukan-laptop",
+    "representation_type": "CONTEXT_AWARE_SYNTHETIC",
+    "contextual_basis": "Spesifikasi beku feature menyatakan lipat dan material mencantumkan aluminium.",
+    "verified_characteristics": [
+      "Dudukan Laptop",
+      "Spesifikasi beku feature menyatakan lipat dan material mencantumkan aluminium."
+    ],
+    "unknown_characteristics": [
+      "Kecocokan rupa fisik SKU",
+      "Detail bentuk, tata letak, warna dan tanda perangkat pada visual sintetis"
+    ],
+    "alt_text": "Ilustrasi representatif dudukan laptop",
+    "readiness_status": "SIAP"
+  },
+  {
+    "product_id": "kg-samsung-9100-pro-4tb-m-2-nvme-pcie-gen5-x4-ssd",
+    "frozen_name": "SAMSUNG 9100 PRO 4TB M.2 NVMe PCIe Gen5 x4 SSD",
+    "brand": "Samsung",
+    "category_id": "komponen-pc",
+    "category_label": "Komponen PC",
+    "subcategory_id": "ssd",
+    "subcategory_label": "SSD",
+    "model": "9100 PRO",
+    "product_type": "ssd",
+    "archetype_id": "ssd-m2",
+    "primary_asset_id": "ssd-m2",
+    "fallback_asset_id": "fallback-ssd",
+    "representation_type": "CONTEXT_AWARE_SYNTHETIC",
+    "contextual_basis": "Spesifikasi beku form_factor: M.2 (2280).",
+    "verified_characteristics": [
+      "SSD",
+      "Spesifikasi beku form_factor: M.2 (2280)."
+    ],
+    "unknown_characteristics": [
+      "Kecocokan rupa fisik SKU",
+      "Detail bentuk, tata letak, warna dan tanda perangkat pada visual sintetis"
+    ],
+    "alt_text": "Ilustrasi representatif ssd",
+    "readiness_status": "SIAP"
+  },
+  {
+    "product_id": "kg-sandisk-ultra-3d-1tb-2-5-sata-ssd",
+    "frozen_name": "SANDISK Ultra 3D 1TB 2,5\" SATA SSD",
+    "brand": "SanDisk",
+    "category_id": "komponen-pc",
+    "category_label": "Komponen PC",
+    "subcategory_id": "ssd",
+    "subcategory_label": "SSD",
+    "model": "Ultra 3D",
+    "product_type": "ssd",
+    "archetype_id": "ssd-sata",
+    "primary_asset_id": "ssd-sata",
+    "fallback_asset_id": "fallback-ssd",
+    "representation_type": "CONTEXT_AWARE_SYNTHETIC",
+    "contextual_basis": "Spesifikasi beku form_factor: 2,5\".",
+    "verified_characteristics": [
+      "SSD",
+      "Spesifikasi beku form_factor: 2,5\"."
+    ],
+    "unknown_characteristics": [
+      "Kecocokan rupa fisik SKU",
+      "Detail bentuk, tata letak, warna dan tanda perangkat pada visual sintetis"
+    ],
+    "alt_text": "Ilustrasi representatif ssd",
+    "readiness_status": "SIAP"
+  },
+  {
+    "product_id": "kg-tcs-128gb-2-5-sata-iii-ssd",
+    "frozen_name": "TCS 128GB 2.5\" SATA III SSD",
+    "brand": "TCS",
+    "category_id": "komponen-pc",
+    "category_label": "Komponen PC",
+    "subcategory_id": "ssd",
+    "subcategory_label": "SSD",
+    "model": null,
+    "product_type": "ssd",
+    "archetype_id": "ssd-sata",
+    "primary_asset_id": "ssd-sata",
+    "fallback_asset_id": "fallback-ssd",
+    "representation_type": "CONTEXT_AWARE_SYNTHETIC",
+    "contextual_basis": "Spesifikasi beku form_factor: 2.5\".",
+    "verified_characteristics": [
+      "SSD",
+      "Spesifikasi beku form_factor: 2.5\"."
+    ],
+    "unknown_characteristics": [
+      "Kecocokan rupa fisik SKU",
+      "Detail bentuk, tata letak, warna dan tanda perangkat pada visual sintetis"
+    ],
+    "alt_text": "Ilustrasi representatif ssd",
+    "readiness_status": "SIAP"
+  },
+  {
+    "product_id": "kg-team-cx2-256gb-sata-ssd",
+    "frozen_name": "TEAM CX2 256GB SATA SSD",
+    "brand": "TEAM",
+    "category_id": "komponen-pc",
+    "category_label": "Komponen PC",
+    "subcategory_id": "ssd",
+    "subcategory_label": "SSD",
+    "model": "CX2",
+    "product_type": "ssd",
+    "archetype_id": "fallback-ssd",
+    "primary_asset_id": "fallback-ssd",
+    "fallback_asset_id": "fallback-ssd",
+    "representation_type": "SUBCATEGORY_FALLBACK",
+    "contextual_basis": "Skema SSD netral. Bentuk atau konfigurasi pendingin tidak ditampilkan.",
+    "verified_characteristics": [
+      "SSD",
+      "Skema SSD netral. Bentuk atau konfigurasi pendingin tidak ditampilkan."
+    ],
+    "unknown_characteristics": [
+      "Kecocokan rupa fisik SKU",
+      "Detail bentuk, tata letak, warna dan tanda perangkat pada visual sintetis"
+    ],
+    "alt_text": "Ilustrasi representatif ssd",
+    "readiness_status": "SIAP"
+  },
+  {
+    "product_id": "kg-team-mp33-256gb-m-2-nvme-pcie-gen3-x4-ssd",
+    "frozen_name": "TEAM MP33 256GB M.2 NVMe PCIe Gen3 x4 SSD",
+    "brand": "TEAM",
+    "category_id": "komponen-pc",
+    "category_label": "Komponen PC",
+    "subcategory_id": "ssd",
+    "subcategory_label": "SSD",
+    "model": "MP33",
+    "product_type": "ssd",
+    "archetype_id": "ssd-m2",
+    "primary_asset_id": "ssd-m2",
+    "fallback_asset_id": "fallback-ssd",
+    "representation_type": "CONTEXT_AWARE_SYNTHETIC",
+    "contextual_basis": "Spesifikasi beku form_factor: M.2.",
+    "verified_characteristics": [
+      "SSD",
+      "Spesifikasi beku form_factor: M.2."
+    ],
+    "unknown_characteristics": [
+      "Kecocokan rupa fisik SKU",
+      "Detail bentuk, tata letak, warna dan tanda perangkat pada visual sintetis"
+    ],
+    "alt_text": "Ilustrasi representatif ssd",
+    "readiness_status": "SIAP"
+  },
+  {
+    "product_id": "kg-torosus-128gb-2-5-sata-iii-ssd",
+    "frozen_name": "TOROSUS 128GB 2.5\" SATA III SSD",
+    "brand": "Torosus",
+    "category_id": "komponen-pc",
+    "category_label": "Komponen PC",
+    "subcategory_id": "ssd",
+    "subcategory_label": "SSD",
+    "model": null,
+    "product_type": "ssd",
+    "archetype_id": "ssd-sata",
+    "primary_asset_id": "ssd-sata",
+    "fallback_asset_id": "fallback-ssd",
+    "representation_type": "CONTEXT_AWARE_SYNTHETIC",
+    "contextual_basis": "Spesifikasi beku form_factor: 2.5\".",
+    "verified_characteristics": [
+      "SSD",
+      "Spesifikasi beku form_factor: 2.5\"."
+    ],
+    "unknown_characteristics": [
+      "Kecocokan rupa fisik SKU",
+      "Detail bentuk, tata letak, warna dan tanda perangkat pada visual sintetis"
+    ],
+    "alt_text": "Ilustrasi representatif ssd",
+    "readiness_status": "SIAP"
+  },
+  {
+    "product_id": "kg-torosus-256gb-2-5-sata-iii-ssd",
+    "frozen_name": "TOROSUS 256GB 2.5\" SATA III SSD",
+    "brand": "Torosus",
+    "category_id": "komponen-pc",
+    "category_label": "Komponen PC",
+    "subcategory_id": "ssd",
+    "subcategory_label": "SSD",
+    "model": null,
+    "product_type": "ssd",
+    "archetype_id": "ssd-sata",
+    "primary_asset_id": "ssd-sata",
+    "fallback_asset_id": "fallback-ssd",
+    "representation_type": "CONTEXT_AWARE_SYNTHETIC",
+    "contextual_basis": "Spesifikasi beku form_factor: 2.5\".",
+    "verified_characteristics": [
+      "SSD",
+      "Spesifikasi beku form_factor: 2.5\"."
+    ],
+    "unknown_characteristics": [
+      "Kecocokan rupa fisik SKU",
+      "Detail bentuk, tata letak, warna dan tanda perangkat pada visual sintetis"
+    ],
+    "alt_text": "Ilustrasi representatif ssd",
+    "readiness_status": "SIAP"
+  },
+  {
+    "product_id": "kg-unitek-c14103bk-usb-a-to-type-c-cable-data-fast-charging-2m",
+    "frozen_name": "UNITEK C14103BK USB A to Type-C Cable Data Fast Charging - 2M",
+    "brand": "Unitek",
+    "category_id": "aksesori",
+    "category_label": "Aksesori",
+    "subcategory_id": "kabel-daya",
+    "subcategory_label": "Kabel Daya",
+    "model": "C14103BK",
+    "product_type": "kabel-daya",
+    "archetype_id": "cable-a-c",
+    "primary_asset_id": "cable-a-c",
+    "fallback_asset_id": "fallback-kabel-daya",
+    "representation_type": "CONTEXT_AWARE_SYNTHETIC",
+    "contextual_basis": "Spesifikasi beku connector: USB A to Type-C.",
+    "verified_characteristics": [
+      "Kabel Daya",
+      "Spesifikasi beku connector: USB A to Type-C."
+    ],
+    "unknown_characteristics": [
+      "Kecocokan rupa fisik SKU",
+      "Detail bentuk, tata letak, warna dan tanda perangkat pada visual sintetis"
+    ],
+    "alt_text": "Ilustrasi representatif kabel daya",
+    "readiness_status": "SIAP"
+  },
+  {
+    "product_id": "kg-veaqee-miccell-vq-d134b-pd60w-usb-type-c-to-type-c-fast-charging-cable",
+    "frozen_name": "VEAQEE MICCELL VQ-D134B PD60W USB Type-C to Type-C Fast Charging Cable",
+    "brand": "VEAQEE MICCELL",
+    "category_id": "aksesori",
+    "category_label": "Aksesori",
+    "subcategory_id": "kabel-daya",
+    "subcategory_label": "Kabel Daya",
+    "model": "VQ-D134B",
+    "product_type": "kabel-daya",
+    "archetype_id": "cable-c-c",
+    "primary_asset_id": "cable-c-c",
+    "fallback_asset_id": "fallback-kabel-daya",
+    "representation_type": "CONTEXT_AWARE_SYNTHETIC",
+    "contextual_basis": "Spesifikasi beku connector: USB Type-C to Type-C.",
+    "verified_characteristics": [
+      "Kabel Daya",
+      "Spesifikasi beku connector: USB Type-C to Type-C."
+    ],
+    "unknown_characteristics": [
+      "Kecocokan rupa fisik SKU",
+      "Detail bentuk, tata letak, warna dan tanda perangkat pada visual sintetis"
+    ],
+    "alt_text": "Ilustrasi representatif kabel daya",
+    "readiness_status": "SIAP"
+  },
+  {
+    "product_id": "kg-venomrx-128gb-m-2-nvme-pcie-gen3-x4-ssd",
+    "frozen_name": "VenomRX 128GB M.2 NVMe PCIe Gen3 x4 SSD",
+    "brand": "VenomRX",
+    "category_id": "komponen-pc",
+    "category_label": "Komponen PC",
+    "subcategory_id": "ssd",
+    "subcategory_label": "SSD",
+    "model": null,
+    "product_type": "ssd",
+    "archetype_id": "ssd-m2",
+    "primary_asset_id": "ssd-m2",
+    "fallback_asset_id": "fallback-ssd",
+    "representation_type": "CONTEXT_AWARE_SYNTHETIC",
+    "contextual_basis": "Spesifikasi beku form_factor: M.2.",
+    "verified_characteristics": [
+      "SSD",
+      "Spesifikasi beku form_factor: M.2."
+    ],
+    "unknown_characteristics": [
+      "Kecocokan rupa fisik SKU",
+      "Detail bentuk, tata letak, warna dan tanda perangkat pada visual sintetis"
+    ],
+    "alt_text": "Ilustrasi representatif ssd",
+    "readiness_status": "SIAP"
+  },
+  {
+    "product_id": "kg-venomrx-256gb-m-2-nvme-pcie-gen3-x4-ssd",
+    "frozen_name": "VenomRX 256GB M.2 NVMe PCIe Gen3 x4 SSD",
+    "brand": "VenomRX",
+    "category_id": "komponen-pc",
+    "category_label": "Komponen PC",
+    "subcategory_id": "ssd",
+    "subcategory_label": "SSD",
+    "model": null,
+    "product_type": "ssd",
+    "archetype_id": "ssd-m2",
+    "primary_asset_id": "ssd-m2",
+    "fallback_asset_id": "fallback-ssd",
+    "representation_type": "CONTEXT_AWARE_SYNTHETIC",
+    "contextual_basis": "Spesifikasi beku form_factor: M.2.",
+    "verified_characteristics": [
+      "SSD",
+      "Spesifikasi beku form_factor: M.2."
+    ],
+    "unknown_characteristics": [
+      "Kecocokan rupa fisik SKU",
+      "Detail bentuk, tata letak, warna dan tanda perangkat pada visual sintetis"
+    ],
+    "alt_text": "Ilustrasi representatif ssd",
+    "readiness_status": "SIAP"
+  },
+  {
+    "product_id": "kg-vention-c7-zci-kabel-power-printer-1-8m",
+    "frozen_name": "VENTION C7 ZCI Kabel power Printer - 1.8M",
+    "brand": "Vention",
+    "category_id": "aksesori",
+    "category_label": "Aksesori",
+    "subcategory_id": "kabel-daya",
+    "subcategory_label": "Kabel Daya",
+    "model": "ZCI",
+    "product_type": "kabel-daya",
+    "archetype_id": "cable-ac",
+    "primary_asset_id": "cable-ac",
+    "fallback_asset_id": "fallback-kabel-daya",
+    "representation_type": "CONTEXT_AWARE_SYNTHETIC",
+    "contextual_basis": "Judul sumber dan taksonomi beku mendukung kabel daya untuk perangkat. Ujung disembunyikan.",
+    "verified_characteristics": [
+      "Kabel Daya",
+      "Judul sumber dan taksonomi beku mendukung kabel daya untuk perangkat. Ujung disembunyikan."
+    ],
+    "unknown_characteristics": [
+      "Kecocokan rupa fisik SKU",
+      "Detail bentuk, tata letak, warna dan tanda perangkat pada visual sintetis"
+    ],
+    "alt_text": "Ilustrasi representatif kabel daya",
+    "readiness_status": "SIAP"
+  },
+  {
+    "product_id": "kg-wd-black-sn850x-with-heatsink-1tb-m-2-nvme-pcie-gen4-x4-ssd",
+    "frozen_name": "WD Black SN850X With Heatsink 1TB M.2 NVMe PCIe Gen4 x4 SSD",
+    "brand": "WD",
+    "category_id": "komponen-pc",
+    "category_label": "Komponen PC",
+    "subcategory_id": "ssd",
+    "subcategory_label": "SSD",
+    "model": "Black SN850X",
+    "product_type": "ssd",
+    "archetype_id": "fallback-ssd",
+    "primary_asset_id": "fallback-ssd",
+    "fallback_asset_id": "fallback-ssd",
+    "representation_type": "SUBCATEGORY_FALLBACK",
+    "contextual_basis": "Skema SSD netral. Bentuk atau konfigurasi pendingin tidak ditampilkan.",
+    "verified_characteristics": [
+      "SSD",
+      "Skema SSD netral. Bentuk atau konfigurasi pendingin tidak ditampilkan."
+    ],
+    "unknown_characteristics": [
+      "Kecocokan rupa fisik SKU",
+      "Detail bentuk, tata letak, warna dan tanda perangkat pada visual sintetis"
+    ],
+    "alt_text": "Ilustrasi representatif ssd",
+    "readiness_status": "SIAP"
+  },
+  {
+    "product_id": "kg-zhitai-e7-500gb-m-2-nvme-pcie-gen4-x4-ssd",
+    "frozen_name": "ZHITAI e7 500GB M.2 NVMe PCIe Gen4 X4 SSD",
+    "brand": "ZHITAI",
+    "category_id": "komponen-pc",
+    "category_label": "Komponen PC",
+    "subcategory_id": "ssd",
+    "subcategory_label": "SSD",
+    "model": "e7",
+    "product_type": "ssd",
+    "archetype_id": "ssd-m2",
+    "primary_asset_id": "ssd-m2",
+    "fallback_asset_id": "fallback-ssd",
+    "representation_type": "CONTEXT_AWARE_SYNTHETIC",
+    "contextual_basis": "Spesifikasi beku form_factor: M.2.",
+    "verified_characteristics": [
+      "SSD",
+      "Spesifikasi beku form_factor: M.2."
+    ],
+    "unknown_characteristics": [
+      "Kecocokan rupa fisik SKU",
+      "Detail bentuk, tata letak, warna dan tanda perangkat pada visual sintetis"
+    ],
+    "alt_text": "Ilustrasi representatif ssd",
+    "readiness_status": "SIAP"
+  }
+]
