@@ -1,0 +1,24 @@
+[
+  {
+    "category_id": "laptop",
+    "subcategory_id": "laptop-kerja",
+    "title": "Laptop Kerja",
+    "product_ids": [
+      "kg-acer-al14-44p-r1xh",
+      "kg-advan-360-go-ryzen-3-3200u-256gb-ssd-8gb-ram-touchscreen",
+      "kg-apple-macbook-air-m5-chip-13-inch-512gb-ssd-16gb-ram-sky-blue",
+      "kg-asus-creator-n6506cu-oleds9211m-core-ultra-9-285h-1tb-ssd-24gb-ram-rtx-4050-6gb-earl-grey"
+    ]
+  },
+  {
+    "category_id": "laptop",
+    "subcategory_id": "laptop-gaming",
+    "title": "Laptop Gaming",
+    "product_ids": [
+      "kg-acer-nitro-v15-anv15-52-71pz",
+      "kg-asus-gaming-v16-v3607vh-i5n55k6t-hm",
+      "kg-hp-victus-15-fa2666tx",
+      "kg-lenovo-legion-5-15iax10-64id"
+    ]
+  }
+]
