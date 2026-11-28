@@ -6,7 +6,13 @@ Prototipe frontend akademik untuk membantu pengguna menemukan produk komputer da
 
 Audit dan kuesioner berbasis tugas pada situs asli menunjukkan bahwa Search sulit terlihat bagi sebagian responden, daftar kategori sulit dipindai, dan promosi bersaing dengan jalur penelusuran di beranda. Pengguna yang sudah mengetahui produk membutuhkan pencarian langsung dengan hasil yang relevan. Pengguna yang masih membandingkan pilihan membutuhkan kategori yang mudah dipahami dan filter untuk mempersempit daftar sesuai anggaran atau atribut produk.
 
-Redesign memprioritaskan Search dan kategori sejak beranda, menjaga konteks penelusuran hingga ke daftar hasil, serta menyediakan interaksi yang responsif dan dapat dijalankan dengan keyboard. Dasar riset, tujuan, FR-001–FR-005, UXR-01–UXR-07, NFR-001–NFR-003, dan AC-01–AC-13 dijabarkan di [PRD v1.2](docs/PRD.md).
+Redesign memprioritaskan Search dan kategori sejak beranda, menjaga konteks penelusuran hingga ke daftar hasil, serta menyediakan interaksi yang responsif dan dapat dijalankan dengan keyboard.
+
+## Product Requirements Document (PRD)
+
+Eksperimen A menggunakan pendekatan PRD Only. PRD v1.2 memuat dasar riset, tujuan, ruang lingkup, kebutuhan fungsional (FR-001–FR-005), kebutuhan UX (UXR-01–UXR-07), kebutuhan nonfungsional (NFR-001–NFR-003), dan Acceptance Criteria (AC-01–AC-13).
+
+**[Lihat Product Requirements Document (PRD v1.2)](docs/PRD.md)**
 
 ## Fitur yang tersedia
 
@@ -65,6 +71,8 @@ Versi berikut adalah resolusi dari [lockfile](package-lock.json) yang cocok deng
 - [`supplemental-data/`](supplemental-data/) menyimpan manifest aset, pemetaan katalog, rak, dan data promosi A2.
 - [`e2e/`](e2e/) memuat skenario browser untuk alur discovery, promosi, rak, dan pemulihan jika gambar gagal dimuat. [Konfigurasi Playwright](playwright.config.ts).
 - [`docs/`](docs/) memuat PRD serta bukti historis dan A2. [Laporan A2](docs/a2-evidence/REPORT.md).
+- [`test-results/`](test-results/) menyimpan bukti Playwright historis. Output baru dihasilkan ke `.playwright-results/`, yang diabaikan Git.
+- [`vercel.json`](vercel.json) mendefinisikan routing dan header hosting. [`.gitignore`](.gitignore) mengecualikan metadata Vercel lokal, berkas environment lokal, dan output pengujian baru.
 
 Browser memuat JSON produk dan taksonomi melalui bundel frontend. `catalog.ts` menentukan daftar dasar dari kata kunci atau kategori. Komponen daftar menerapkan filter URL pada daftar dasar, lalu merender jumlah hasil, kartu, atau tindakan pemulihan. Alur ini berjalan di sisi klien.
 
@@ -72,7 +80,7 @@ Browser memuat JSON produk dan taksonomi melalui bundel frontend. `catalog.ts` m
 
 Gunakan **Node.js 24.x dan npm**, kombinasi yang cocok dengan dependensi terkunci. Audit dilakukan pada Node.js 24.20.0 dan npm 11.6.4. Playwright memerlukan Chromium untuk E2E. Untuk menjalankan aplikasi, gunakan browser yang biasa dipakai.
 
-Dokumentasi checkpoint v0.2.1 mencatat starter di `main` dan implementasi A1 di `development`. Bukti A2 dibuat dari checkout lokal. Jalankan perintah npm berikut di checkout yang memuat A2.
+Gunakan checkout `development` yang memuat A2 versi `0.3.0`. Pada pemeriksaan 28 November 2026, `main` masih memuat React Starter.
 
 ```bash
 npm ci
@@ -88,6 +96,29 @@ npm run preview
 
 Vite menulis hasil build ke `dist/`. Gunakan URL preview yang ditampilkan di terminal.
 
+## Hosting dan Deployment
+
+KlikGalaxy Experiment A menggunakan Vercel Hobby dengan integrasi GitHub bawaan. Konfigurasi proyek menampilkan preset Vite dan Node.js 24.x. Log build Preview 27 November 2026 mencatat build dari akar repositori, instalasi `npm ci`, dan eksekusi skrip `build` di `package.json` (`npm run build`) dengan keluaran Vite di `dist/`.
+
+[`vercel.json`](vercel.json) menetapkan rewrite SPA terbatas ke `index.html` untuk `/cari` dan daftar kategori serta subkategori. Berkas ini juga mengatur `X-Robots-Tag: noindex, nofollow` untuk pengendalian pengindeksan. Akses Preview dibatasi oleh Vercel Standard Protection.
+
+| Lingkungan | Cabang dan fungsi | Status pada 28 November 2026 |
+| --- | --- | --- |
+| [Preview](https://klikgalaxy-exp-a-git-development-naovaloctas-projects.vercel.app) | `development`, verifikasi dengan akses terautentikasi | A2 v0.3.0 dari commit `9fc459f` berstatus `READY`. Permintaan anonim diarahkan ke autentikasi Vercel. [Rekaman deployment Preview](https://vercel.com/naovaloctas-projects/klikgalaxy-exp-a/F1dL1aRbgHNjQsQgh37nr64WS7GK). |
+| [Production](https://klikgalaxy-exp-a.vercel.app) | `main`, hosting publik | Domain stabil menyajikan React Starter dari commit `685320a` untuk validasi infrastruktur. Aplikasi KlikGalaxy belum dirilis ke Production. |
+
+Alias Preview mengikuti deployment cabang terbaru. Gunakan [URL deployment spesifik](https://klikgalaxy-exp-pt6ego8gy-naovaloctas-projects.vercel.app) saat memverifikasi commit `9fc459f`. [Riwayat deployment penting](CHANGELOG.md#riwayat-deployment).
+
+### Alur pengembangan dan rilis
+
+1. Kerjakan perubahan di `development` dan jalankan QA lokal sesuai cakupan. Tentukan apakah perubahan membentuk checkpoint versi aplikasi, lalu perbarui dokumentasi dan CHANGELOG bila relevan.
+2. Pengembang meninjau diff, lalu melakukan commit dan push ke `development` secara manual. Integrasi GitHub Vercel memicu Preview secara otomatis.
+3. Pengembang atau agen memverifikasi Preview berdasarkan SHA dan meninjau kesiapan rilis.
+4. Setelah persetujuan rilis, pengembang membuat dan menggabungkan Pull Request dari `development` ke `main` secara manual. Integrasi GitHub Vercel memicu deployment Production dari `main`.
+5. Verifikasi SHA, versi aplikasi, domain stabil, dan fungsi yang relevan pada Production sebelum mencatat versi sebagai telah dipublikasikan.
+
+QA lokal dan verifikasi hosted merupakan bagian dari peninjauan operasional. Vercel menjalankan instalasi dan build. Lint, unit test, dan Playwright dijalankan secara terpisah sesuai kebutuhan QA. Alur ini menggunakan integrasi GitHub Vercel tanpa GitHub Actions.
+
 ## Pengujian
 
 | Perintah | Cakupan |
@@ -102,7 +133,7 @@ Vite menulis hasil build ke `dist/`. Gunakan URL preview yang ditampilkan di ter
 | `npm run build` | Memeriksa tipe dan membuat bundel produksi lokal. |
 | `npm run preview` | Menyajikan hasil build untuk ditinjau secara lokal. |
 
-Playwright menjalankan Vite pada `127.0.0.1:4173`. Konfigurasi A1 menerima `KLIKGALAXY_TEST_PORT` untuk memakai port alternatif. `KLIKGALAXY_BROWSER` memilih kanal Chromium, misalnya `msedge` jika Microsoft Edge sudah terpasang. Perintah berikut memakai konfigurasi dari laporan A1.
+Playwright menjalankan Vite pada `127.0.0.1:4173`. Konfigurasi menerima `KLIKGALAXY_TEST_PORT` untuk memakai port alternatif. `KLIKGALAXY_BROWSER` memilih kanal Chromium, misalnya `msedge` jika Microsoft Edge sudah terpasang. Perintah berikut memakai konfigurasi dari laporan A1.
 
 ```bash
 KLIKGALAXY_TEST_PORT=4197 KLIKGALAXY_BROWSER=msedge npm run test:e2e
@@ -117,6 +148,12 @@ npm run test:e2e
 ```
 
 Bila sistem Linux melaporkan pustaka browser yang belum tersedia, Playwright menyediakan `npx playwright install --with-deps chromium` untuk memasangnya. [Laporan A1](docs/a1-evidence/REPORT.md) mencatat build dan lint lulus, serta 17/17 unit test dan 10/10 skenario Playwright lulus pada checkpoint akhir. Laporan itu juga mencatat pemeriksaan tambahan terhadap layout, fokus, dan kecocokan kartu dengan katalog.
+
+Sejak commit `9fc459f`, Playwright menulis hasil baru ke `.playwright-results/`. Skenario yang ada dipertahankan bersama bukti akademik historis di `test-results/`.
+
+- **QA A2 terdahulu.** Hasil dan bukti visual implementasi A2 tersedia dalam [laporan A2](docs/a2-evidence/REPORT.md).
+- **QA lokal konfigurasi deployment, 27 November 2026.** Typecheck, lint, build, 21/21 unit test, 14/14 skenario Playwright, dan smoke test desktop serta smartphone emulasi lulus. Tujuh berkas bukti Playwright historis lolos pemeriksaan integritas.
+- **Verifikasi hosted, 28 November 2026.** Identitas dan pemicu Preview, pengalihan autentikasi untuk akses anonim, serta isolasi Production terverifikasi. Verifikasi rute, aset, header aplikasi, dan alur browser pada Preview memerlukan akses terautentikasi dan masih tertunda.
 
 ## Dataset beku dan asal data
 
@@ -153,11 +190,11 @@ Bukti A2 berasal dari Chromium headless, termasuk emulasi smartphone dan viewpor
 
 | Identitas | Status |
 | --- | --- |
-| Versi pengembangan internal saat ini | **0.3.0**, checkpoint lokal A2. |
+| Versi pengembangan internal saat ini | **0.3.0**, checkpoint A2 di `development`. |
 | Milestone fungsional terbaru | **A2**. Checkpoint dokumentasi sebelumnya **0.2.1**, dengan implementasi A1 **0.2.0**. |
 | Versi PRD | **1.2**. |
 | Versi dataset beku | **1.0.0**. |
-| Rilis publik | Belum terkonfirmasi. |
+| Rilis aplikasi ke Production | Belum dirilis per 28 November 2026. [Status lingkungan](#hosting-dan-deployment). |
 | Tag Git | Belum terkonfirmasi. |
 | Paket aset A2 | **1.0.0**. |
 | Metadata paket npm | **0.3.0** di `package.json` dan kedua bidang versi akar `package-lock.json`. |
@@ -170,11 +207,10 @@ Bukti A2 berasal dari Chromium headless, termasuk emulasi smartphone dan viewpor
 | [v0.2.1](CHANGELOG.md#v0-2-1) | Dokumentasi dan pemeliharaan. |
 | [v0.3.0](CHANGELOG.md#v0-3-0) | Storefront A2 dan aset katalog representatif. |
 
-Versi pengembangan ditetapkan pada checkpoint internal yang telah selesai. Penomorannya terinspirasi SemVer dan dapat digunakan sebelum publikasi, deployment, atau pemberian tag. Aturan MAJOR, MINOR, PATCH, dan penggunaan **Unreleased** tercantum di [kebijakan versi pengembangan](CHANGELOG.md#kebijakan-versi-pengembangan).
+Development dan Production memakai satu urutan versi aplikasi yang ditetapkan pada checkpoint internal. Deployment dan verifikasi pada checkpoint yang sama mempertahankan versinya. Aturan MAJOR, MINOR, PATCH, publikasi, rollback, dan penggunaan **Unreleased** tercantum di [kebijakan versi pengembangan](CHANGELOG.md#kebijakan-versi-pengembangan).
 
 ## Dokumentasi dan pemeliharaan
 
-- [PRD v1.2](docs/PRD.md) memuat dasar riset, kebutuhan, ruang lingkup, dan Acceptance Criteria.
 - [Laporan A1 dan galeri A0/A1](docs/a1-evidence/REPORT.md) memuat checkpoint, hasil verifikasi, dan batas evaluasi.
 - [Laporan A2](docs/a2-evidence/REPORT.md), [matriks ketertelusuran](docs/a2-evidence/traceability-matrix.md), dan [manifest aset](supplemental-data/asset-manifest.json).
 - [Manifest dataset](shared-data/dataset-manifest.json) dan [provenance](shared-data/data-provenance.csv) mendokumentasikan isi dan asal katalog.

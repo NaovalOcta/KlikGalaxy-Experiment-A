@@ -1,16 +1,16 @@
 # Changelog
 
-Riwayat perubahan KlikGalaxy Experiment A dikelompokkan menurut checkpoint pengembangan internal, dari yang terbaru. Strukturnya mengadaptasi [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Tanggal pada judul merujuk pada implementasi atau penetapan checkpoint. Status rilis publik dan tag Git dicatat terpisah.
+Riwayat perubahan KlikGalaxy Experiment A dikelompokkan menurut checkpoint pengembangan internal, dari yang terbaru. Strukturnya mengadaptasi [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Tanggal pada judul merujuk pada implementasi atau penetapan checkpoint. Publikasi dan deployment penting dicatat dalam [riwayat deployment](#riwayat-deployment).
 
 ## [Unreleased]
 
-Bagian ini menampung perubahan setelah checkpoint pengembangan internal terakhir.
+Bagian ini menampung perubahan yang belum dikaitkan dengan checkpoint pengembangan internal.
 
 <a id="v0-3-0"></a>
 
 ## [v0.3.0] - 2026-11-27
 
-**A2 · Global Search + Category-first Storefront.** Checkpoint pengembangan lokal. A2 menggunakan arahan Alternative 2, aset sintetis, dan materi kampanye simulasi sebagai intervensi tambahan terhadap baseline A1. PRD v1.2 dan dataset beku v1.0.0 tetap menjadi rujukan produk.
+**A2 · Global Search + Category-first Storefront.** Implementasi fungsional A2 ditetapkan melalui commit [`393b767`](https://github.com/NaovalOcta/KlikGalaxy-Experiment-A/commit/393b767ebc6afe15ef6c711fe16c4574d1033ca0) di `development`. A2 menggunakan arahan Alternative 2, aset sintetis, dan materi kampanye simulasi sebagai intervensi tambahan terhadap baseline A1. PRD v1.2 dan dataset beku v1.0.0 tetap menjadi rujukan produk.
 
 ### Ditambahkan
 
@@ -33,6 +33,19 @@ Bagian ini menampung perubahan setelah checkpoint pengembangan internal terakhir
 
 - Memusatkan tindakan **Ubah kata kunci** pada satu formulir pencarian. Menjaga fokus keyboard, status filter aktif, konteks daftar, serta pemulihan ketika hasil atau kata kunci tidak menemukan produk.
 - Mengganti petunjuk input harga maksimum yang terpotong pada tablet dengan teks singkat. Validasi rentang dan batas harga inklusif tetap berlaku.
+
+### Pemeliharaan dan Persiapan Deployment v0.3.0
+
+**27 November 2026 — Konfigurasi hosting dan pengujian.** Commit [`9fc459f`](https://github.com/NaovalOcta/KlikGalaxy-Experiment-A/commit/9fc459fb0ed1ff5285f7d4dff7da86461c752560) dilakukan setelah implementasi A2.
+
+- Menambahkan [`vercel.json`](vercel.json) dengan rewrite SPA terbatas untuk halaman pencarian, kategori, dan subkategori, serta konfigurasi `X-Robots-Tag: noindex, nofollow` untuk pengendalian pengindeksan.
+- Memperbarui [`.gitignore`](.gitignore) untuk mengecualikan `.vercel/`, berkas environment lokal dengan pengecualian `.env.example`, dan `.playwright-results/`.
+- Mengarahkan hasil pengujian baru ke `.playwright-results/` melalui [konfigurasi Playwright](playwright.config.ts), sehingga tujuh berkas bukti historis di [`test-results/`](test-results/) terjaga.
+- Mempertahankan versi aplikasi `0.3.0`, kode A2, skenario pengujian, PRD v1.2, dataset beku v1.0.0, dan paket aset A2 v1.0.0.
+
+QA lokal untuk konfigurasi tersebut mencatat typecheck, lint, build, **21/21** unit test, **14/14** skenario Playwright, serta smoke test desktop dan smartphone emulasi lulus.
+
+**28 November 2026 — Verifikasi hosted dan dokumentasi.** SHA, pemicu Git, status `READY`, pengalihan autentikasi untuk akses anonim, dan isolasi Production terverifikasi. Pemeriksaan rute, aset, header aplikasi, dan alur browser Preview masih menunggu akses terautentikasi. Revisi dokumentasi ini menjelaskan hosting, alur pengembangan dan rilis, serta kebijakan satu urutan versi untuk Development dan Production. Versi aplikasi tetap `0.3.0`. [Hosting dan Deployment di README](README.md#hosting-dan-deployment).
 
 <a name="v0-2-1"></a>
 
@@ -127,6 +140,15 @@ Bagian ini menampung perubahan setelah checkpoint pengembangan internal terakhir
 
 **Bukti.** Diff commit inisialisasi memuat starter, konfigurasi, manifest npm, lockfile, PRD, dan empat berkas dataset.
 
+## Riwayat Deployment
+
+| Tanggal | Lingkungan | Cabang dan commit | Versi aplikasi | Pemicu, status, dan rekaman |
+| --- | --- | --- | --- | --- |
+| 27 November 2026 | Production | `main` · `685320a` | Belum dirilis | Deployment manual dari sumber Git untuk validasi infrastruktur (`INITIAL_INFRASTRUCTURE`). React Starter berstatus `READY`. [Rekaman deployment](https://vercel.com/naovaloctas-projects/klikgalaxy-exp-a/EqeCCEwXco4padN2o515RBqt7tHV). |
+| 27 November 2026 | Preview | `development` · `9fc459f` | `0.3.0` | Preview otomatis dari integrasi GitHub Vercel, berstatus `READY` dengan status commit GitHub `success`. [Rekaman deployment](https://vercel.com/naovaloctas-projects/klikgalaxy-exp-a/F1dL1aRbgHNjQsQgh37nr64WS7GK). |
+
+Vercel menyimpan riwayat operasional setiap deployment. Bagian ini mencatat peristiwa yang penting bagi proyek, termasuk verifikasi kandidat yang signifikan, rilis Production, dan rollback. Rebuild atau Preview otomatis dari perubahan dokumentasi pada checkpoint yang sama tidak memerlukan entri baru.
+
 ## Kebijakan versi pengembangan
 
 KlikGalaxy memakai `MAJOR.MINOR.PATCH` sebagai kebijakan versi internal yang terinspirasi [Semantic Versioning 2.0.0](https://semver.org/spec/v2.0.0.html). Prototipe saat ini berjalan tanpa kontrak API publik formal.
@@ -136,7 +158,12 @@ KlikGalaxy memakai `MAJOR.MINOR.PATCH` sebagai kebijakan versi internal yang ter
 | MAJOR | `0` menandai pengembangan eksperimental. `1.0.0` dapat ditetapkan setelah baseline stabil disepakati. |
 | MINOR | Naik untuk fitur yang bermakna, perubahan UI/UX atau responsivitas yang substansial, dan iterasi besar dalam cakupan PRD. Setel ulang PATCH ke nol. |
 | PATCH | Naik untuk perbaikan bug, penyempurnaan UI/UX kecil, koreksi aksesibilitas, pemeliharaan teknis, atau dokumentasi yang dicatat sebagai checkpoint mandiri. |
+| Tanpa kenaikan | Deployment ulang, persiapan hosting, penyempurnaan dokumentasi, dan verifikasi yang masih terkait dengan checkpoint yang sama. |
 
-Checkpoint yang selesai dapat diberi versi secara retrospektif sebelum publikasi, deployment, atau pemberian tag. A0 dan A1 tetap mengidentifikasi milestone eksperimen. Tahap A1-0 hingga A1-5 tercakup dalam v0.2.0. **Unreleased** hanya menampung perubahan yang belum masuk checkpoint internal.
+Development dan Production memakai satu urutan versi aplikasi. Checkpoint yang selesai dapat diberi versi secara retrospektif sebelum publikasi, deployment, atau pemberian tag. Versi pengembangan antara dua rilis Production tetap tercatat walaupun tidak semuanya dipublikasikan. A0 dan A1 tetap mengidentifikasi milestone eksperimen. Tahap A1-0 hingga A1-5 tercakup dalam v0.2.0. **Unreleased** hanya menampung perubahan yang belum masuk checkpoint internal.
 
-Versi internal saat ini **0.3.0** untuk checkpoint lokal A2, tersinkron pada [`package.json`](package.json) dan akar [`package-lock.json`](package-lock.json). PRD berada pada versi **1.2**, dataset beku **1.0.0**, dan paket aset A2 **1.0.0**. Referensi publikasi GitHub, rilis, dan tag A2 belum tersedia. [Ringkasan status versi di README](README.md#milestone-dan-status-versi).
+Versi aplikasi mengidentifikasi checkpoint. Milestone menandai tahap fungsional, SHA mengidentifikasi revisi sumber, dan ID deployment mengidentifikasi satu deployment. Beberapa revisi pemeliharaan dan deployment dapat memakai versi yang sama. SHA commit menyediakan jejak perubahan untuk pemeliharaan tanpa checkpoint baru.
+
+Versi Production mengikuti versi sumber yang berhasil diterapkan dari `main`. Catat versi sebagai dipublikasikan setelah memverifikasi keberhasilan deployment, SHA dan versi sumber, penetapan domain stabil, serta pemeriksaan fungsi hosted yang relevan. Publikasi pertama menggunakan versi checkpoint terpilih. Penetapan `1.0.0` membutuhkan keputusan tersendiri untuk baseline stabil. Rollback memulihkan versi deployment yang kembali melayani domain Production, sementara riwayat pengembangan tetap tercatat.
+
+Versi internal saat ini **0.3.0** untuk checkpoint A2 di cabang `development`, tersinkron pada [`package.json`](package.json) dan akar [`package-lock.json`](package-lock.json). PRD berada pada versi **1.2**, dataset beku **1.0.0**, dan paket aset A2 **1.0.0**. [Ringkasan status versi di README](README.md#milestone-dan-status-versi).
