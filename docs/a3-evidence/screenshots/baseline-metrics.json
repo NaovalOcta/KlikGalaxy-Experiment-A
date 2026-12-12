@@ -1,0 +1,241 @@
+{
+  "baselineVersion": "0.3.0",
+  "browser": "Microsoft Edge Chromium",
+  "origin": "http://127.0.0.1:4250",
+  "screenshots": [
+    {
+      "name": "home-1440x900",
+      "route": "/",
+      "width": 1440,
+      "height": 900,
+      "title": "KlikGalaxy · Katalog Komputer & Perangkat IT",
+      "documentWidth": 1440,
+      "firstCard": {
+        "x": 80,
+        "y": 892.484375,
+        "width": 310.25,
+        "height": 509.25,
+        "top": 892.484375,
+        "right": 390.25,
+        "bottom": 1401.734375,
+        "left": 80
+      },
+      "firstName": {
+        "x": 94,
+        "y": 1236.734375,
+        "width": 282.25,
+        "height": 59.8125,
+        "top": 1236.734375,
+        "right": 376.25,
+        "bottom": 1296.546875,
+        "left": 94
+      },
+      "firstPrice": {
+        "x": 94,
+        "y": 1329.734375,
+        "width": 282.25,
+        "height": 59,
+        "top": 1329.734375,
+        "right": 376.25,
+        "bottom": 1388.734375,
+        "left": 94
+      },
+      "productCount": 8
+    },
+    {
+      "name": "home-390x844",
+      "route": "/",
+      "width": 390,
+      "height": 844,
+      "title": "KlikGalaxy · Katalog Komputer & Perangkat IT",
+      "documentWidth": 390,
+      "firstCard": {
+        "x": 14,
+        "y": 1303.703125,
+        "width": 176.5,
+        "height": 378.125,
+        "top": 1303.703125,
+        "right": 190.5,
+        "bottom": 1681.828125,
+        "left": 14
+      },
+      "firstName": {
+        "x": 24,
+        "y": 1511.203125,
+        "width": 156.5,
+        "height": 74.4375,
+        "top": 1511.203125,
+        "right": 180.5,
+        "bottom": 1585.640625,
+        "left": 24
+      },
+      "firstPrice": {
+        "x": 24,
+        "y": 1618.828125,
+        "width": 156.5,
+        "height": 53,
+        "top": 1618.828125,
+        "right": 180.5,
+        "bottom": 1671.828125,
+        "left": 24
+      },
+      "productCount": 8
+    },
+    {
+      "name": "search-laptop-1440x900",
+      "route": "/cari?q=laptop",
+      "width": 1440,
+      "height": 900,
+      "title": "Hasil pencarian “laptop” · KlikGalaxy",
+      "documentWidth": 1440,
+      "firstCard": {
+        "x": 354,
+        "y": 278.59375,
+        "width": 241.75,
+        "height": 460.6875,
+        "top": 278.59375,
+        "right": 595.75,
+        "bottom": 739.28125,
+        "left": 354
+      },
+      "firstName": {
+        "x": 368,
+        "y": 554.34375,
+        "width": 213.75,
+        "height": 59.8125,
+        "top": 554.34375,
+        "right": 581.75,
+        "bottom": 614.15625,
+        "left": 368
+      },
+      "firstPrice": {
+        "x": 368,
+        "y": 667.28125,
+        "width": 213.75,
+        "height": 59,
+        "top": 667.28125,
+        "right": 581.75,
+        "bottom": 726.28125,
+        "left": 368
+      },
+      "productCount": 51
+    },
+    {
+      "name": "search-laptop-390x844",
+      "route": "/cari?q=laptop",
+      "width": 390,
+      "height": 844,
+      "title": "Hasil pencarian “laptop” · KlikGalaxy",
+      "documentWidth": 390,
+      "firstCard": {
+        "x": 14,
+        "y": 357.59375,
+        "width": 362,
+        "height": 185.015625,
+        "top": 357.59375,
+        "right": 376,
+        "bottom": 542.609375,
+        "left": 14
+      },
+      "firstName": {
+        "x": 139.1875,
+        "y": 390.59375,
+        "width": 226.8125,
+        "height": 55.828125,
+        "top": 390.59375,
+        "right": 366,
+        "bottom": 446.421875,
+        "left": 139.1875
+      },
+      "firstPrice": {
+        "x": 139.1875,
+        "y": 479.609375,
+        "width": 226.8125,
+        "height": 53,
+        "top": 479.609375,
+        "right": 366,
+        "bottom": 532.609375,
+        "left": 139.1875
+      },
+      "productCount": 51
+    },
+    {
+      "name": "category-gaming-1440x900",
+      "route": "/kategori/laptop/laptop-gaming",
+      "width": 1440,
+      "height": 900,
+      "title": "Laptop Gaming · KlikGalaxy",
+      "documentWidth": 1440,
+      "firstCard": {
+        "x": 354,
+        "y": 278.59375,
+        "width": 241.75,
+        "height": 420.8125,
+        "top": 278.59375,
+        "right": 595.75,
+        "bottom": 699.40625,
+        "left": 354
+      },
+      "firstName": {
+        "x": 368,
+        "y": 554.34375,
+        "width": 213.75,
+        "height": 39.875,
+        "top": 554.34375,
+        "right": 581.75,
+        "bottom": 594.21875,
+        "left": 368
+      },
+      "firstPrice": {
+        "x": 368,
+        "y": 627.40625,
+        "width": 213.75,
+        "height": 59,
+        "top": 627.40625,
+        "right": 581.75,
+        "bottom": 686.40625,
+        "left": 368
+      },
+      "productCount": 24
+    },
+    {
+      "name": "category-gaming-390x844",
+      "route": "/kategori/laptop/laptop-gaming",
+      "width": 390,
+      "height": 844,
+      "title": "Laptop Gaming · KlikGalaxy",
+      "documentWidth": 390,
+      "firstCard": {
+        "x": 14,
+        "y": 454.59375,
+        "width": 362,
+        "height": 147.796875,
+        "top": 454.59375,
+        "right": 376,
+        "bottom": 602.390625,
+        "left": 14
+      },
+      "firstName": {
+        "x": 139.1875,
+        "y": 487.59375,
+        "width": 226.8125,
+        "height": 18.609375,
+        "top": 487.59375,
+        "right": 366,
+        "bottom": 506.203125,
+        "left": 139.1875
+      },
+      "firstPrice": {
+        "x": 139.1875,
+        "y": 539.390625,
+        "width": 226.8125,
+        "height": 53,
+        "top": 539.390625,
+        "right": 366,
+        "bottom": 592.390625,
+        "left": 139.1875
+      },
+      "productCount": 24
+    }
+  ]
+}

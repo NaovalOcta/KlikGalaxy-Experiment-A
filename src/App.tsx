@@ -1,28 +1,55 @@
-import { useLayoutEffect } from 'react'
+import { useLayoutEffect, useRef } from 'react'
 import { Zap } from 'lucide-react'
-import { createBrowserRouter, Link, Navigate, Outlet, useLocation } from 'react-router'
+import { createBrowserRouter, Link, Navigate, Outlet, useLocation, useNavigationType } from 'react-router'
 import { RouterProvider } from 'react-router/dom'
 import { HomePage } from './HomePage'
 import { CategoryPage, SearchPage } from './ListingPage'
+import { ProductDetailPage } from './ProductDetailPage'
+import { readProductEntry } from './productNavigation'
 import { SearchForm } from './SearchForm'
 
 function Layout() {
-  const { pathname, hash, search } = useLocation()
+  const location = useLocation()
+  const { pathname, hash, search, key } = location
+  const navigationType = useNavigationType()
+  const previousNavigation = useRef<{ pathname: string; hash: string; query: string | null } | null>(null)
   const onHome = pathname === '/'
   const onCategory = pathname.startsWith('/kategori/') || (onHome && hash === '#kategori')
   const query = pathname === '/cari' ? new URLSearchParams(search).get('q')?.trim() ?? '' : null
+  const href = `${pathname}${search}${hash}`
 
   useLayoutEffect(() => {
+    const previous = previousNavigation.current
+    const standardNavigationChanged = !previous || previous.pathname !== pathname ||
+      previous.hash !== hash || previous.query !== query
+    previousNavigation.current = { pathname, hash, query }
+
+    if (navigationType === 'POP') {
+      const entry = readProductEntry(key, href)
+      if (entry) {
+        let secondFrame: number | undefined
+        const firstFrame = window.requestAnimationFrame(() => {
+          secondFrame = window.requestAnimationFrame(() => {
+            document.getElementById(entry.focusId)?.focus({ preventScroll: true })
+            window.scrollTo(entry.scrollX, entry.scrollY)
+          })
+        })
+        return () => {
+          window.cancelAnimationFrame(firstFrame)
+          if (secondFrame !== undefined) window.cancelAnimationFrame(secondFrame)
+        }
+      }
+    }
+
+    if (!standardNavigationChanged) return
     if (!hash) {
       window.scrollTo(0, 0)
-      return
-    }
-    if (hash === '#kategori') {
+    } else if (hash === '#kategori') {
       const target = document.getElementById('kategori')
       target?.focus({ preventScroll: true })
       target?.scrollIntoView()
     }
-  }, [pathname, hash, query])
+  }, [pathname, hash, query, key, href, navigationType])
 
   return (
     <>
@@ -72,6 +99,7 @@ const router = createBrowserRouter([
       { index: true, element: <HomePage /> },
       { path: 'cari', element: <SearchPage /> },
       { path: 'kategori/:categoryId/:subcategoryId?', element: <CategoryPage /> },
+      { path: 'produk/:productId', element: <ProductDetailPage /> },
       { path: '*', element: <Navigate to="/" replace /> },
     ],
   },

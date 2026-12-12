@@ -1,0 +1,94 @@
+# A3 v0.4.0 Execution Checklist
+
+**Execution started:** 2026-12-11 (Asia/Jakarta)\
+**Last updated:** 2026-12-12 (Asia/Jakarta)\
+**Workspace:** Experiment A local checkout (machine-specific path omitted)\
+**Branch / baseline:** `development` / `bbfcd03147668469131a0f782edee1c16150d9aa`\
+**Reference:** A3 Master v1.0; Experiment B B3 at `373c9e80aaa7e63d2c059eea2f303db61ebc0de1`\
+**Historical implementation scope gate (T-01–T-09):** local Experiment A only; no Git writes, cloud writes, B changes, Notion edits, Useberry, install, or deployment. The separate A3-REL Master v1.0 and 2026-12-12 owner authorization govern the subsequent release workflow.
+
+## Work packages
+
+| Package | State | Evidence / completion gate |
+| --- | --- | --- |
+| T-01 Baseline | **PASS** | Branch/HEAD/index/status, full required reference set, baseline scripts, 100-product data counts and protected-input inventory recorded below; screenshots in `screenshots/`; `integrity.json`. |
+| T-02 Specification | **PASS** | `../A3-PRODUCT-DETAIL-SPEC.md`, `PARITY-MATRIX.md` and independently derived `PARITY-MATRIX.json`; four representative product types and all 100 expected model outputs are frozen before implementation. The pinned B3 vs A3 null-subcategory rule is documented; real catalog lists match 100/100. |
+| T-03 Model | **PASS** | `src/productDetail.test.ts`: 9 focused tests, including all 100 reference rows and null-subcategory/type-conflict fixtures. Full unit suite 30/30, typecheck PASS, lint PASS. The first RED run reported the missing model module; the first implemented run exposed two reversed hand-derived test expectations, corrected to the authoritative key/detail order before the passing rerun. |
+| T-04 Routing and shell | **PASS** | Exact route, direct URL/refresh, unknown ID recovery and shared `/cari`/category navigation pass in six Edge E2E cases; `vercel.json` programmatically confirms the scoped product rewrite, preserved Search/category rewrites and noindex header. |
+| T-05 UI and media | **PASS** | Four product types match all expected rendered identity/price/key/detail specs/similar IDs and local media. Primary→fallback, terminal failure, product switch and 26/26 asset decodes pass. Thirteen screenshots cover Acer at six viewports plus 320px reflow, and three other types at phone/desktop. No overflow, clipped detail text, out-of-bounds PDP elements, console errors or failed image decodes. See `screenshots/visual-checkpoint/`. |
+| T-06 Card and history | **PASS** | T-06 focused suite initially passed 27/27 with one intentional smartphone skip; after the mobile correction and reduced-motion case, the T-07 full production-preview run passed 59/60 with that same one intentional skip. Exact behavior is mapped in `QA-RESULTS.md`. |
+| T-07 Comprehensive QA | **PASS** | Full local production-preview E2E: 60 total, 59 pass, one intentional smartphone-only skip; desktop exhaustively checked all 100 product routes. Typecheck/lint/unit/build passed. Twenty-seven screenshot cases, six A2 box comparisons at 0 px max delta, reduced motion, media, console/network, responsive and static Vercel checks passed. Detailed outputs: `QA-RESULTS.md`, `screenshots/a3-t07-preview-v0.3.0/`, `.playwright-results/a3-t07-final-preview/`. |
+| T-08 Docs and version | **PASS** | README/CHANGELOG, local-only release note, A-adapted spec, checklist, AC/PRD/A2 traceability, QA-01–25 results, evaluation metrics, evidence index and final report reviewed. Root package versions are `0.4.0`; package/dependency and lock data are unchanged beyond version metadata; local Markdown links resolve. |
+| T-09 Final candidate | **PASS** | Fresh v0.4.0 unit/type/lint/build and production-preview E2E (59 pass, 1 intentional skip), final 27-case/54-PNG visual set, clean local links, package/lock comparison, 104 protected SHA matches, candidate artifact hashes, unchanged `development` HEAD and Git index, and task ports closed. Owner accepted the desktop visual on 2026-12-12 and authorized the separate A3-REL workflow, whose hosted gates remain distinct. |
+
+`PENDING` means not yet attempted. A package becomes PASS only when its stated evidence is present and its dependent checks pass. Any failure or inapplicability must be recorded against the original Master ID, with no waived mandatory subcriterion.
+
+## T-01 baseline evidence
+
+- Repository identity matched the A3 Master. Current branch `development`, HEAD `bbfcd03147668469131a0f782edee1c16150d9aa`, clean status, no staged or untracked project changes. Git index SHA-256: `9084a6c7d4def24462a70ed475149bd8aed9e1c44d92675d65c4c38a97b84afc`.
+- Runtime: Node `v24.20.0`, npm `11.19.0`; package and lock root version `0.3.0`; installed `node_modules` already present. No install or dependency resolution change was made.
+- Baseline commands against unmodified A2: `npm.cmd run typecheck` PASS; `npm.cmd run lint` PASS; `npm.cmd test` PASS (3 files, 21 tests); `npm.cmd run build -- --outDir .playwright-results/a3-baseline-dist` PASS (existing Vite warning: minified JS chunk over 500 kB); Playwright E2E PASS (14 tests).
+- Playwright baseline detail: its owned dev-server shutdown hung after all test assertions completed. The process was stopped and its task-owned processes/ports were checked closed. Retried with a task-owned Vite server on `127.0.0.1:4250` and Playwright reusing that server in Microsoft Edge: `KLIKGALAXY_TEST_PORT=4250`, `KLIKGALAXY_BROWSER=msedge`, `npm.cmd run test:e2e -- --workers=1 --output .playwright-results/a3-baseline-e2e-reuse`; 14 passed, exit 0. The task-owned server was then stopped and the port verified closed. Existing `node_modules` process PID 11860 was observed and left untouched.
+- Fresh baseline captures: Home, `/cari?q=laptop`, and gaming Category at 1440×900 and 390×844, with measured geometry in `screenshots/baseline-metrics.json`. All measured page widths equaled their viewport; `/cari?q=laptop` returned 51 products, gaming Category 24, and Home showed two shelves with four products each. A2 card name and price baselines at 390px and 1440px are also preserved in the metrics file. The six PNGs are the corresponding baseline evidence.
+- Protected-input SHA-256 inventory covers `docs/PRD.md`, every file in `shared-data/`, `supplemental-data/`, `public/assets/`, `docs/a1-evidence/`, `docs/a2-evidence/` and `test-results/`. `integrity.json` stores baseline and final hashes for protected files plus the unchanged Git index and candidate artifact inventory.
+- Frozen catalog validation: 100 unique IDs, 31 brands, 3 parents/5 subcategories, 51 laptops (27 work/24 gaming), 26 SSDs, 20 power cables and 3 laptop stands. All 100 records contain all expected specification keys as applicable. Four shared-data Git blob IDs match the pinned B3 reference; B was accessed read-only.
+- T-02 expected-output fixture anchors: Acer laptop `kg-acer-al14-44p-r1xh`, ADATA SSD `kg-adata-legend-710-1tb-m-2-nvme-pcie-gen3x4-ssd`, Anker cable `kg-anker-322-usb-type-c-to-type-c-pd-60w-mfi-cable-0-9m`, and Rexus laptop stand `kg-rexus-dbm-03-17-32-inch-single-arm-monitor-bracket-with-laptop-stand`. The matrix carries every exact key/full specification output and ordered similar ID for each of these and the other 96 products. Twelve catalog records omit a model; no brand or subcategory is missing. The Acer fixture contains a four-item ports array and a qualified weight value; Anker and Rexus have fewer than four available key fields, with no filler.
+- Pinned B3 source review confirmed its recursive array/value projection, labels and field order. Its raw same-subcategory check would match `null` to `null`; Master v1.0 overrides this for A3. Because all 100 current products have a non-empty subcategory, the independently calculated B3 and A3 expected similar ID lists are identical for all 100.
+- Visual design inputs recorded before implementation: A2 navy `#101e36`, blue `#1746a8`, blue-strong `#123481`, yellow `#ffce56`, light canvas and white surfaces; Bahnschrift/Segoe UI; 1280px shell; desktop two-column overview with responsive stack; no new or B-owned assets. The six new A2 baseline screenshots and browser metrics are retained under `screenshots/`.
+- T-04 browser evidence: `e2e/product-detail.e2e.ts` tests exact direct route and refresh, unknown ID recovery without stale product and both shared navigation paths; 6/6 pass in Edge (desktop/smartphone). Static Vercel JSON assertion confirms `/produk/:productId([a-z0-9-]+)` rewrites to `/index.html`, existing three rewrites and `X-Robots-Tag: noindex, nofollow` remain present.
+- T-05 UI/media evidence: Edge browser checks match the independent matrix for Acer laptop, ADATA SSD, Anker cable and Rexus stand, including all visible full values and ordered similar IDs. Intentional primary and final asset request aborts demonstrate fallback and terminal state; route switch resets to the new product asset. The browser decoded all 26 protected manifest assets at exact manifest dimensions. Fourteen visual checkpoint files and metrics show 13 PDP renders: Acer at 360×800, 390×844, 768×1024, 1024×768, 1440×900, 1920×1080 and 320×800; SSD/cable/stand at 390×844 and 1440×900. All 13 had `scrollWidth === viewport width`, decoded main image, no clipped H1/key/detail values, no out-of-bounds detail elements and no runtime/console errors. Full-page screenshots are retained in `screenshots/visual-checkpoint/`.
+- Existing A2 browser-validation artifact: 18 original Home/Search/Category viewport cases and 32 screenshots, no recorded errors, no failed image decodes, all sampled page widths equal their viewport. This historical artifact is preserved under `docs/a2-evidence/` and is not counted as a new A3 run.
+
+## Skills and methods used
+
+- `executing-plans`: package dependency checklist and evidence gate.
+- `frontend-design`: A2 visual baseline, compact wireframe, responsive layout critique; no generated assets.
+- `test-driven-development` and its `writing-good-tests.md` reference: real behavior, hand-derived expectations and fail-first model/history checks.
+- `playwright-cli`: existing Playwright configuration and local browser workflow; `playwright-tests.md` reference read.
+- `verification-before-completion`: fresh final-version evidence and diff review.
+- `vercel-react-best-practices` (v1.0 quick reference): React/router effect, state, keying and lifecycle review.
+- `web-design-guidelines`: fresh guideline command fetched on 2026-12-12 and applied to the PDP, navigation, media and responsive/focus states.
+- `deployments-cicd`: scoped Vercel configuration review only; no cloud write or deploy.
+
+## T-06 card and history evidence
+
+- `src/ProductCard.tsx` renders each Home, Search, Category and Similar product surface as one accessible native router link and preserves the card's A2 contents. The E2E suite checks all displayed categories for product counts and exercises product navigation from Home, filtered Search, child Category and a similar PDP.
+- The first browser run exposed React Router's initial history entry: `history.state` has `idx: 0` but omits `key`, while the matching router location key is `default`. A pure matcher now accepts only that exact initial-entry case; mismatched keys/indexes remain rejected. Six `src/productNavigation.test.ts` cases pass.
+- The final T-06 E2E run used Microsoft Edge at 1440px and 390px with one worker: 27 passed, one intentional smartphone skip for the desktop-only exhaustive all-100 direct-route matrix. Both viewport projects pass direct/reload, unknown recovery, shared navigation, four-type PDP, image fallback/terminal failure, all-26 image decodes, exact filtered origin and scroll/focus, child-category origin, Home origin, all 3 parent/5 child counts, similar-PDP Back/Forward, new-tab and forged-state fallback. The desktop exhaustive run rendered all 100 IDs against identity, price, taxonomy, exact key/full spec output, local media, disclosure and ordered similar IDs in 30 seconds.
+- Focused rerun after the history fix: navigation unit tests 6/6; filtered-search, Home, and similar-chain E2E 3/3. The final full run: `npm.cmd test` 36/36, `npm.cmd run typecheck` PASS, `npm.cmd run lint` PASS, and `npm.cmd run test:e2e -- e2e/product-detail.e2e.ts --workers=1` 27 passed / 1 intentional skip.
+
+## T-07 comprehensive QA evidence completed
+
+- Fresh production-preview E2E after the mobile card correction and reduced-motion coverage: `npm.cmd run test:e2e -- --workers=1 --output .playwright-results/a3-t07-final-preview`; Microsoft Edge Chromium, local Vite preview `127.0.0.1:4254`; **59 passed, 1 intentional smartphone skip (60 total)**. The desktop-only all-100 direct-route test ran and compared exact identity, title, price, taxonomy, key/full specs, local media, disclosure and ordered similar IDs for every ID.
+- Focused reduced-motion test passed in both desktop and smartphone projects (2/2). The mobile card geometry test passed in both projects. Original discovery/storefront tests passed within the full suite.
+- Production-preview visual set: 27 named route/state/viewport cases and 54 viewport/full-page PNGs. No horizontal or measured text overflow, no external requests, and no unintentional runtime/network diagnostics. Media abort errors in fallback and terminal-failure cases are expected. Includes Acer at 320/360/390/768/1024/1440/1920px and three other product types at phone/desktop. Pre-version set is `screenshots/a3-t07-preview-v0.3.0/`; final v0.4.0 capture is `screenshots/a3-final-v0.4.0/`.
+- Exact A2 geometry comparison for Home/Search/Category at 1440×900 and 390×844: six comparisons, max absolute box delta 0 px, result/card counts unchanged (8/51/24), no horizontal overflow. The initial mobile wrapper regression was fixed and the full suite rerun afterward.
+- Static `vercel.json` comparison against baseline shows only the exact product route addition, all prior rewrites preserved, and the noindex header unchanged. This is not hosted-route evidence. Selected contrast samples range from 3.39:1 for a control boundary to 16.88:1 for dark text/white; normal text samples exceed 4.5:1 and focus/control boundaries exceed 3:1. No complete WCAG audit is claimed.
+- First media harness matcher accidentally included the app bundle; it was restricted to product/fallback assets before the passing rerun. No source defect remained from that harness issue.
+
+## T-08 documentation and version evidence completed
+
+- README and CHANGELOG describe the 2026-12-12 local candidate checkpoint, record the owner's visual acceptance and authorized release workflow, and distinguish hosted A2 history from A3 hosted evidence.
+- `A3-PRODUCT-DETAIL-SPEC.md`, `REQUIREMENTS-TRACEABILITY.md`, `QA-RESULTS.md`, `EVALUATION-METRICS.md`, `evidence-index.md` and this checklist document the implementation contract, AC-01–AC-13, PRD/A2 coverage, QA-01–QA-25, measured output and verification limits.
+- `package.json.version`, `package-lock.json.version` and `package-lock.json.packages[""].version` are `0.4.0`. Deep comparison with HEAD after removing only these version fields confirms all other package and lock content is identical. No package install or dependency resolution was run.
+- Local Markdown links in README, CHANGELOG, A3 spec, traceability, QA, metrics, evidence index and matrix resolve. Final capture folder and references are present.
+
+## T-09 final candidate evidence completed
+
+- Fresh versioned checks after the metadata update: `npm.cmd test` **36/36**, typecheck **PASS**, lint **PASS**, and `npm.cmd run build -- --outDir .playwright-results/a3-final-dist` **PASS**.
+- Final Microsoft Edge Chromium production-preview run at `127.0.0.1:4255`: **59 passed / 1 intentional smartphone skip (60 total)**. The full all-100 route matrix ran on desktop and passed. Output directory: `.playwright-results/a3-t09-final-preview/`.
+- Completion-audit rerun on 2026-12-12: unit tests **36/36**, typecheck, lint, production build, and the full two-viewport Playwright suite passed again; 59 passed and the same one intentional smartphone skip. All 100 direct product routes passed on desktop. Latest browser output: `.playwright-results/a3-final-audit-20261212-correct-preview/`. The initial audit attempt used the wrong preview output directory, was stopped after diagnosis, and was superseded by this corrected passing run; no product source change was needed.
+- Impeccable hook triage: the attribution-unknown `side-tab` finding was reviewed as the intentional blue-soft simulated-price panel with a blue emphasis edge. No CSS was changed; the narrow file-scoped exception and rationale are recorded in `.impeccable/config.json`. The CSS-only detector rerun found no remaining CSS issue; parsed-page rules were outside that scan.
+- Final v0.4.0 visual set: 27 cases / 54 PNGs; zero external requests, zero horizontal overflow, zero measured text overflow, all direct screenshot navigations returned 200. Three captured errors and failed requests are the expected primary/fallback aborts in the two forced-failure scenarios. Final visual metrics are `screenshots/a3-final-v0.4.0/visual-metrics.json`.
+- Fresh six-case A2 comparison remains max 0 px delta with result counts 8/51/24 and no horizontal overflow. Vercel static comparison retains every existing rewrite and header, adding only the PDP pattern.
+- Final integrity audit records all **104/104** protected files matching baseline, candidate-source/document/screenshot SHA-256 inventory, `development` at HEAD `bbfcd03147668469131a0f782edee1c16150d9aa`, and index SHA-256 `9084a6c7d4def24462a70ed475149bd8aed9e1c44d92675d65c4c38a97b84afc`. Dependency/lock graph comparison and local link audit pass.
+- The task-owned preview ports 4254 and 4255 are closed. No stage, commit, tag, push, merge, deployment, or external write was performed.
+## Current state
+
+T-01 through T-09 are complete. The local A3 v0.4.0 candidate is at the owner-review checkpoint. Branch and HEAD remain on the authorized Experiment A baseline, protected files match their recorded hashes, and no external/hosted action was taken.
+
+## Release handoff — A3-REL-T01/T02 checkpoint, 2026-12-12
+
+- The owner accepted the submitted desktop captures for Advan Air Neo Core 5 320, Kingston NV3 1TB, and Datafast CPU 3M, and authorized the normal development commit/push, development-to-main PR, and merge workflow subject to the A3-REL gates. This does not certify hosted, physical-device, full accessibility, or participant behavior.
+- Release execution is governed by the separate Master Execution Instruction Set revision v1.0. This implementation checklist's former local-only stop is historical and is not the current release boundary.
+- At this documentation checkpoint, hosted A3 checks had not yet run. Release evidence is recorded separately from the local implementation measurements.

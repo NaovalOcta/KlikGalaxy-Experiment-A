@@ -59,7 +59,10 @@ export function HomePage() {
           </div>
           <ul className="product-grid shelf-grid" aria-label={`Pilihan ${shelf.title}`}>
             {shelf.products.map((product) => (
-              <li key={product.id}><ProductCard product={product} categoryLabel={shelf.title} /></li>
+              <li key={product.id}>
+                <ProductCard product={product} categoryLabel={shelf.title}
+                  focusId={`product-card-home-${shelf.subcategory_id}-${product.id}`} />
+              </li>
             ))}
           </ul>
         </section>

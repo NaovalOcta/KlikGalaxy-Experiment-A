@@ -1,0 +1,1539 @@
+{
+  "candidate_version": "0.4.0",
+  "browser": "msedge",
+  "base_url": "http://127.0.0.1:4255",
+  "captured_at": "2026-12-12T00:38:38.566Z",
+  "screenshots": [
+    {
+      "route": "/",
+      "label": "home",
+      "viewport": "390x844",
+      "status": 200,
+      "viewport_screenshot": "screenshots/a3-final-v0.4.0/home-390x844-viewport.png",
+      "full_screenshot": "screenshots/a3-final-v0.4.0/home-390x844-full.png",
+      "metrics": {
+        "title": "KlikGalaxy · Katalog Komputer & Perangkat IT",
+        "h1": "Jelajahi kategori",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "document_width": 390,
+        "document_height": 3470,
+        "overflow_text": [],
+        "main": {
+          "x": 14,
+          "y": 154,
+          "width": 362,
+          "height": 2967.46875
+        },
+        "overview": null,
+        "media": null,
+        "summary": null,
+        "image_asset_id": null,
+        "image_decodes": 16,
+        "image_count": 16,
+        "card_count": 8,
+        "product_id": null
+      },
+      "errors": [],
+      "external_requests": [],
+      "failed_requests": []
+    },
+    {
+      "route": "/",
+      "label": "home",
+      "viewport": "1440x900",
+      "status": 200,
+      "viewport_screenshot": "screenshots/a3-final-v0.4.0/home-1440x900-viewport.png",
+      "full_screenshot": "screenshots/a3-final-v0.4.0/home-1440x900-full.png",
+      "metrics": {
+        "title": "KlikGalaxy · Katalog Komputer & Perangkat IT",
+        "h1": "Jelajahi kategori",
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "document_width": 1440,
+        "document_height": 2304,
+        "overflow_text": [],
+        "main": {
+          "x": 80,
+          "y": 84,
+          "width": 1280,
+          "height": 2046.546875
+        },
+        "overview": null,
+        "media": null,
+        "summary": null,
+        "image_asset_id": null,
+        "image_decodes": 16,
+        "image_count": 16,
+        "card_count": 8,
+        "product_id": null
+      },
+      "errors": [],
+      "external_requests": [],
+      "failed_requests": []
+    },
+    {
+      "route": "/cari?q=laptop",
+      "label": "search-laptop",
+      "viewport": "390x844",
+      "status": 200,
+      "viewport_screenshot": "screenshots/a3-final-v0.4.0/search-laptop-390x844-viewport.png",
+      "full_screenshot": "screenshots/a3-final-v0.4.0/search-laptop-390x844-full.png",
+      "metrics": {
+        "title": "Hasil pencarian “laptop” · KlikGalaxy",
+        "h1": "Hasil pencarian “laptop”",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "document_width": 390,
+        "document_height": 10019,
+        "overflow_text": [],
+        "main": {
+          "x": 14,
+          "y": 154,
+          "width": 362,
+          "height": 9516.0625
+        },
+        "overview": null,
+        "media": null,
+        "summary": null,
+        "image_asset_id": null,
+        "image_decodes": 51,
+        "image_count": 51,
+        "card_count": 51,
+        "product_id": null
+      },
+      "errors": [],
+      "external_requests": [],
+      "failed_requests": []
+    },
+    {
+      "route": "/cari?q=laptop",
+      "label": "search-laptop",
+      "viewport": "1440x900",
+      "status": 200,
+      "viewport_screenshot": "screenshots/a3-final-v0.4.0/search-laptop-1440x900-viewport.png",
+      "full_screenshot": "screenshots/a3-final-v0.4.0/search-laptop-1440x900-full.png",
+      "metrics": {
+        "title": "Hasil pencarian “laptop” · KlikGalaxy",
+        "h1": "Hasil pencarian “laptop”",
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "document_width": 1440,
+        "document_height": 6362,
+        "overflow_text": [],
+        "main": {
+          "x": 80,
+          "y": 84,
+          "width": 1280,
+          "height": 6105.40625
+        },
+        "overview": null,
+        "media": null,
+        "summary": null,
+        "image_asset_id": null,
+        "image_decodes": 51,
+        "image_count": 51,
+        "card_count": 51,
+        "product_id": null
+      },
+      "errors": [],
+      "external_requests": [],
+      "failed_requests": []
+    },
+    {
+      "route": "/kategori/laptop/laptop-gaming",
+      "label": "category-gaming",
+      "viewport": "390x844",
+      "status": 200,
+      "viewport_screenshot": "screenshots/a3-final-v0.4.0/category-gaming-390x844-viewport.png",
+      "full_screenshot": "screenshots/a3-final-v0.4.0/category-gaming-390x844-full.png",
+      "metrics": {
+        "title": "Laptop Gaming · KlikGalaxy",
+        "h1": "Laptop Gaming",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "document_width": 390,
+        "document_height": 4851,
+        "overflow_text": [],
+        "main": {
+          "x": 14,
+          "y": 154,
+          "width": 362,
+          "height": 4347.640625
+        },
+        "overview": null,
+        "media": null,
+        "summary": null,
+        "image_asset_id": null,
+        "image_decodes": 24,
+        "image_count": 24,
+        "card_count": 24,
+        "product_id": null
+      },
+      "errors": [],
+      "external_requests": [],
+      "failed_requests": []
+    },
+    {
+      "route": "/kategori/laptop/laptop-gaming",
+      "label": "category-gaming",
+      "viewport": "1440x900",
+      "status": 200,
+      "viewport_screenshot": "screenshots/a3-final-v0.4.0/category-gaming-1440x900-viewport.png",
+      "full_screenshot": "screenshots/a3-final-v0.4.0/category-gaming-1440x900-full.png",
+      "metrics": {
+        "title": "Laptop Gaming · KlikGalaxy",
+        "h1": "Laptop Gaming",
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "document_width": 1440,
+        "document_height": 3086,
+        "overflow_text": [],
+        "main": {
+          "x": 80,
+          "y": 84,
+          "width": 1280,
+          "height": 2829.46875
+        },
+        "overview": null,
+        "media": null,
+        "summary": null,
+        "image_asset_id": null,
+        "image_decodes": 24,
+        "image_count": 24,
+        "card_count": 24,
+        "product_id": null
+      },
+      "errors": [],
+      "external_requests": [],
+      "failed_requests": []
+    },
+    {
+      "route": "/produk/kg-acer-al14-44p-r1xh",
+      "label": "pdp-acer",
+      "viewport": "360x800",
+      "status": 200,
+      "viewport_screenshot": "screenshots/a3-final-v0.4.0/pdp-acer-360x800-viewport.png",
+      "full_screenshot": "screenshots/a3-final-v0.4.0/pdp-acer-360x800-full.png",
+      "metrics": {
+        "title": "ACER ASPIRE LITE 14 AL14-44P-R1XH - Ryzen 7 7730U 512GB SSD 8GB RAM - Silver · KlikGalaxy",
+        "h1": "ACER ASPIRE LITE 14 AL14-44P-R1XH - Ryzen 7 7730U 512GB SSD 8GB RAM - Silver",
+        "viewport": {
+          "width": 360,
+          "height": 800
+        },
+        "document_width": 360,
+        "document_height": 3959,
+        "overflow_text": [],
+        "main": {
+          "x": 14,
+          "y": 154,
+          "width": 332,
+          "height": 3455.859375
+        },
+        "overview": {
+          "x": 14,
+          "y": 246,
+          "width": 332,
+          "height": 1064.015625
+        },
+        "media": {
+          "x": 14,
+          "y": 246,
+          "width": 332,
+          "height": 283.75
+        },
+        "summary": {
+          "x": 14,
+          "y": 539.75,
+          "width": 332,
+          "height": 770.265625
+        },
+        "image_asset_id": "work-compact",
+        "image_decodes": 5,
+        "image_count": 5,
+        "card_count": 4,
+        "product_id": "kg-acer-al14-44p-r1xh"
+      },
+      "errors": [],
+      "external_requests": [],
+      "failed_requests": []
+    },
+    {
+      "route": "/produk/kg-acer-al14-44p-r1xh",
+      "label": "pdp-acer",
+      "viewport": "390x844",
+      "status": 200,
+      "viewport_screenshot": "screenshots/a3-final-v0.4.0/pdp-acer-390x844-viewport.png",
+      "full_screenshot": "screenshots/a3-final-v0.4.0/pdp-acer-390x844-full.png",
+      "metrics": {
+        "title": "ACER ASPIRE LITE 14 AL14-44P-R1XH - Ryzen 7 7730U 512GB SSD 8GB RAM - Silver · KlikGalaxy",
+        "h1": "ACER ASPIRE LITE 14 AL14-44P-R1XH - Ryzen 7 7730U 512GB SSD 8GB RAM - Silver",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "document_width": 390,
+        "document_height": 3882,
+        "overflow_text": [],
+        "main": {
+          "x": 14,
+          "y": 154,
+          "width": 362,
+          "height": 3378.703125
+        },
+        "overview": {
+          "x": 14,
+          "y": 246,
+          "width": 362,
+          "height": 1018.84375
+        },
+        "media": {
+          "x": 14,
+          "y": 246,
+          "width": 362,
+          "height": 309.390625
+        },
+        "summary": {
+          "x": 14,
+          "y": 565.390625,
+          "width": 362,
+          "height": 699.453125
+        },
+        "image_asset_id": "work-compact",
+        "image_decodes": 5,
+        "image_count": 5,
+        "card_count": 4,
+        "product_id": "kg-acer-al14-44p-r1xh"
+      },
+      "errors": [],
+      "external_requests": [],
+      "failed_requests": []
+    },
+    {
+      "route": "/produk/kg-acer-al14-44p-r1xh",
+      "label": "pdp-acer",
+      "viewport": "768x1024",
+      "status": 200,
+      "viewport_screenshot": "screenshots/a3-final-v0.4.0/pdp-acer-768x1024-viewport.png",
+      "full_screenshot": "screenshots/a3-final-v0.4.0/pdp-acer-768x1024-full.png",
+      "metrics": {
+        "title": "ACER ASPIRE LITE 14 AL14-44P-R1XH - Ryzen 7 7730U 512GB SSD 8GB RAM - Silver · KlikGalaxy",
+        "h1": "ACER ASPIRE LITE 14 AL14-44P-R1XH - Ryzen 7 7730U 512GB SSD 8GB RAM - Silver",
+        "viewport": {
+          "width": 768,
+          "height": 1024
+        },
+        "document_width": 768,
+        "document_height": 2585,
+        "overflow_text": [],
+        "main": {
+          "x": 20,
+          "y": 84,
+          "width": 728,
+          "height": 2309.28125
+        },
+        "overview": {
+          "x": 20,
+          "y": 188,
+          "width": 728,
+          "height": 677.09375
+        },
+        "media": {
+          "x": 20,
+          "y": 188,
+          "width": 312.875,
+          "height": 280
+        },
+        "summary": {
+          "x": 346.875,
+          "y": 188,
+          "width": 401.125,
+          "height": 677.09375
+        },
+        "image_asset_id": "work-compact",
+        "image_decodes": 5,
+        "image_count": 5,
+        "card_count": 4,
+        "product_id": "kg-acer-al14-44p-r1xh"
+      },
+      "errors": [],
+      "external_requests": [],
+      "failed_requests": []
+    },
+    {
+      "route": "/produk/kg-acer-al14-44p-r1xh",
+      "label": "pdp-acer",
+      "viewport": "1024x768",
+      "status": 200,
+      "viewport_screenshot": "screenshots/a3-final-v0.4.0/pdp-acer-1024x768-viewport.png",
+      "full_screenshot": "screenshots/a3-final-v0.4.0/pdp-acer-1024x768-full.png",
+      "metrics": {
+        "title": "ACER ASPIRE LITE 14 AL14-44P-R1XH - Ryzen 7 7730U 512GB SSD 8GB RAM - Silver · KlikGalaxy",
+        "h1": "ACER ASPIRE LITE 14 AL14-44P-R1XH - Ryzen 7 7730U 512GB SSD 8GB RAM - Silver",
+        "viewport": {
+          "width": 1024,
+          "height": 768
+        },
+        "document_width": 1024,
+        "document_height": 2525,
+        "overflow_text": [],
+        "main": {
+          "x": 36,
+          "y": 84,
+          "width": 952,
+          "height": 2268.375
+        },
+        "overview": {
+          "x": 36,
+          "y": 188,
+          "width": 952,
+          "height": 621.8125
+        },
+        "media": {
+          "x": 36,
+          "y": 188,
+          "width": 419.90625,
+          "height": 374.90625
+        },
+        "summary": {
+          "x": 475.90625,
+          "y": 188,
+          "width": 512.09375,
+          "height": 621.8125
+        },
+        "image_asset_id": "work-compact",
+        "image_decodes": 5,
+        "image_count": 5,
+        "card_count": 4,
+        "product_id": "kg-acer-al14-44p-r1xh"
+      },
+      "errors": [],
+      "external_requests": [],
+      "failed_requests": []
+    },
+    {
+      "route": "/produk/kg-acer-al14-44p-r1xh",
+      "label": "pdp-acer",
+      "viewport": "1440x900",
+      "status": 200,
+      "viewport_screenshot": "screenshots/a3-final-v0.4.0/pdp-acer-1440x900-viewport.png",
+      "full_screenshot": "screenshots/a3-final-v0.4.0/pdp-acer-1440x900-full.png",
+      "metrics": {
+        "title": "ACER ASPIRE LITE 14 AL14-44P-R1XH - Ryzen 7 7730U 512GB SSD 8GB RAM - Silver · KlikGalaxy",
+        "h1": "ACER ASPIRE LITE 14 AL14-44P-R1XH - Ryzen 7 7730U 512GB SSD 8GB RAM - Silver",
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "document_width": 1440,
+        "document_height": 2565,
+        "overflow_text": [],
+        "main": {
+          "x": 80,
+          "y": 84,
+          "width": 1280,
+          "height": 2308.078125
+        },
+        "overview": {
+          "x": 80,
+          "y": 188,
+          "width": 1280,
+          "height": 635.453125
+        },
+        "media": {
+          "x": 80,
+          "y": 188,
+          "width": 567.6875,
+          "height": 506.859375
+        },
+        "summary": {
+          "x": 667.6875,
+          "y": 188,
+          "width": 692.3125,
+          "height": 635.453125
+        },
+        "image_asset_id": "work-compact",
+        "image_decodes": 5,
+        "image_count": 5,
+        "card_count": 4,
+        "product_id": "kg-acer-al14-44p-r1xh"
+      },
+      "errors": [],
+      "external_requests": [],
+      "failed_requests": []
+    },
+    {
+      "route": "/produk/kg-acer-al14-44p-r1xh",
+      "label": "pdp-acer",
+      "viewport": "1920x1080",
+      "status": 200,
+      "viewport_screenshot": "screenshots/a3-final-v0.4.0/pdp-acer-1920x1080-viewport.png",
+      "full_screenshot": "screenshots/a3-final-v0.4.0/pdp-acer-1920x1080-full.png",
+      "metrics": {
+        "title": "ACER ASPIRE LITE 14 AL14-44P-R1XH - Ryzen 7 7730U 512GB SSD 8GB RAM - Silver · KlikGalaxy",
+        "h1": "ACER ASPIRE LITE 14 AL14-44P-R1XH - Ryzen 7 7730U 512GB SSD 8GB RAM - Silver",
+        "viewport": {
+          "width": 1920,
+          "height": 1080
+        },
+        "document_width": 1920,
+        "document_height": 2565,
+        "overflow_text": [],
+        "main": {
+          "x": 320,
+          "y": 84,
+          "width": 1280,
+          "height": 2308.078125
+        },
+        "overview": {
+          "x": 320,
+          "y": 188,
+          "width": 1280,
+          "height": 635.453125
+        },
+        "media": {
+          "x": 320,
+          "y": 188,
+          "width": 567.6875,
+          "height": 506.859375
+        },
+        "summary": {
+          "x": 907.6875,
+          "y": 188,
+          "width": 692.3125,
+          "height": 635.453125
+        },
+        "image_asset_id": "work-compact",
+        "image_decodes": 5,
+        "image_count": 5,
+        "card_count": 4,
+        "product_id": "kg-acer-al14-44p-r1xh"
+      },
+      "errors": [],
+      "external_requests": [],
+      "failed_requests": []
+    },
+    {
+      "route": "/produk/kg-acer-al14-44p-r1xh",
+      "label": "pdp-acer",
+      "viewport": "320x800",
+      "status": 200,
+      "viewport_screenshot": "screenshots/a3-final-v0.4.0/pdp-acer-320x800-viewport.png",
+      "full_screenshot": "screenshots/a3-final-v0.4.0/pdp-acer-320x800-full.png",
+      "metrics": {
+        "title": "ACER ASPIRE LITE 14 AL14-44P-R1XH - Ryzen 7 7730U 512GB SSD 8GB RAM - Silver · KlikGalaxy",
+        "h1": "ACER ASPIRE LITE 14 AL14-44P-R1XH - Ryzen 7 7730U 512GB SSD 8GB RAM - Silver",
+        "viewport": {
+          "width": 320,
+          "height": 800
+        },
+        "document_width": 320,
+        "document_height": 4023,
+        "overflow_text": [],
+        "main": {
+          "x": 14,
+          "y": 154,
+          "width": 292,
+          "height": 3499.015625
+        },
+        "overview": {
+          "x": 14,
+          "y": 246,
+          "width": 292,
+          "height": 1061.1875
+        },
+        "media": {
+          "x": 14,
+          "y": 246,
+          "width": 292,
+          "height": 249.5625
+        },
+        "summary": {
+          "x": 14,
+          "y": 505.5625,
+          "width": 292,
+          "height": 801.625
+        },
+        "image_asset_id": "work-compact",
+        "image_decodes": 5,
+        "image_count": 5,
+        "card_count": 4,
+        "product_id": "kg-acer-al14-44p-r1xh"
+      },
+      "errors": [],
+      "external_requests": [],
+      "failed_requests": []
+    },
+    {
+      "route": "/produk/kg-adata-legend-710-1tb-m-2-nvme-pcie-gen3x4-ssd",
+      "label": "pdp-ssd",
+      "viewport": "390x844",
+      "status": 200,
+      "viewport_screenshot": "screenshots/a3-final-v0.4.0/pdp-ssd-390x844-viewport.png",
+      "full_screenshot": "screenshots/a3-final-v0.4.0/pdp-ssd-390x844-full.png",
+      "metrics": {
+        "title": "Adata LEGEND 710 1TB M.2 NVMe PCIe Gen3x4 SSD · KlikGalaxy",
+        "h1": "Adata LEGEND 710 1TB M.2 NVMe PCIe Gen3x4 SSD",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "document_width": 390,
+        "document_height": 2655,
+        "overflow_text": [],
+        "main": {
+          "x": 14,
+          "y": 154,
+          "width": 362,
+          "height": 2151.65625
+        },
+        "overview": {
+          "x": 14,
+          "y": 246,
+          "width": 362,
+          "height": 799.375
+        },
+        "media": {
+          "x": 14,
+          "y": 246,
+          "width": 362,
+          "height": 309.390625
+        },
+        "summary": {
+          "x": 14,
+          "y": 565.390625,
+          "width": 362,
+          "height": 479.984375
+        },
+        "image_asset_id": "ssd-m2",
+        "image_decodes": 5,
+        "image_count": 5,
+        "card_count": 4,
+        "product_id": "kg-adata-legend-710-1tb-m-2-nvme-pcie-gen3x4-ssd"
+      },
+      "errors": [],
+      "external_requests": [],
+      "failed_requests": []
+    },
+    {
+      "route": "/produk/kg-adata-legend-710-1tb-m-2-nvme-pcie-gen3x4-ssd",
+      "label": "pdp-ssd",
+      "viewport": "1440x900",
+      "status": 200,
+      "viewport_screenshot": "screenshots/a3-final-v0.4.0/pdp-ssd-1440x900-viewport.png",
+      "full_screenshot": "screenshots/a3-final-v0.4.0/pdp-ssd-1440x900-full.png",
+      "metrics": {
+        "title": "Adata LEGEND 710 1TB M.2 NVMe PCIe Gen3x4 SSD · KlikGalaxy",
+        "h1": "Adata LEGEND 710 1TB M.2 NVMe PCIe Gen3x4 SSD",
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "document_width": 1440,
+        "document_height": 1826,
+        "overflow_text": [],
+        "main": {
+          "x": 80,
+          "y": 84,
+          "width": 1280,
+          "height": 1568.921875
+        },
+        "overview": {
+          "x": 80,
+          "y": 188,
+          "width": 1280,
+          "height": 506.859375
+        },
+        "media": {
+          "x": 80,
+          "y": 188,
+          "width": 567.6875,
+          "height": 506.859375
+        },
+        "summary": {
+          "x": 667.6875,
+          "y": 188,
+          "width": 692.3125,
+          "height": 493.8125
+        },
+        "image_asset_id": "ssd-m2",
+        "image_decodes": 5,
+        "image_count": 5,
+        "card_count": 4,
+        "product_id": "kg-adata-legend-710-1tb-m-2-nvme-pcie-gen3x4-ssd"
+      },
+      "errors": [],
+      "external_requests": [],
+      "failed_requests": []
+    },
+    {
+      "route": "/produk/kg-anker-322-usb-type-c-to-type-c-pd-60w-mfi-cable-0-9m",
+      "label": "pdp-cable",
+      "viewport": "390x844",
+      "status": 200,
+      "viewport_screenshot": "screenshots/a3-final-v0.4.0/pdp-cable-390x844-viewport.png",
+      "full_screenshot": "screenshots/a3-final-v0.4.0/pdp-cable-390x844-full.png",
+      "metrics": {
+        "title": "ANKER 322 USB Type-C To Type-C PD 60W MFi Cable - 0.9M · KlikGalaxy",
+        "h1": "ANKER 322 USB Type-C To Type-C PD 60W MFi Cable - 0.9M",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "document_width": 390,
+        "document_height": 2636,
+        "overflow_text": [],
+        "main": {
+          "x": 14,
+          "y": 154,
+          "width": 362,
+          "height": 2132.953125
+        },
+        "overview": {
+          "x": 14,
+          "y": 246,
+          "width": 362,
+          "height": 811.140625
+        },
+        "media": {
+          "x": 14,
+          "y": 246,
+          "width": 362,
+          "height": 309.390625
+        },
+        "summary": {
+          "x": 14,
+          "y": 565.390625,
+          "width": 362,
+          "height": 491.75
+        },
+        "image_asset_id": "cable-c-c",
+        "image_decodes": 5,
+        "image_count": 5,
+        "card_count": 4,
+        "product_id": "kg-anker-322-usb-type-c-to-type-c-pd-60w-mfi-cable-0-9m"
+      },
+      "errors": [],
+      "external_requests": [],
+      "failed_requests": []
+    },
+    {
+      "route": "/produk/kg-anker-322-usb-type-c-to-type-c-pd-60w-mfi-cable-0-9m",
+      "label": "pdp-cable",
+      "viewport": "1440x900",
+      "status": 200,
+      "viewport_screenshot": "screenshots/a3-final-v0.4.0/pdp-cable-1440x900-viewport.png",
+      "full_screenshot": "screenshots/a3-final-v0.4.0/pdp-cable-1440x900-full.png",
+      "metrics": {
+        "title": "ANKER 322 USB Type-C To Type-C PD 60W MFi Cable - 0.9M · KlikGalaxy",
+        "h1": "ANKER 322 USB Type-C To Type-C PD 60W MFi Cable - 0.9M",
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "document_width": 1440,
+        "document_height": 1799,
+        "overflow_text": [],
+        "main": {
+          "x": 80,
+          "y": 84,
+          "width": 1280,
+          "height": 1542.171875
+        },
+        "overview": {
+          "x": 80,
+          "y": 188,
+          "width": 1280,
+          "height": 506.859375
+        },
+        "media": {
+          "x": 80,
+          "y": 188,
+          "width": 567.6875,
+          "height": 506.859375
+        },
+        "summary": {
+          "x": 667.6875,
+          "y": 188,
+          "width": 692.3125,
+          "height": 493.8125
+        },
+        "image_asset_id": "cable-c-c",
+        "image_decodes": 5,
+        "image_count": 5,
+        "card_count": 4,
+        "product_id": "kg-anker-322-usb-type-c-to-type-c-pd-60w-mfi-cable-0-9m"
+      },
+      "errors": [],
+      "external_requests": [],
+      "failed_requests": []
+    },
+    {
+      "route": "/produk/kg-rexus-dbm-03-17-32-inch-single-arm-monitor-bracket-with-laptop-stand",
+      "label": "pdp-stand",
+      "viewport": "390x844",
+      "status": 200,
+      "viewport_screenshot": "screenshots/a3-final-v0.4.0/pdp-stand-390x844-viewport.png",
+      "full_screenshot": "screenshots/a3-final-v0.4.0/pdp-stand-390x844-full.png",
+      "metrics": {
+        "title": "Rexus DBM-03 17-32 Inch Single Arm Monitor Bracket With Laptop Stand · KlikGalaxy",
+        "h1": "Rexus DBM-03 17-32 Inch Single Arm Monitor Bracket With Laptop Stand",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "document_width": 390,
+        "document_height": 2108,
+        "overflow_text": [],
+        "main": {
+          "x": 14,
+          "y": 154,
+          "width": 362,
+          "height": 1604.53125
+        },
+        "overview": {
+          "x": 14,
+          "y": 246,
+          "width": 362,
+          "height": 756.140625
+        },
+        "media": {
+          "x": 14,
+          "y": 246,
+          "width": 362,
+          "height": 309.390625
+        },
+        "summary": {
+          "x": 14,
+          "y": 565.390625,
+          "width": 362,
+          "height": 436.75
+        },
+        "image_asset_id": "stand-arm",
+        "image_decodes": 3,
+        "image_count": 3,
+        "card_count": 2,
+        "product_id": "kg-rexus-dbm-03-17-32-inch-single-arm-monitor-bracket-with-laptop-stand"
+      },
+      "errors": [],
+      "external_requests": [],
+      "failed_requests": []
+    },
+    {
+      "route": "/produk/kg-rexus-dbm-03-17-32-inch-single-arm-monitor-bracket-with-laptop-stand",
+      "label": "pdp-stand",
+      "viewport": "1440x900",
+      "status": 200,
+      "viewport_screenshot": "screenshots/a3-final-v0.4.0/pdp-stand-1440x900-viewport.png",
+      "full_screenshot": "screenshots/a3-final-v0.4.0/pdp-stand-1440x900-full.png",
+      "metrics": {
+        "title": "Rexus DBM-03 17-32 Inch Single Arm Monitor Bracket With Laptop Stand · KlikGalaxy",
+        "h1": "Rexus DBM-03 17-32 Inch Single Arm Monitor Bracket With Laptop Stand",
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "document_width": 1440,
+        "document_height": 1733,
+        "overflow_text": [],
+        "main": {
+          "x": 80,
+          "y": 84,
+          "width": 1280,
+          "height": 1475.546875
+        },
+        "overview": {
+          "x": 80,
+          "y": 188,
+          "width": 1280,
+          "height": 506.859375
+        },
+        "media": {
+          "x": 80,
+          "y": 188,
+          "width": 567.6875,
+          "height": 506.859375
+        },
+        "summary": {
+          "x": 667.6875,
+          "y": 188,
+          "width": 692.3125,
+          "height": 419.21875
+        },
+        "image_asset_id": "stand-arm",
+        "image_decodes": 3,
+        "image_count": 3,
+        "card_count": 2,
+        "product_id": "kg-rexus-dbm-03-17-32-inch-single-arm-monitor-bracket-with-laptop-stand"
+      },
+      "errors": [],
+      "external_requests": [],
+      "failed_requests": []
+    },
+    {
+      "route": "/produk/kg-produk-tidak-ada",
+      "label": "pdp-unknown",
+      "viewport": "390x844",
+      "status": 200,
+      "viewport_screenshot": "screenshots/a3-final-v0.4.0/pdp-unknown-390x844-viewport.png",
+      "full_screenshot": "screenshots/a3-final-v0.4.0/pdp-unknown-390x844-full.png",
+      "metrics": {
+        "title": "Produk tidak ditemukan · KlikGalaxy",
+        "h1": "Produk tidak ditemukan",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "document_width": 390,
+        "document_height": 853,
+        "overflow_text": [],
+        "main": {
+          "x": 14,
+          "y": 154,
+          "width": 362,
+          "height": 349.875
+        },
+        "overview": null,
+        "media": null,
+        "summary": null,
+        "image_asset_id": null,
+        "image_decodes": 0,
+        "image_count": 0,
+        "card_count": 0,
+        "product_id": null
+      },
+      "errors": [],
+      "external_requests": [],
+      "failed_requests": []
+    },
+    {
+      "route": "/produk/kg-produk-tidak-ada",
+      "label": "pdp-unknown",
+      "viewport": "1440x900",
+      "status": 200,
+      "viewport_screenshot": "screenshots/a3-final-v0.4.0/pdp-unknown-1440x900-viewport.png",
+      "full_screenshot": "screenshots/a3-final-v0.4.0/pdp-unknown-1440x900-full.png",
+      "metrics": {
+        "title": "Produk tidak ditemukan · KlikGalaxy",
+        "h1": "Produk tidak ditemukan",
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "document_width": 1440,
+        "document_height": 900,
+        "overflow_text": [],
+        "main": {
+          "x": 80,
+          "y": 84,
+          "width": 1280,
+          "height": 643
+        },
+        "overview": null,
+        "media": null,
+        "summary": null,
+        "image_asset_id": null,
+        "image_decodes": 0,
+        "image_count": 0,
+        "card_count": 0,
+        "product_id": null
+      },
+      "errors": [],
+      "external_requests": [],
+      "failed_requests": []
+    },
+    {
+      "route": "/cari?q=laptop&min=10000000&max=10499000&brand=acer",
+      "label": "filtered-return",
+      "viewport": "1440x900",
+      "status": null,
+      "viewport_screenshot": "screenshots/a3-final-v0.4.0/filtered-return-1440x900-viewport.png",
+      "full_screenshot": "screenshots/a3-final-v0.4.0/filtered-return-1440x900-full.png",
+      "metrics": {
+        "title": "Hasil pencarian “laptop” · KlikGalaxy",
+        "h1": "Hasil pencarian “laptop”",
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "document_width": 1440,
+        "document_height": 994,
+        "overflow_text": [],
+        "main": {
+          "x": 80,
+          "y": 84,
+          "width": 1280,
+          "height": 737.34375
+        },
+        "overview": null,
+        "media": null,
+        "summary": null,
+        "image_asset_id": null,
+        "image_decodes": 1,
+        "image_count": 1,
+        "card_count": 1,
+        "product_id": null
+      },
+      "errors": [],
+      "external_requests": [],
+      "failed_requests": []
+    },
+    {
+      "route": "/cari?q=AL14-44P-R1XH",
+      "label": "keyboard-focus-card",
+      "viewport": "1440x900",
+      "status": null,
+      "viewport_screenshot": "screenshots/a3-final-v0.4.0/keyboard-focus-card-1440x900-viewport.png",
+      "full_screenshot": "screenshots/a3-final-v0.4.0/keyboard-focus-card-1440x900-full.png",
+      "metrics": {
+        "title": "Hasil pencarian “AL14-44P-R1XH” · KlikGalaxy",
+        "h1": "Hasil pencarian “AL14-44P-R1XH”",
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "document_width": 1440,
+        "document_height": 937,
+        "overflow_text": [],
+        "main": {
+          "x": 80,
+          "y": 84,
+          "width": 1280,
+          "height": 680.34375
+        },
+        "overview": null,
+        "media": null,
+        "summary": null,
+        "image_asset_id": null,
+        "image_decodes": 1,
+        "image_count": 1,
+        "card_count": 1,
+        "product_id": null
+      },
+      "errors": [],
+      "external_requests": [],
+      "failed_requests": []
+    },
+    {
+      "route": "/produk/kg-acer-al14-44p-r1xh",
+      "label": "keyboard-open-pdp",
+      "viewport": "1440x900",
+      "status": null,
+      "viewport_screenshot": "screenshots/a3-final-v0.4.0/keyboard-open-pdp-1440x900-viewport.png",
+      "full_screenshot": "screenshots/a3-final-v0.4.0/keyboard-open-pdp-1440x900-full.png",
+      "metrics": {
+        "title": "ACER ASPIRE LITE 14 AL14-44P-R1XH - Ryzen 7 7730U 512GB SSD 8GB RAM - Silver · KlikGalaxy",
+        "h1": "ACER ASPIRE LITE 14 AL14-44P-R1XH - Ryzen 7 7730U 512GB SSD 8GB RAM - Silver",
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "document_width": 1440,
+        "document_height": 2565,
+        "overflow_text": [],
+        "main": {
+          "x": 80,
+          "y": 84,
+          "width": 1280,
+          "height": 2308.078125
+        },
+        "overview": {
+          "x": 80,
+          "y": 188,
+          "width": 1280,
+          "height": 635.453125
+        },
+        "media": {
+          "x": 80,
+          "y": 188,
+          "width": 567.6875,
+          "height": 506.859375
+        },
+        "summary": {
+          "x": 667.6875,
+          "y": 188,
+          "width": 692.3125,
+          "height": 635.453125
+        },
+        "image_asset_id": "work-compact",
+        "image_decodes": 5,
+        "image_count": 5,
+        "card_count": 4,
+        "product_id": "kg-acer-al14-44p-r1xh"
+      },
+      "errors": [],
+      "external_requests": [],
+      "failed_requests": []
+    },
+    {
+      "route": "/produk/kg-acer-al14-44p-r1xh",
+      "label": "primary-image-fallback",
+      "viewport": "1440x900",
+      "status": 200,
+      "viewport_screenshot": "screenshots/a3-final-v0.4.0/primary-image-fallback-1440x900-viewport.png",
+      "full_screenshot": "screenshots/a3-final-v0.4.0/primary-image-fallback-1440x900-full.png",
+      "metrics": {
+        "title": "ACER ASPIRE LITE 14 AL14-44P-R1XH - Ryzen 7 7730U 512GB SSD 8GB RAM - Silver · KlikGalaxy",
+        "h1": "ACER ASPIRE LITE 14 AL14-44P-R1XH - Ryzen 7 7730U 512GB SSD 8GB RAM - Silver",
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "document_width": 1440,
+        "document_height": 2516,
+        "overflow_text": [],
+        "main": {
+          "x": 80,
+          "y": 84,
+          "width": 1280,
+          "height": 2258.859375
+        },
+        "overview": {
+          "x": 80,
+          "y": 188,
+          "width": 1280,
+          "height": 635.453125
+        },
+        "media": {
+          "x": 80,
+          "y": 188,
+          "width": 567.6875,
+          "height": 506.859375
+        },
+        "summary": {
+          "x": 667.6875,
+          "y": 188,
+          "width": 692.3125,
+          "height": 635.453125
+        },
+        "image_asset_id": "fallback-laptop-kerja",
+        "image_decodes": 5,
+        "image_count": 5,
+        "card_count": 4,
+        "product_id": "kg-acer-al14-44p-r1xh"
+      },
+      "errors": [
+        "Failed to load resource: net::ERR_FAILED"
+      ],
+      "external_requests": [],
+      "failed_requests": [
+        {
+          "url": "http://127.0.0.1:4255/assets/products/work-compact.webp",
+          "error": "net::ERR_FAILED"
+        }
+      ]
+    },
+    {
+      "route": "/produk/kg-acer-al14-44p-r1xh",
+      "label": "terminal-image-failure",
+      "viewport": "1440x900",
+      "status": 200,
+      "viewport_screenshot": "screenshots/a3-final-v0.4.0/terminal-image-failure-1440x900-viewport.png",
+      "full_screenshot": "screenshots/a3-final-v0.4.0/terminal-image-failure-1440x900-full.png",
+      "metrics": {
+        "title": "ACER ASPIRE LITE 14 AL14-44P-R1XH - Ryzen 7 7730U 512GB SSD 8GB RAM - Silver · KlikGalaxy",
+        "h1": "ACER ASPIRE LITE 14 AL14-44P-R1XH - Ryzen 7 7730U 512GB SSD 8GB RAM - Silver",
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "document_width": 1440,
+        "document_height": 2516,
+        "overflow_text": [],
+        "main": {
+          "x": 80,
+          "y": 84,
+          "width": 1280,
+          "height": 2258.859375
+        },
+        "overview": {
+          "x": 80,
+          "y": 188,
+          "width": 1280,
+          "height": 635.453125
+        },
+        "media": {
+          "x": 80,
+          "y": 188,
+          "width": 567.6875,
+          "height": 506.859375
+        },
+        "summary": {
+          "x": 667.6875,
+          "y": 188,
+          "width": 692.3125,
+          "height": 635.453125
+        },
+        "image_asset_id": null,
+        "image_decodes": 0,
+        "image_count": 0,
+        "card_count": 4,
+        "product_id": "kg-acer-al14-44p-r1xh"
+      },
+      "errors": [
+        "Failed to load resource: net::ERR_FAILED",
+        "Failed to load resource: net::ERR_FAILED"
+      ],
+      "external_requests": [],
+      "failed_requests": [
+        {
+          "url": "http://127.0.0.1:4255/assets/products/work-compact.webp",
+          "error": "net::ERR_FAILED"
+        },
+        {
+          "url": "http://127.0.0.1:4255/assets/fallback/laptop-kerja.svg",
+          "error": "net::ERR_FAILED"
+        }
+      ]
+    },
+    {
+      "route": "/produk/kg-acer-nitro-v15-anv15-52-71pz",
+      "label": "longest-frozen-spec-value",
+      "viewport": "1440x900",
+      "status": 200,
+      "viewport_screenshot": "screenshots/a3-final-v0.4.0/longest-frozen-spec-value-1440x900-viewport.png",
+      "full_screenshot": "screenshots/a3-final-v0.4.0/longest-frozen-spec-value-1440x900-full.png",
+      "metrics": {
+        "title": "ACER NITRO V15 ANV15-52-71PZ · KlikGalaxy",
+        "h1": "ACER NITRO V15 ANV15-52-71PZ",
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "document_width": 1440,
+        "document_height": 1781,
+        "overflow_text": [],
+        "main": {
+          "x": 80,
+          "y": 84,
+          "width": 1280,
+          "height": 1524.296875
+        },
+        "overview": {
+          "x": 80,
+          "y": 188,
+          "width": 1280,
+          "height": 508.921875
+        },
+        "media": {
+          "x": 80,
+          "y": 188,
+          "width": 567.6875,
+          "height": 506.859375
+        },
+        "summary": {
+          "x": 667.6875,
+          "y": 188,
+          "width": 692.3125,
+          "height": 508.921875
+        },
+        "image_asset_id": "gaming-standard",
+        "image_decodes": 5,
+        "image_count": 5,
+        "card_count": 4,
+        "product_id": "kg-acer-nitro-v15-anv15-52-71pz"
+      },
+      "errors": [],
+      "external_requests": [],
+      "failed_requests": []
+    }
+  ],
+  "diagnostics": [
+    {
+      "label": "home",
+      "viewport": "390x844",
+      "errors": [],
+      "external_requests": [],
+      "failed_requests": []
+    },
+    {
+      "label": "home",
+      "viewport": "1440x900",
+      "errors": [],
+      "external_requests": [],
+      "failed_requests": []
+    },
+    {
+      "label": "search-laptop",
+      "viewport": "390x844",
+      "errors": [],
+      "external_requests": [],
+      "failed_requests": []
+    },
+    {
+      "label": "search-laptop",
+      "viewport": "1440x900",
+      "errors": [],
+      "external_requests": [],
+      "failed_requests": []
+    },
+    {
+      "label": "category-gaming",
+      "viewport": "390x844",
+      "errors": [],
+      "external_requests": [],
+      "failed_requests": []
+    },
+    {
+      "label": "category-gaming",
+      "viewport": "1440x900",
+      "errors": [],
+      "external_requests": [],
+      "failed_requests": []
+    },
+    {
+      "label": "pdp-acer",
+      "viewport": "360x800",
+      "errors": [],
+      "external_requests": [],
+      "failed_requests": []
+    },
+    {
+      "label": "pdp-acer",
+      "viewport": "390x844",
+      "errors": [],
+      "external_requests": [],
+      "failed_requests": []
+    },
+    {
+      "label": "pdp-acer",
+      "viewport": "768x1024",
+      "errors": [],
+      "external_requests": [],
+      "failed_requests": []
+    },
+    {
+      "label": "pdp-acer",
+      "viewport": "1024x768",
+      "errors": [],
+      "external_requests": [],
+      "failed_requests": []
+    },
+    {
+      "label": "pdp-acer",
+      "viewport": "1440x900",
+      "errors": [],
+      "external_requests": [],
+      "failed_requests": []
+    },
+    {
+      "label": "pdp-acer",
+      "viewport": "1920x1080",
+      "errors": [],
+      "external_requests": [],
+      "failed_requests": []
+    },
+    {
+      "label": "pdp-acer",
+      "viewport": "320x800",
+      "errors": [],
+      "external_requests": [],
+      "failed_requests": []
+    },
+    {
+      "label": "pdp-ssd",
+      "viewport": "390x844",
+      "errors": [],
+      "external_requests": [],
+      "failed_requests": []
+    },
+    {
+      "label": "pdp-ssd",
+      "viewport": "1440x900",
+      "errors": [],
+      "external_requests": [],
+      "failed_requests": []
+    },
+    {
+      "label": "pdp-cable",
+      "viewport": "390x844",
+      "errors": [],
+      "external_requests": [],
+      "failed_requests": []
+    },
+    {
+      "label": "pdp-cable",
+      "viewport": "1440x900",
+      "errors": [],
+      "external_requests": [],
+      "failed_requests": []
+    },
+    {
+      "label": "pdp-stand",
+      "viewport": "390x844",
+      "errors": [],
+      "external_requests": [],
+      "failed_requests": []
+    },
+    {
+      "label": "pdp-stand",
+      "viewport": "1440x900",
+      "errors": [],
+      "external_requests": [],
+      "failed_requests": []
+    },
+    {
+      "label": "pdp-unknown",
+      "viewport": "390x844",
+      "errors": [],
+      "external_requests": [],
+      "failed_requests": []
+    },
+    {
+      "label": "pdp-unknown",
+      "viewport": "1440x900",
+      "errors": [],
+      "external_requests": [],
+      "failed_requests": []
+    },
+    {
+      "label": "filtered-return",
+      "viewport": "1440x900",
+      "errors": [],
+      "external_requests": [],
+      "failed_requests": []
+    },
+    {
+      "label": "keyboard-focus-card",
+      "viewport": "1440x900",
+      "errors": [],
+      "external_requests": [],
+      "failed_requests": []
+    },
+    {
+      "label": "keyboard-open-pdp",
+      "viewport": "1440x900",
+      "errors": [],
+      "external_requests": [],
+      "failed_requests": []
+    },
+    {
+      "label": "primary-image-fallback",
+      "viewport": "1440x900",
+      "errors": [
+        "Failed to load resource: net::ERR_FAILED"
+      ],
+      "external_requests": [],
+      "failed_requests": [
+        {
+          "url": "http://127.0.0.1:4255/assets/products/work-compact.webp",
+          "error": "net::ERR_FAILED"
+        }
+      ]
+    },
+    {
+      "label": "terminal-image-failure",
+      "viewport": "1440x900",
+      "errors": [
+        "Failed to load resource: net::ERR_FAILED",
+        "Failed to load resource: net::ERR_FAILED"
+      ],
+      "external_requests": [],
+      "failed_requests": [
+        {
+          "url": "http://127.0.0.1:4255/assets/products/work-compact.webp",
+          "error": "net::ERR_FAILED"
+        },
+        {
+          "url": "http://127.0.0.1:4255/assets/fallback/laptop-kerja.svg",
+          "error": "net::ERR_FAILED"
+        }
+      ]
+    },
+    {
+      "label": "longest-frozen-spec-value",
+      "viewport": "1440x900",
+      "errors": [],
+      "external_requests": [],
+      "failed_requests": []
+    }
+  ],
+  "keyboard": {
+    "focus": {
+      "id": "product-card-search-kg-acer-al14-44p-r1xh",
+      "focus_visible": true,
+      "outline": "3px solid rgb(36, 96, 212)"
+    },
+    "screenshot": "screenshots/a3-final-v0.4.0/keyboard-focus-card-1440x900-viewport.png"
+  },
+  "longest_value": {
+    "product_id": "kg-acer-nitro-v15-anv15-52-71pz",
+    "characters": 128,
+    "screenshot": "screenshots/a3-final-v0.4.0/longest-frozen-spec-value-1440x900-full.png"
+  },
+  "contrast": [
+    {
+      "pair": "ink on surface",
+      "foreground": "#101d32",
+      "background": "#ffffff",
+      "ratio": 16.88
+    },
+    {
+      "pair": "muted on surface",
+      "foreground": "#4e5c70",
+      "background": "#ffffff",
+      "ratio": 6.8
+    },
+    {
+      "pair": "blue on surface",
+      "foreground": "#1746a8",
+      "background": "#ffffff",
+      "ratio": 8.47
+    },
+    {
+      "pair": "strong blue on soft blue",
+      "foreground": "#123481",
+      "background": "#e9f0ff",
+      "ratio": 10.02
+    },
+    {
+      "pair": "ink on disclosure",
+      "foreground": "#101d32",
+      "background": "#f3f6fb",
+      "ratio": 15.59
+    },
+    {
+      "pair": "muted on media",
+      "foreground": "#4e5c70",
+      "background": "#e4e9f1",
+      "ratio": 5.58
+    },
+    {
+      "pair": "header link on navy",
+      "foreground": "#d4dff0",
+      "background": "#101e36",
+      "ratio": 12.38
+    },
+    {
+      "pair": "focus on surface",
+      "foreground": "#2460d4",
+      "background": "#ffffff",
+      "ratio": 5.68
+    },
+    {
+      "pair": "yellow focus on navy",
+      "foreground": "#ffce56",
+      "background": "#101e36",
+      "ratio": 11.27
+    },
+    {
+      "pair": "control line on surface",
+      "foreground": "#798da9",
+      "background": "#ffffff",
+      "ratio": 3.39
+    }
+  ]
+}

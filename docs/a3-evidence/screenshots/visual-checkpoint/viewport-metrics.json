@@ -1,0 +1,798 @@
+{
+  "metrics": [
+    {
+      "product": "acer",
+      "viewport": "360x800",
+      "width": 360,
+      "height": 800,
+      "scrollWidth": 360,
+      "main": {
+        "x": 14,
+        "y": 154,
+        "width": 332,
+        "height": 3455.859375,
+        "top": 154,
+        "right": 346,
+        "bottom": 3609.859375,
+        "left": 14
+      },
+      "media": {
+        "x": 14,
+        "y": 246,
+        "width": 332,
+        "height": 283.75,
+        "top": 246,
+        "right": 346,
+        "bottom": 529.75,
+        "left": 14
+      },
+      "identity": {
+        "x": 14,
+        "y": 539.75,
+        "width": 332,
+        "height": 770.265625,
+        "top": 539.75,
+        "right": 346,
+        "bottom": 1310.015625,
+        "left": 14
+      },
+      "h1": {
+        "x": 31,
+        "y": 583.640625,
+        "width": 298,
+        "height": 125.4375,
+        "top": 583.640625,
+        "right": 329,
+        "bottom": 709.078125,
+        "left": 31
+      },
+      "price": {
+        "x": 31,
+        "y": 752.078125,
+        "width": 298,
+        "height": 80.5,
+        "top": 752.078125,
+        "right": 329,
+        "bottom": 832.578125,
+        "left": 31
+      },
+      "keyColumns": "298px",
+      "imageDecoded": true,
+      "clipped": [],
+      "outOfBounds": []
+    },
+    {
+      "product": "acer",
+      "viewport": "390x844",
+      "width": 390,
+      "height": 844,
+      "scrollWidth": 390,
+      "main": {
+        "x": 14,
+        "y": 154,
+        "width": 362,
+        "height": 3378.703125,
+        "top": 154,
+        "right": 376,
+        "bottom": 3532.703125,
+        "left": 14
+      },
+      "media": {
+        "x": 14,
+        "y": 246,
+        "width": 362,
+        "height": 309.390625,
+        "top": 246,
+        "right": 376,
+        "bottom": 555.390625,
+        "left": 14
+      },
+      "identity": {
+        "x": 14,
+        "y": 565.390625,
+        "width": 362,
+        "height": 699.453125,
+        "top": 565.390625,
+        "right": 376,
+        "bottom": 1264.84375,
+        "left": 14
+      },
+      "h1": {
+        "x": 31,
+        "y": 609.28125,
+        "width": 328,
+        "height": 125.4375,
+        "top": 609.28125,
+        "right": 359,
+        "bottom": 734.71875,
+        "left": 31
+      },
+      "price": {
+        "x": 31,
+        "y": 777.71875,
+        "width": 328,
+        "height": 80.5,
+        "top": 777.71875,
+        "right": 359,
+        "bottom": 858.21875,
+        "left": 31
+      },
+      "keyColumns": "159.5px 159.5px",
+      "imageDecoded": true,
+      "clipped": [],
+      "outOfBounds": []
+    },
+    {
+      "product": "acer",
+      "viewport": "768x1024",
+      "width": 768,
+      "height": 1024,
+      "scrollWidth": 768,
+      "main": {
+        "x": 20,
+        "y": 84,
+        "width": 728,
+        "height": 2309.28125,
+        "top": 84,
+        "right": 748,
+        "bottom": 2393.28125,
+        "left": 20
+      },
+      "media": {
+        "x": 20,
+        "y": 188,
+        "width": 312.875,
+        "height": 280,
+        "top": 188,
+        "right": 332.875,
+        "bottom": 468,
+        "left": 20
+      },
+      "identity": {
+        "x": 346.875,
+        "y": 188,
+        "width": 401.125,
+        "height": 677.09375,
+        "top": 188,
+        "right": 748,
+        "bottom": 865.09375,
+        "left": 346.875
+      },
+      "h1": {
+        "x": 364.875,
+        "y": 232.890625,
+        "width": 365.125,
+        "height": 94.078125,
+        "top": 232.890625,
+        "right": 730,
+        "bottom": 326.96875,
+        "left": 364.875
+      },
+      "price": {
+        "x": 364.875,
+        "y": 373.96875,
+        "width": 365.125,
+        "height": 80.5,
+        "top": 373.96875,
+        "right": 730,
+        "bottom": 454.46875,
+        "left": 364.875
+      },
+      "keyColumns": "178.062px 178.062px",
+      "imageDecoded": true,
+      "clipped": [],
+      "outOfBounds": []
+    },
+    {
+      "product": "acer",
+      "viewport": "1024x768",
+      "width": 1024,
+      "height": 768,
+      "scrollWidth": 1024,
+      "main": {
+        "x": 36,
+        "y": 84,
+        "width": 952,
+        "height": 2268.375,
+        "top": 84,
+        "right": 988,
+        "bottom": 2352.375,
+        "left": 36
+      },
+      "media": {
+        "x": 36,
+        "y": 188,
+        "width": 419.90625,
+        "height": 374.90625,
+        "top": 188,
+        "right": 455.90625,
+        "bottom": 562.90625,
+        "left": 36
+      },
+      "identity": {
+        "x": 475.90625,
+        "y": 188,
+        "width": 512.09375,
+        "height": 621.8125,
+        "top": 188,
+        "right": 988,
+        "bottom": 809.8125,
+        "left": 475.90625
+      },
+      "h1": {
+        "x": 498.90625,
+        "y": 237.890625,
+        "width": 466.09375,
+        "height": 103.171875,
+        "top": 237.890625,
+        "right": 965,
+        "bottom": 341.0625,
+        "left": 498.90625
+      },
+      "price": {
+        "x": 498.90625,
+        "y": 388.0625,
+        "width": 466.09375,
+        "height": 84.5,
+        "top": 388.0625,
+        "right": 965,
+        "bottom": 472.5625,
+        "left": 498.90625
+      },
+      "keyColumns": "228.547px 228.547px",
+      "imageDecoded": true,
+      "clipped": [],
+      "outOfBounds": []
+    },
+    {
+      "product": "acer",
+      "viewport": "1440x900",
+      "width": 1440,
+      "height": 900,
+      "scrollWidth": 1440,
+      "main": {
+        "x": 80,
+        "y": 84,
+        "width": 1280,
+        "height": 2308.078125,
+        "top": 84,
+        "right": 1360,
+        "bottom": 2392.078125,
+        "left": 80
+      },
+      "media": {
+        "x": 80,
+        "y": 188,
+        "width": 567.6875,
+        "height": 506.859375,
+        "top": 188,
+        "right": 647.6875,
+        "bottom": 694.859375,
+        "left": 80
+      },
+      "identity": {
+        "x": 667.6875,
+        "y": 188,
+        "width": 692.3125,
+        "height": 635.453125,
+        "top": 188,
+        "right": 1360,
+        "bottom": 823.453125,
+        "left": 667.6875
+      },
+      "h1": {
+        "x": 690.6875,
+        "y": 237.890625,
+        "width": 646.3125,
+        "height": 131.015625,
+        "top": 237.890625,
+        "right": 1337,
+        "bottom": 368.90625,
+        "left": 690.6875
+      },
+      "price": {
+        "x": 690.6875,
+        "y": 415.90625,
+        "width": 646.3125,
+        "height": 89.890625,
+        "top": 415.90625,
+        "right": 1337,
+        "bottom": 505.796875,
+        "left": 690.6875
+      },
+      "keyColumns": "318.656px 318.656px",
+      "imageDecoded": true,
+      "clipped": [],
+      "outOfBounds": []
+    },
+    {
+      "product": "acer",
+      "viewport": "1920x1080",
+      "width": 1920,
+      "height": 1080,
+      "scrollWidth": 1920,
+      "main": {
+        "x": 320,
+        "y": 84,
+        "width": 1280,
+        "height": 2308.078125,
+        "top": 84,
+        "right": 1600,
+        "bottom": 2392.078125,
+        "left": 320
+      },
+      "media": {
+        "x": 320,
+        "y": 188,
+        "width": 567.6875,
+        "height": 506.859375,
+        "top": 188,
+        "right": 887.6875,
+        "bottom": 694.859375,
+        "left": 320
+      },
+      "identity": {
+        "x": 907.6875,
+        "y": 188,
+        "width": 692.3125,
+        "height": 635.453125,
+        "top": 188,
+        "right": 1600,
+        "bottom": 823.453125,
+        "left": 907.6875
+      },
+      "h1": {
+        "x": 930.6875,
+        "y": 237.890625,
+        "width": 646.3125,
+        "height": 131.015625,
+        "top": 237.890625,
+        "right": 1577,
+        "bottom": 368.90625,
+        "left": 930.6875
+      },
+      "price": {
+        "x": 930.6875,
+        "y": 415.90625,
+        "width": 646.3125,
+        "height": 89.890625,
+        "top": 415.90625,
+        "right": 1577,
+        "bottom": 505.796875,
+        "left": 930.6875
+      },
+      "keyColumns": "318.656px 318.656px",
+      "imageDecoded": true,
+      "clipped": [],
+      "outOfBounds": []
+    },
+    {
+      "product": "acer",
+      "viewport": "320x800",
+      "width": 320,
+      "height": 800,
+      "scrollWidth": 320,
+      "main": {
+        "x": 14,
+        "y": 154,
+        "width": 292,
+        "height": 3499.015625,
+        "top": 154,
+        "right": 306,
+        "bottom": 3653.015625,
+        "left": 14
+      },
+      "media": {
+        "x": 14,
+        "y": 246,
+        "width": 292,
+        "height": 249.5625,
+        "top": 246,
+        "right": 306,
+        "bottom": 495.5625,
+        "left": 14
+      },
+      "identity": {
+        "x": 14,
+        "y": 505.5625,
+        "width": 292,
+        "height": 801.625,
+        "top": 505.5625,
+        "right": 306,
+        "bottom": 1307.1875,
+        "left": 14
+      },
+      "h1": {
+        "x": 31,
+        "y": 549.453125,
+        "width": 258,
+        "height": 156.796875,
+        "top": 549.453125,
+        "right": 289,
+        "bottom": 706.25,
+        "left": 31
+      },
+      "price": {
+        "x": 31,
+        "y": 749.25,
+        "width": 258,
+        "height": 80.5,
+        "top": 749.25,
+        "right": 289,
+        "bottom": 829.75,
+        "left": 31
+      },
+      "keyColumns": "258px",
+      "imageDecoded": true,
+      "clipped": [],
+      "outOfBounds": []
+    },
+    {
+      "product": "ssd",
+      "viewport": "390x844",
+      "width": 390,
+      "height": 844,
+      "scrollWidth": 390,
+      "main": {
+        "x": 14,
+        "y": 154,
+        "width": 362,
+        "height": 2151.65625,
+        "top": 154,
+        "right": 376,
+        "bottom": 2305.65625,
+        "left": 14
+      },
+      "media": {
+        "x": 14,
+        "y": 246,
+        "width": 362,
+        "height": 309.390625,
+        "top": 246,
+        "right": 376,
+        "bottom": 555.390625,
+        "left": 14
+      },
+      "identity": {
+        "x": 14,
+        "y": 565.390625,
+        "width": 362,
+        "height": 479.984375,
+        "top": 565.390625,
+        "right": 376,
+        "bottom": 1045.375,
+        "left": 14
+      },
+      "h1": {
+        "x": 31,
+        "y": 609.28125,
+        "width": 328,
+        "height": 62.71875,
+        "top": 609.28125,
+        "right": 359,
+        "bottom": 672,
+        "left": 31
+      },
+      "price": {
+        "x": 31,
+        "y": 715,
+        "width": 328,
+        "height": 80.5,
+        "top": 715,
+        "right": 359,
+        "bottom": 795.5,
+        "left": 31
+      },
+      "keyColumns": "159.5px 159.5px",
+      "imageDecoded": true,
+      "clipped": [],
+      "outOfBounds": []
+    },
+    {
+      "product": "ssd",
+      "viewport": "1440x900",
+      "width": 1440,
+      "height": 900,
+      "scrollWidth": 1440,
+      "main": {
+        "x": 80,
+        "y": 84,
+        "width": 1280,
+        "height": 1568.921875,
+        "top": 84,
+        "right": 1360,
+        "bottom": 1652.921875,
+        "left": 80
+      },
+      "media": {
+        "x": 80,
+        "y": 188,
+        "width": 567.6875,
+        "height": 506.859375,
+        "top": 188,
+        "right": 647.6875,
+        "bottom": 694.859375,
+        "left": 80
+      },
+      "identity": {
+        "x": 667.6875,
+        "y": 188,
+        "width": 692.3125,
+        "height": 493.8125,
+        "top": 188,
+        "right": 1360,
+        "bottom": 681.8125,
+        "left": 667.6875
+      },
+      "h1": {
+        "x": 690.6875,
+        "y": 237.890625,
+        "width": 646.3125,
+        "height": 87.34375,
+        "top": 237.890625,
+        "right": 1337,
+        "bottom": 325.234375,
+        "left": 690.6875
+      },
+      "price": {
+        "x": 690.6875,
+        "y": 372.234375,
+        "width": 646.3125,
+        "height": 89.890625,
+        "top": 372.234375,
+        "right": 1337,
+        "bottom": 462.125,
+        "left": 690.6875
+      },
+      "keyColumns": "318.656px 318.656px",
+      "imageDecoded": true,
+      "clipped": [],
+      "outOfBounds": []
+    },
+    {
+      "product": "cable",
+      "viewport": "390x844",
+      "width": 390,
+      "height": 844,
+      "scrollWidth": 390,
+      "main": {
+        "x": 14,
+        "y": 154,
+        "width": 362,
+        "height": 2132.953125,
+        "top": 154,
+        "right": 376,
+        "bottom": 2286.953125,
+        "left": 14
+      },
+      "media": {
+        "x": 14,
+        "y": 246,
+        "width": 362,
+        "height": 309.390625,
+        "top": 246,
+        "right": 376,
+        "bottom": 555.390625,
+        "left": 14
+      },
+      "identity": {
+        "x": 14,
+        "y": 565.390625,
+        "width": 362,
+        "height": 491.75,
+        "top": 565.390625,
+        "right": 376,
+        "bottom": 1057.140625,
+        "left": 14
+      },
+      "h1": {
+        "x": 31,
+        "y": 609.28125,
+        "width": 328,
+        "height": 94.078125,
+        "top": 609.28125,
+        "right": 359,
+        "bottom": 703.359375,
+        "left": 31
+      },
+      "price": {
+        "x": 31,
+        "y": 746.359375,
+        "width": 328,
+        "height": 80.5,
+        "top": 746.359375,
+        "right": 359,
+        "bottom": 826.859375,
+        "left": 31
+      },
+      "keyColumns": "159.5px 159.5px",
+      "imageDecoded": true,
+      "clipped": [],
+      "outOfBounds": []
+    },
+    {
+      "product": "cable",
+      "viewport": "1440x900",
+      "width": 1440,
+      "height": 900,
+      "scrollWidth": 1440,
+      "main": {
+        "x": 80,
+        "y": 84,
+        "width": 1280,
+        "height": 1542.171875,
+        "top": 84,
+        "right": 1360,
+        "bottom": 1626.171875,
+        "left": 80
+      },
+      "media": {
+        "x": 80,
+        "y": 188,
+        "width": 567.6875,
+        "height": 506.859375,
+        "top": 188,
+        "right": 647.6875,
+        "bottom": 694.859375,
+        "left": 80
+      },
+      "identity": {
+        "x": 667.6875,
+        "y": 188,
+        "width": 692.3125,
+        "height": 493.8125,
+        "top": 188,
+        "right": 1360,
+        "bottom": 681.8125,
+        "left": 667.6875
+      },
+      "h1": {
+        "x": 690.6875,
+        "y": 237.890625,
+        "width": 646.3125,
+        "height": 87.34375,
+        "top": 237.890625,
+        "right": 1337,
+        "bottom": 325.234375,
+        "left": 690.6875
+      },
+      "price": {
+        "x": 690.6875,
+        "y": 372.234375,
+        "width": 646.3125,
+        "height": 89.890625,
+        "top": 372.234375,
+        "right": 1337,
+        "bottom": 462.125,
+        "left": 690.6875
+      },
+      "keyColumns": "318.656px 318.656px",
+      "imageDecoded": true,
+      "clipped": [],
+      "outOfBounds": []
+    },
+    {
+      "product": "stand",
+      "viewport": "390x844",
+      "width": 390,
+      "height": 844,
+      "scrollWidth": 390,
+      "main": {
+        "x": 14,
+        "y": 154,
+        "width": 362,
+        "height": 1604.53125,
+        "top": 154,
+        "right": 376,
+        "bottom": 1758.53125,
+        "left": 14
+      },
+      "media": {
+        "x": 14,
+        "y": 246,
+        "width": 362,
+        "height": 309.390625,
+        "top": 246,
+        "right": 376,
+        "bottom": 555.390625,
+        "left": 14
+      },
+      "identity": {
+        "x": 14,
+        "y": 565.390625,
+        "width": 362,
+        "height": 436.75,
+        "top": 565.390625,
+        "right": 376,
+        "bottom": 1002.140625,
+        "left": 14
+      },
+      "h1": {
+        "x": 31,
+        "y": 609.28125,
+        "width": 328,
+        "height": 94.078125,
+        "top": 609.28125,
+        "right": 359,
+        "bottom": 703.359375,
+        "left": 31
+      },
+      "price": {
+        "x": 31,
+        "y": 746.359375,
+        "width": 328,
+        "height": 80.5,
+        "top": 746.359375,
+        "right": 359,
+        "bottom": 826.859375,
+        "left": 31
+      },
+      "keyColumns": "159.5px 159.5px",
+      "imageDecoded": true,
+      "clipped": [],
+      "outOfBounds": []
+    },
+    {
+      "product": "stand",
+      "viewport": "1440x900",
+      "width": 1440,
+      "height": 900,
+      "scrollWidth": 1440,
+      "main": {
+        "x": 80,
+        "y": 84,
+        "width": 1280,
+        "height": 1475.546875,
+        "top": 84,
+        "right": 1360,
+        "bottom": 1559.546875,
+        "left": 80
+      },
+      "media": {
+        "x": 80,
+        "y": 188,
+        "width": 567.6875,
+        "height": 506.859375,
+        "top": 188,
+        "right": 647.6875,
+        "bottom": 694.859375,
+        "left": 80
+      },
+      "identity": {
+        "x": 667.6875,
+        "y": 188,
+        "width": 692.3125,
+        "height": 419.21875,
+        "top": 188,
+        "right": 1360,
+        "bottom": 607.21875,
+        "left": 667.6875
+      },
+      "h1": {
+        "x": 690.6875,
+        "y": 237.890625,
+        "width": 646.3125,
+        "height": 87.34375,
+        "top": 237.890625,
+        "right": 1337,
+        "bottom": 325.234375,
+        "left": 690.6875
+      },
+      "price": {
+        "x": 690.6875,
+        "y": 372.234375,
+        "width": 646.3125,
+        "height": 89.890625,
+        "top": 372.234375,
+        "right": 1337,
+        "bottom": 462.125,
+        "left": 690.6875
+      },
+      "keyColumns": "318.656px 318.656px",
+      "imageDecoded": true,
+      "clipped": [],
+      "outOfBounds": []
+    }
+  ],
+  "errors": []
+}
