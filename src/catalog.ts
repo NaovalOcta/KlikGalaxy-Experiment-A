@@ -18,9 +18,15 @@ export interface Product {
   category_id: string
   subcategory_id: string | null
   price_idr: number
+  specifications: Readonly<Record<string, unknown>>
 }
 
 export const products: readonly Product[] = productData
+const productsById = new Map(products.map((product) => [product.id, product]))
+
+export function getProductById(productId: string): Product | undefined {
+  return productsById.get(productId)
+}
 
 function normalize(value: string | null) {
   return (value ?? '').toLowerCase().normalize('NFKD').replace(/\p{M}/gu, '')

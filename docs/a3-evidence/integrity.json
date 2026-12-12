@@ -1,0 +1,1793 @@
+{
+    "schema_version":  1,
+    "baseline":  {
+                     "captured_at_utc":  "2026-12-11T15:18:49Z",
+                     "branch":  "development",
+                     "head":  "bbfcd03147668469131a0f782edee1c16150d9aa",
+                     "index_sha256":  "9084a6c7d4def24462a70ed475149bd8aed9e1c44d92675d65c4c38a97b84afc",
+                     "protected_files":  [
+                                             {
+                                                 "path":  "docs/PRD.md",
+                                                 "sha256":  "8567f2139fb050d5b5e1787e1e95b73c6261eb25a2661f5e0c0e2600065d0762"
+                                             },
+                                             {
+                                                 "path":  "shared-data/categories.json",
+                                                 "sha256":  "1684ea6059f55d5a4ed6baf63f11c293a5213badfa3b4f7c6452aa0dc535f330"
+                                             },
+                                             {
+                                                 "path":  "shared-data/data-provenance.csv",
+                                                 "sha256":  "08e9aedbcbe080bd5b0eaf4d371d2cbb8cf3f4253c9c9a043222f103dd6d9e59"
+                                             },
+                                             {
+                                                 "path":  "shared-data/dataset-manifest.json",
+                                                 "sha256":  "544e1e9f51ab161221b3f5c8a981958a78fd6af4663e5204795537a7f94b6b47"
+                                             },
+                                             {
+                                                 "path":  "shared-data/products.json",
+                                                 "sha256":  "e07484b39e67e804cb2759f25404c86ba0418668284bd6388b29e555522b8b6c"
+                                             },
+                                             {
+                                                 "path":  "supplemental-data/asset-manifest.json",
+                                                 "sha256":  "b4824acabe74122fd776a522579c0ffaaa53e17716b393900d5e242a51806e69"
+                                             },
+                                             {
+                                                 "path":  "supplemental-data/category-visuals.json",
+                                                 "sha256":  "0b1ef6887aa81bd314892138fb9d7e9b9b45f7be08bd5ec09c44bddc0e2c0b83"
+                                             },
+                                             {
+                                                 "path":  "supplemental-data/homepage-collections.json",
+                                                 "sha256":  "8d48d1693ebe97f96be30d4d2abfb1e3c2fa4059ab2a46da5f35722809a6f6f5"
+                                             },
+                                             {
+                                                 "path":  "supplemental-data/product-visuals.json",
+                                                 "sha256":  "3bc0fa6a3a2efb35b1f789f600fb882ee021e70537651e72621c15f10e272392"
+                                             },
+                                             {
+                                                 "path":  "supplemental-data/simulated-promotions.json",
+                                                 "sha256":  "4e5686a12570f4d15f6cb10673c1501f883e7c1deb09ef10fab99952f7ad10b0"
+                                             },
+                                             {
+                                                 "path":  "public/assets/categories/aksesori.webp",
+                                                 "sha256":  "24bfe78fbcfd81588773a6ca5ea306dd59aa2494dbd1f72cf9a643f06f109643"
+                                             },
+                                             {
+                                                 "path":  "public/assets/categories/komponen-pc.webp",
+                                                 "sha256":  "697962ecbbf76d9942498a1e06c4debef0d0a2978cb8e4eb37b4798207ee9742"
+                                             },
+                                             {
+                                                 "path":  "public/assets/categories/laptop.webp",
+                                                 "sha256":  "8906d8f2223a880ea5c2991e76aa33b8add14936d1e15add99fd9c54a696c6d3"
+                                             },
+                                             {
+                                                 "path":  "public/assets/fallback/dudukan-laptop.svg",
+                                                 "sha256":  "20ba27149422bbced12b9f6f2ac8879ee653d87472c6cad6eeea28efea20dd4a"
+                                             },
+                                             {
+                                                 "path":  "public/assets/fallback/kabel-daya.svg",
+                                                 "sha256":  "3cbef9a7a730260b52fd2a0843cdeb5ab443c8c999445e3889348aaf896eb06d"
+                                             },
+                                             {
+                                                 "path":  "public/assets/fallback/laptop-gaming.svg",
+                                                 "sha256":  "902bceb1825921b67fca6b94792dd5a36ae5eef13bcefe3b3aeecc189abbe870"
+                                             },
+                                             {
+                                                 "path":  "public/assets/fallback/laptop-kerja.svg",
+                                                 "sha256":  "0e40dfdb38a17bef3beb59dbe598569ba67fb606917557a676e79cc67b6968cf"
+                                             },
+                                             {
+                                                 "path":  "public/assets/fallback/ssd.svg",
+                                                 "sha256":  "dc9137d75d32c2e012e409eab86cb918922616442023d3bf559569ef2ca7e631"
+                                             },
+                                             {
+                                                 "path":  "public/assets/products/cable-ac.webp",
+                                                 "sha256":  "83c1050f385ab3bd29de9d8164cec85f5c8f79bc2c8c7c60b7f41322eb4e08c1"
+                                             },
+                                             {
+                                                 "path":  "public/assets/products/cable-a-c.webp",
+                                                 "sha256":  "5ba20ff861c33ffe079f996cbf4d69f250566021f4262abedd5f3d6b4bcb3352"
+                                             },
+                                             {
+                                                 "path":  "public/assets/products/cable-c-c.webp",
+                                                 "sha256":  "72a38de591266251baf091f0c0173f08b6cf7adca5cd46cbe416ee16f6231dd0"
+                                             },
+                                             {
+                                                 "path":  "public/assets/products/cable-neutral.webp",
+                                                 "sha256":  "aeb6bb2a1956d47eb7f5d331cad6c15a0b2c3ac490155ce415847029d12532e5"
+                                             },
+                                             {
+                                                 "path":  "public/assets/products/gaming-large.webp",
+                                                 "sha256":  "0f8e0fd1966cafc917765c9f1ce845fde4a2dd88d59c64ccc83cf4183f3199ec"
+                                             },
+                                             {
+                                                 "path":  "public/assets/products/gaming-standard.webp",
+                                                 "sha256":  "3bf8154c9784a6597782e1ec21ba6d049398388cfa2d00da6ca289ba01b085f9"
+                                             },
+                                             {
+                                                 "path":  "public/assets/products/ssd-m2.webp",
+                                                 "sha256":  "3a03a784ac58cf50e8e084035feee983828bf67d95590bb4e8bb1df7b20532a7"
+                                             },
+                                             {
+                                                 "path":  "public/assets/products/ssd-sata.webp",
+                                                 "sha256":  "72f6bd8987a1178adcb11fe45426bd0331a8f4679217bd7e1f3a9cb6ff9a9f90"
+                                             },
+                                             {
+                                                 "path":  "public/assets/products/stand-arm.webp",
+                                                 "sha256":  "03b2b43c166632546b41b0bb2efa82cf8c5436d89a25bc7b5f7dcdb8c44a38f6"
+                                             },
+                                             {
+                                                 "path":  "public/assets/products/stand-folding.webp",
+                                                 "sha256":  "1524cc55cebda9f37776559a0393aff85d96786b7b959779c269ad50db59d858"
+                                             },
+                                             {
+                                                 "path":  "public/assets/products/work-compact.webp",
+                                                 "sha256":  "dde633da22682eddeab35c15d42abe199bda09eba9b848dfac6c57d502731344"
+                                             },
+                                             {
+                                                 "path":  "public/assets/products/work-full.webp",
+                                                 "sha256":  "d9e045fb1445af61b741a0693424d74981bf1db52d4f1479d94f5c2c8c8fe8c0"
+                                             },
+                                             {
+                                                 "path":  "public/assets/products/work-slim.webp",
+                                                 "sha256":  "a1648cf67adfad58a984b940fa3f71ea8cb6b8fd77859f852b280a418614e110"
+                                             },
+                                             {
+                                                 "path":  "public/assets/promotions/accessories.webp",
+                                                 "sha256":  "a5215e23c4da2dafcef8814615eddfd38c57d79a4f31bb21bf3839949924de9a"
+                                             },
+                                             {
+                                                 "path":  "public/assets/promotions/gaming.webp",
+                                                 "sha256":  "56c755c2d356f3db3b98718ec5f7e555a910301dac9dd555334adf293fe058d0"
+                                             },
+                                             {
+                                                 "path":  "public/assets/promotions/storage.webp",
+                                                 "sha256":  "b8f2a789e3465244d75080aca3b0e04731188da02127633971e23e8e5ab47b53"
+                                             },
+                                             {
+                                                 "path":  "public/assets/promotions/work-hero.webp",
+                                                 "sha256":  "0205190bb7c780b69dd734541abc45afb7466f4b2ca9fdcdc4d9b100c19374cc"
+                                             },
+                                             {
+                                                 "path":  "public/assets/promotions/work-select.webp",
+                                                 "sha256":  "f833d9d30dfa4c783001bcdd6f29ef3d375745865403d7774db22ff4a6abf3de"
+                                             },
+                                             {
+                                                 "path":  "docs/a1-evidence/a0/beranda-desktop.png",
+                                                 "sha256":  "473f3bd223d274aebd87dd6ec243186355fbad63aaaa09fb940bc5ab6c1d4228"
+                                             },
+                                             {
+                                                 "path":  "docs/a1-evidence/a0/beranda-smartphone.png",
+                                                 "sha256":  "c5a35bd11c85faf917a36d442841f8e4c504d81bdeb7129a790087b7112bb8f9"
+                                             },
+                                             {
+                                                 "path":  "docs/a1-evidence/a0/kategori-desktop.png",
+                                                 "sha256":  "30117f8a7e5a609f48b15822cca8c0fff73c8f0ae71047ba2e594d83cfc95075"
+                                             },
+                                             {
+                                                 "path":  "docs/a1-evidence/a0/kategori-smartphone.png",
+                                                 "sha256":  "9e06d2cde40a58cdad3f39f9b5eea535d50bd28f923ca3c14e5cc7a7ec0513b0"
+                                             },
+                                             {
+                                                 "path":  "docs/a1-evidence/a0/pencarian-desktop.png",
+                                                 "sha256":  "85a3300664f21ad08d4129dda0ddb4dee6e8cd24da422927f70d59b16421f519"
+                                             },
+                                             {
+                                                 "path":  "docs/a1-evidence/a0/pencarian-smartphone.png",
+                                                 "sha256":  "230cd9217ec0859ce61259c147fad3bf31cf10bf359caaca2e0e6f11df45b70f"
+                                             },
+                                             {
+                                                 "path":  "docs/a1-evidence/a0/pencarian-terfilter-desktop.png",
+                                                 "sha256":  "0770a2dfa762104b65165e8c706af673c38d0233a000e4426b950f84c2aedb0b"
+                                             },
+                                             {
+                                                 "path":  "docs/a1-evidence/a0/pencarian-terfilter-smartphone.png",
+                                                 "sha256":  "3f95e538fd000ac63d397917b49467cd7f19ba365bd14c94efce73ad3fb39871"
+                                             },
+                                             {
+                                                 "path":  "docs/a1-evidence/a1/beranda-desktop.png",
+                                                 "sha256":  "d97ad0e3e27917b92e0cb892481c13dfbfffa50809015a1fd1b78ee0b0376e46"
+                                             },
+                                             {
+                                                 "path":  "docs/a1-evidence/a1/beranda-smartphone.png",
+                                                 "sha256":  "fb3e85bda9b14e1b50cdc270025fd71ab67db12ab7a295438a2b7e3c7d507aff"
+                                             },
+                                             {
+                                                 "path":  "docs/a1-evidence/a1/filter-invalid-smartphone.png",
+                                                 "sha256":  "d4fe096488f4340070667d7c4ce00ac5251f01f08315a0bb3722d1c5016547ed"
+                                             },
+                                             {
+                                                 "path":  "docs/a1-evidence/a1/kategori-desktop.png",
+                                                 "sha256":  "1c265bb6bd56a73fc229d8462e9bd6b036afbe9ef9a0d692ac72c0fea23a36f4"
+                                             },
+                                             {
+                                                 "path":  "docs/a1-evidence/a1/kategori-smartphone.png",
+                                                 "sha256":  "3f519f6bfc216fb5982f9aa04ac65f49a662c446bcb1a1adb146c11fd6a06fbf"
+                                             },
+                                             {
+                                                 "path":  "docs/a1-evidence/a1/pencarian-desktop.png",
+                                                 "sha256":  "d18112908b0c51d986e23b6faf1a792e4d78b5745b0d27e2c6744e1d1eb97cf1"
+                                             },
+                                             {
+                                                 "path":  "docs/a1-evidence/a1/pencarian-smartphone.png",
+                                                 "sha256":  "4f3435183427bcfa3067e6ccf8ee0767f39b935bf16fdb1f026b65ca0b4b19cc"
+                                             },
+                                             {
+                                                 "path":  "docs/a1-evidence/a1/pencarian-terfilter-desktop.png",
+                                                 "sha256":  "fdbaac6c12e5365ef63857ef51ce2d65bc74d5ec027a8657d49602baa3a33381"
+                                             },
+                                             {
+                                                 "path":  "docs/a1-evidence/a1/pencarian-terfilter-smartphone.png",
+                                                 "sha256":  "3d1a0b1c429282e2c79672cb85df7da1dc01043b89357a04b717da32b0f92eec"
+                                             },
+                                             {
+                                                 "path":  "docs/a1-evidence/REPORT.md",
+                                                 "sha256":  "ab3672f420ed132f4d5cdc35bb3799a467cf3c95dbc9cc74dca5dcdb17fe4f4e"
+                                             },
+                                             {
+                                                 "path":  "docs/a2-evidence/a2/beranda-compact.png",
+                                                 "sha256":  "70e4a882784ff8635418d68808a5ae4df8ebe946243014eb48bcfbcba41de593"
+                                             },
+                                             {
+                                                 "path":  "docs/a2-evidence/a2/beranda-desktop.png",
+                                                 "sha256":  "80b0a416bff86fd09a2405e7ba21b90cb3d18bac325dd4c744367540b247952e"
+                                             },
+                                             {
+                                                 "path":  "docs/a2-evidence/a2/beranda-desktop-penuh.png",
+                                                 "sha256":  "e205028fc73dd58ccd43b4c909b0d340934bdca40885d560fbd190084e6b2493"
+                                             },
+                                             {
+                                                 "path":  "docs/a2-evidence/a2/beranda-intermediate.png",
+                                                 "sha256":  "b44d127569b1acece723922f5e0ce11e1c7eb9afd15648cc46e733da54b7a037"
+                                             },
+                                             {
+                                                 "path":  "docs/a2-evidence/a2/beranda-smartphone.png",
+                                                 "sha256":  "b7546d7e4d41ed59ece5815229647ad01bf5a6274bc579901db3fdf9faf44cf0"
+                                             },
+                                             {
+                                                 "path":  "docs/a2-evidence/a2/beranda-smartphone-penuh.png",
+                                                 "sha256":  "16ad0ecf0a1a7016815ad10517d960b5a0e2d95d14a8d5494758376323a4b4ff"
+                                             },
+                                             {
+                                                 "path":  "docs/a2-evidence/a2/beranda-tablet.png",
+                                                 "sha256":  "f24500075a4d9eca4cbed47871fabab4ca1649970054534223a144cf14df577f"
+                                             },
+                                             {
+                                                 "path":  "docs/a2-evidence/a2/beranda-wide.png",
+                                                 "sha256":  "76d54ddbb2c6053e757284b0cb77e0b65e3f8e184d5ce12dc325ecab7e8c2326"
+                                             },
+                                             {
+                                                 "path":  "docs/a2-evidence/a2/filter-invalid-desktop.png",
+                                                 "sha256":  "17acc3c5ad9a9419178202a99ef2cf8edae40983b3cb6f36adfbf5374d706414"
+                                             },
+                                             {
+                                                 "path":  "docs/a2-evidence/a2/filter-invalid-smartphone.png",
+                                                 "sha256":  "190b93fd270959f5eaf6bad121282b576a366e8777e9759b22656d33e1fff721"
+                                             },
+                                             {
+                                                 "path":  "docs/a2-evidence/a2/filter-terbuka-smartphone.png",
+                                                 "sha256":  "406137b01659183b03fec2855b6835ea222e8435696fe5c3d9d83dac49334d3a"
+                                             },
+                                             {
+                                                 "path":  "docs/a2-evidence/a2/inspirasi-lainnya-desktop.png",
+                                                 "sha256":  "194dab7464458fc08199a57f888dde4464eaf1ebaa1a26bf765e17e071529fd1"
+                                             },
+                                             {
+                                                 "path":  "docs/a2-evidence/a2/kategori-compact.png",
+                                                 "sha256":  "83824047efeb7fc423a5f8a4b011189358cff6168916a761b0043cded315f1f1"
+                                             },
+                                             {
+                                                 "path":  "docs/a2-evidence/a2/kategori-desktop.png",
+                                                 "sha256":  "11978686bf628fddc0a1b5eefa06103ab24691ead2b3d42954485b00c0d333ce"
+                                             },
+                                             {
+                                                 "path":  "docs/a2-evidence/a2/kategori-intermediate.png",
+                                                 "sha256":  "b10ab71641f1459f1ad4188aac3e2fdb39bc6dbb6bd6347a5197fc7d50df2cf5"
+                                             },
+                                             {
+                                                 "path":  "docs/a2-evidence/a2/kategori-kosong-desktop.png",
+                                                 "sha256":  "e1614d8684fd35102746eb2e8605101049588266e2207252bfb3c5813a1ca6bb"
+                                             },
+                                             {
+                                                 "path":  "docs/a2-evidence/a2/kategori-kosong-smartphone.png",
+                                                 "sha256":  "d5fd73626f6c0677e26f9f9d26eb8bfaed07374027a92c0940bfc7d32269e497"
+                                             },
+                                             {
+                                                 "path":  "docs/a2-evidence/a2/kategori-smartphone.png",
+                                                 "sha256":  "3536b8ccd33536c655ece48223b96c024e128475d4b7654e8fffc0bcb225d63e"
+                                             },
+                                             {
+                                                 "path":  "docs/a2-evidence/a2/kategori-tablet.png",
+                                                 "sha256":  "5a0d18047723272eea39b6bde3f7671cc086b13f2fff137f27bd9d99ccea8ec0"
+                                             },
+                                             {
+                                                 "path":  "docs/a2-evidence/a2/kategori-wide.png",
+                                                 "sha256":  "f41409668a7a6eab78fa7ce77b1406934f8958b852a57427f0d2000599ab817c"
+                                             },
+                                             {
+                                                 "path":  "docs/a2-evidence/a2/kosong-desktop.png",
+                                                 "sha256":  "a432d5371c6bbea05390f52327d6f60004d17620f3bdf00563b83fa82bf123e1"
+                                             },
+                                             {
+                                                 "path":  "docs/a2-evidence/a2/kosong-smartphone.png",
+                                                 "sha256":  "5da8116a52a0185599829acd751276a18968b21d82c6a980d6936995ae102449"
+                                             },
+                                             {
+                                                 "path":  "docs/a2-evidence/a2/kueri-tanpa-hasil-desktop.png",
+                                                 "sha256":  "3b616dd94131dbea91e9b949f46ca73c935d510698be196f5145aec0e37779cd"
+                                             },
+                                             {
+                                                 "path":  "docs/a2-evidence/a2/kueri-tanpa-hasil-smartphone.png",
+                                                 "sha256":  "6f81101622907277b031128301a8f316b2f77e64c2fcb83dfae6ce18eb1b0594"
+                                             },
+                                             {
+                                                 "path":  "docs/a2-evidence/a2/pencarian-compact.png",
+                                                 "sha256":  "fae8d0a5b133d158bf4e2738e8776adf7ed80479990c498ea63abbdebeb92027"
+                                             },
+                                             {
+                                                 "path":  "docs/a2-evidence/a2/pencarian-desktop.png",
+                                                 "sha256":  "a45c31dd314856fb8511e2deb388c5d7b6a9e296f922dada48eee3d2dcf866f5"
+                                             },
+                                             {
+                                                 "path":  "docs/a2-evidence/a2/pencarian-intermediate.png",
+                                                 "sha256":  "c8f547bdc38fa8d7022d2140cda3ab616b1bb16f2022e2c302262d5b5d6d986d"
+                                             },
+                                             {
+                                                 "path":  "docs/a2-evidence/a2/pencarian-smartphone.png",
+                                                 "sha256":  "333816d68dac7cc8935d6bcd863b5f40793e0577c1beec80ab1a011c1cab31da"
+                                             },
+                                             {
+                                                 "path":  "docs/a2-evidence/a2/pencarian-tablet.png",
+                                                 "sha256":  "951370a9e48187fb802642904414dfafb2be7b9855a273bc3a516f9ac00eeeb1"
+                                             },
+                                             {
+                                                 "path":  "docs/a2-evidence/a2/pencarian-wide.png",
+                                                 "sha256":  "9c94f79858c923a6b1b5acd7e2a61156c25a15a1183ad5eea4097c5cc47d19df"
+                                             },
+                                             {
+                                                 "path":  "docs/a2-evidence/a2/terfilter-desktop.png",
+                                                 "sha256":  "f2904cd6e430d06cc1d03da992b28701b223814b140b4a2ad8a89e89f3f9f95d"
+                                             },
+                                             {
+                                                 "path":  "docs/a2-evidence/a2/terfilter-smartphone.png",
+                                                 "sha256":  "2b8d33a60b5da544e5963921ce0717066c37a1c69d2e8789dbe234619863e372"
+                                             },
+                                             {
+                                                 "path":  "docs/a2-evidence/asset-inventory.csv",
+                                                 "sha256":  "f9f56d9428b7c144407b7710d8a2951b45da44f620450388a9b517075de1911f"
+                                             },
+                                             {
+                                                 "path":  "docs/a2-evidence/asset-previews/contact-sheet.webp",
+                                                 "sha256":  "e0ff850e9d99b1708892ce85137f3ea4422084feff4dd9eebc3fcf3f7d3015b4"
+                                             },
+                                             {
+                                                 "path":  "docs/a2-evidence/asset-previews/fallbacks.png",
+                                                 "sha256":  "ba803337472334d1a364bdc8ace97a7396b76d42b9e2d9b558783d8149b6c3a7"
+                                             },
+                                             {
+                                                 "path":  "docs/a2-evidence/asset-report.md",
+                                                 "sha256":  "83b45c1e78e85d26432fc1d873d7def35cfe0f7a2598bc7f1cf9b5a1b7afe978"
+                                             },
+                                             {
+                                                 "path":  "docs/a2-evidence/product-visual-audit.csv",
+                                                 "sha256":  "99d347cbce4e93a284f110ef203009b58232cd8623c84ab9dfaad388aa1ed1bf"
+                                             },
+                                             {
+                                                 "path":  "docs/a2-evidence/REPORT.md",
+                                                 "sha256":  "4c16b120bff7b18328c307b38c20dbe7cea56f13f4de933dd8d4f3d1f77c0cbe"
+                                             },
+                                             {
+                                                 "path":  "docs/a2-evidence/traceability-matrix.md",
+                                                 "sha256":  "6fb7efc22866a052dcf02f1ee8c1a5e2e5bc6ee2679ab24b65dce2724d6704f2"
+                                             },
+                                             {
+                                                 "path":  "docs/a2-evidence/validation/baseline.sha256",
+                                                 "sha256":  "dbe7dd1921eb6ce212a5177b988ec824160bd6a97315b12ded04ad526bba2c4e"
+                                             },
+                                             {
+                                                 "path":  "docs/a2-evidence/validation/browser.json",
+                                                 "sha256":  "df3d63af425760d1119c5f8ce5fa57fcf955d5050f722932e497dc5061373b10"
+                                             },
+                                             {
+                                                 "path":  "docs/a2-evidence/validation/impeccable-source.json",
+                                                 "sha256":  "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+                                             },
+                                             {
+                                                 "path":  "docs/a2-evidence/validation/production.json",
+                                                 "sha256":  "ba129321fbc8b1481f9f2cb5cfbea12e4cc5fda613692eea5ac9cf9a3ceff5da"
+                                             },
+                                             {
+                                                 "path":  "test-results/.last-run.json",
+                                                 "sha256":  "91d1c43004802cd49950d78eb11c8fa7d05da8ffffe219a8b13b2f561bc00903"
+                                             },
+                                             {
+                                                 "path":  "test-results/discovery.e2e.ts-F-01-memu-0eb87-mbol-dengan-hasil-yang-sama-desktop/beranda.png",
+                                                 "sha256":  "7dad935688f4e49578a54fb3e5c1b8afca9cd7cc59a3a98dfbdfff68d525f2ed"
+                                             },
+                                             {
+                                                 "path":  "test-results/discovery.e2e.ts-F-01-memu-0eb87-mbol-dengan-hasil-yang-sama-smartphone/beranda.png",
+                                                 "sha256":  "6c3803cedfb71a6895f2162df8c4408e381054e9cb5fdf21b46de2ba5f2bbfe8"
+                                             },
+                                             {
+                                                 "path":  "test-results/discovery.e2e.ts-F-02-memb-fac1a-nduk-dan-konteks-sebelumnya-desktop/kategori.png",
+                                                 "sha256":  "fd011e9cee3221f1a11235524901172d50059ef1b3096a830b98095dd63d65be"
+                                             },
+                                             {
+                                                 "path":  "test-results/discovery.e2e.ts-F-02-memb-fac1a-nduk-dan-konteks-sebelumnya-smartphone/kategori.png",
+                                                 "sha256":  "0e1ad8aae98b2d348c4ec23f99bba944c7fb5173098969463139f6f440c57de5"
+                                             },
+                                             {
+                                                 "path":  "test-results/discovery.e2e.ts-F-03-meng-6b21b-an-mereset-filter-pencarian-desktop/pencarian-terfilter.png",
+                                                 "sha256":  "0770a2dfa762104b65165e8c706af673c38d0233a000e4426b950f84c2aedb0b"
+                                             },
+                                             {
+                                                 "path":  "test-results/discovery.e2e.ts-F-03-meng-6b21b-an-mereset-filter-pencarian-smartphone/pencarian-terfilter.png",
+                                                 "sha256":  "3f95e538fd000ac63d397917b49467cd7f19ba365bd14c94efce73ad3fb39871"
+                                             }
+                                         ]
+                 },
+    "final":  {
+                  "captured_at_utc":  "2026-12-12T02:00:43Z",
+                  "branch":  "development",
+                  "head":  "bbfcd03147668469131a0f782edee1c16150d9aa",
+                  "index_sha256":  "9084a6c7d4def24462a70ed475149bd8aed9e1c44d92675d65c4c38a97b84afc",
+                  "gates":  {
+                                "baseline_branch_unchanged":  true,
+                                "baseline_head_unchanged":  true,
+                                "baseline_index_unchanged":  true,
+                                "protected_files_match":  true,
+                                "package_metadata_only":  true,
+                                "lock_metadata_only":  true,
+                                "package_versions_aligned":  true,
+                                "scoped_vercel_config":  true,
+                                "visual_version_and_count":  true,
+                                "visual_request_and_overflow":  true,
+                                "visual_failures_are_expected":  true,
+                                "a2_geometry_regression":  true,
+                                "documentation_present_and_links_resolve":  true
+                            },
+                  "protected_file_count":  104,
+                  "protected_files_matched":  104,
+                  "protected_files":  [
+                                          {
+                                              "path":  "docs/PRD.md",
+                                              "baseline_sha256":  "8567f2139fb050d5b5e1787e1e95b73c6261eb25a2661f5e0c0e2600065d0762",
+                                              "final_sha256":  "8567f2139fb050d5b5e1787e1e95b73c6261eb25a2661f5e0c0e2600065d0762",
+                                              "matches_baseline":  true
+                                          },
+                                          {
+                                              "path":  "shared-data/categories.json",
+                                              "baseline_sha256":  "1684ea6059f55d5a4ed6baf63f11c293a5213badfa3b4f7c6452aa0dc535f330",
+                                              "final_sha256":  "1684ea6059f55d5a4ed6baf63f11c293a5213badfa3b4f7c6452aa0dc535f330",
+                                              "matches_baseline":  true
+                                          },
+                                          {
+                                              "path":  "shared-data/data-provenance.csv",
+                                              "baseline_sha256":  "08e9aedbcbe080bd5b0eaf4d371d2cbb8cf3f4253c9c9a043222f103dd6d9e59",
+                                              "final_sha256":  "08e9aedbcbe080bd5b0eaf4d371d2cbb8cf3f4253c9c9a043222f103dd6d9e59",
+                                              "matches_baseline":  true
+                                          },
+                                          {
+                                              "path":  "shared-data/dataset-manifest.json",
+                                              "baseline_sha256":  "544e1e9f51ab161221b3f5c8a981958a78fd6af4663e5204795537a7f94b6b47",
+                                              "final_sha256":  "544e1e9f51ab161221b3f5c8a981958a78fd6af4663e5204795537a7f94b6b47",
+                                              "matches_baseline":  true
+                                          },
+                                          {
+                                              "path":  "shared-data/products.json",
+                                              "baseline_sha256":  "e07484b39e67e804cb2759f25404c86ba0418668284bd6388b29e555522b8b6c",
+                                              "final_sha256":  "e07484b39e67e804cb2759f25404c86ba0418668284bd6388b29e555522b8b6c",
+                                              "matches_baseline":  true
+                                          },
+                                          {
+                                              "path":  "supplemental-data/asset-manifest.json",
+                                              "baseline_sha256":  "b4824acabe74122fd776a522579c0ffaaa53e17716b393900d5e242a51806e69",
+                                              "final_sha256":  "b4824acabe74122fd776a522579c0ffaaa53e17716b393900d5e242a51806e69",
+                                              "matches_baseline":  true
+                                          },
+                                          {
+                                              "path":  "supplemental-data/category-visuals.json",
+                                              "baseline_sha256":  "0b1ef6887aa81bd314892138fb9d7e9b9b45f7be08bd5ec09c44bddc0e2c0b83",
+                                              "final_sha256":  "0b1ef6887aa81bd314892138fb9d7e9b9b45f7be08bd5ec09c44bddc0e2c0b83",
+                                              "matches_baseline":  true
+                                          },
+                                          {
+                                              "path":  "supplemental-data/homepage-collections.json",
+                                              "baseline_sha256":  "8d48d1693ebe97f96be30d4d2abfb1e3c2fa4059ab2a46da5f35722809a6f6f5",
+                                              "final_sha256":  "8d48d1693ebe97f96be30d4d2abfb1e3c2fa4059ab2a46da5f35722809a6f6f5",
+                                              "matches_baseline":  true
+                                          },
+                                          {
+                                              "path":  "supplemental-data/product-visuals.json",
+                                              "baseline_sha256":  "3bc0fa6a3a2efb35b1f789f600fb882ee021e70537651e72621c15f10e272392",
+                                              "final_sha256":  "3bc0fa6a3a2efb35b1f789f600fb882ee021e70537651e72621c15f10e272392",
+                                              "matches_baseline":  true
+                                          },
+                                          {
+                                              "path":  "supplemental-data/simulated-promotions.json",
+                                              "baseline_sha256":  "4e5686a12570f4d15f6cb10673c1501f883e7c1deb09ef10fab99952f7ad10b0",
+                                              "final_sha256":  "4e5686a12570f4d15f6cb10673c1501f883e7c1deb09ef10fab99952f7ad10b0",
+                                              "matches_baseline":  true
+                                          },
+                                          {
+                                              "path":  "public/assets/categories/aksesori.webp",
+                                              "baseline_sha256":  "24bfe78fbcfd81588773a6ca5ea306dd59aa2494dbd1f72cf9a643f06f109643",
+                                              "final_sha256":  "24bfe78fbcfd81588773a6ca5ea306dd59aa2494dbd1f72cf9a643f06f109643",
+                                              "matches_baseline":  true
+                                          },
+                                          {
+                                              "path":  "public/assets/categories/komponen-pc.webp",
+                                              "baseline_sha256":  "697962ecbbf76d9942498a1e06c4debef0d0a2978cb8e4eb37b4798207ee9742",
+                                              "final_sha256":  "697962ecbbf76d9942498a1e06c4debef0d0a2978cb8e4eb37b4798207ee9742",
+                                              "matches_baseline":  true
+                                          },
+                                          {
+                                              "path":  "public/assets/categories/laptop.webp",
+                                              "baseline_sha256":  "8906d8f2223a880ea5c2991e76aa33b8add14936d1e15add99fd9c54a696c6d3",
+                                              "final_sha256":  "8906d8f2223a880ea5c2991e76aa33b8add14936d1e15add99fd9c54a696c6d3",
+                                              "matches_baseline":  true
+                                          },
+                                          {
+                                              "path":  "public/assets/fallback/dudukan-laptop.svg",
+                                              "baseline_sha256":  "20ba27149422bbced12b9f6f2ac8879ee653d87472c6cad6eeea28efea20dd4a",
+                                              "final_sha256":  "20ba27149422bbced12b9f6f2ac8879ee653d87472c6cad6eeea28efea20dd4a",
+                                              "matches_baseline":  true
+                                          },
+                                          {
+                                              "path":  "public/assets/fallback/kabel-daya.svg",
+                                              "baseline_sha256":  "3cbef9a7a730260b52fd2a0843cdeb5ab443c8c999445e3889348aaf896eb06d",
+                                              "final_sha256":  "3cbef9a7a730260b52fd2a0843cdeb5ab443c8c999445e3889348aaf896eb06d",
+                                              "matches_baseline":  true
+                                          },
+                                          {
+                                              "path":  "public/assets/fallback/laptop-gaming.svg",
+                                              "baseline_sha256":  "902bceb1825921b67fca6b94792dd5a36ae5eef13bcefe3b3aeecc189abbe870",
+                                              "final_sha256":  "902bceb1825921b67fca6b94792dd5a36ae5eef13bcefe3b3aeecc189abbe870",
+                                              "matches_baseline":  true
+                                          },
+                                          {
+                                              "path":  "public/assets/fallback/laptop-kerja.svg",
+                                              "baseline_sha256":  "0e40dfdb38a17bef3beb59dbe598569ba67fb606917557a676e79cc67b6968cf",
+                                              "final_sha256":  "0e40dfdb38a17bef3beb59dbe598569ba67fb606917557a676e79cc67b6968cf",
+                                              "matches_baseline":  true
+                                          },
+                                          {
+                                              "path":  "public/assets/fallback/ssd.svg",
+                                              "baseline_sha256":  "dc9137d75d32c2e012e409eab86cb918922616442023d3bf559569ef2ca7e631",
+                                              "final_sha256":  "dc9137d75d32c2e012e409eab86cb918922616442023d3bf559569ef2ca7e631",
+                                              "matches_baseline":  true
+                                          },
+                                          {
+                                              "path":  "public/assets/products/cable-ac.webp",
+                                              "baseline_sha256":  "83c1050f385ab3bd29de9d8164cec85f5c8f79bc2c8c7c60b7f41322eb4e08c1",
+                                              "final_sha256":  "83c1050f385ab3bd29de9d8164cec85f5c8f79bc2c8c7c60b7f41322eb4e08c1",
+                                              "matches_baseline":  true
+                                          },
+                                          {
+                                              "path":  "public/assets/products/cable-a-c.webp",
+                                              "baseline_sha256":  "5ba20ff861c33ffe079f996cbf4d69f250566021f4262abedd5f3d6b4bcb3352",
+                                              "final_sha256":  "5ba20ff861c33ffe079f996cbf4d69f250566021f4262abedd5f3d6b4bcb3352",
+                                              "matches_baseline":  true
+                                          },
+                                          {
+                                              "path":  "public/assets/products/cable-c-c.webp",
+                                              "baseline_sha256":  "72a38de591266251baf091f0c0173f08b6cf7adca5cd46cbe416ee16f6231dd0",
+                                              "final_sha256":  "72a38de591266251baf091f0c0173f08b6cf7adca5cd46cbe416ee16f6231dd0",
+                                              "matches_baseline":  true
+                                          },
+                                          {
+                                              "path":  "public/assets/products/cable-neutral.webp",
+                                              "baseline_sha256":  "aeb6bb2a1956d47eb7f5d331cad6c15a0b2c3ac490155ce415847029d12532e5",
+                                              "final_sha256":  "aeb6bb2a1956d47eb7f5d331cad6c15a0b2c3ac490155ce415847029d12532e5",
+                                              "matches_baseline":  true
+                                          },
+                                          {
+                                              "path":  "public/assets/products/gaming-large.webp",
+                                              "baseline_sha256":  "0f8e0fd1966cafc917765c9f1ce845fde4a2dd88d59c64ccc83cf4183f3199ec",
+                                              "final_sha256":  "0f8e0fd1966cafc917765c9f1ce845fde4a2dd88d59c64ccc83cf4183f3199ec",
+                                              "matches_baseline":  true
+                                          },
+                                          {
+                                              "path":  "public/assets/products/gaming-standard.webp",
+                                              "baseline_sha256":  "3bf8154c9784a6597782e1ec21ba6d049398388cfa2d00da6ca289ba01b085f9",
+                                              "final_sha256":  "3bf8154c9784a6597782e1ec21ba6d049398388cfa2d00da6ca289ba01b085f9",
+                                              "matches_baseline":  true
+                                          },
+                                          {
+                                              "path":  "public/assets/products/ssd-m2.webp",
+                                              "baseline_sha256":  "3a03a784ac58cf50e8e084035feee983828bf67d95590bb4e8bb1df7b20532a7",
+                                              "final_sha256":  "3a03a784ac58cf50e8e084035feee983828bf67d95590bb4e8bb1df7b20532a7",
+                                              "matches_baseline":  true
+                                          },
+                                          {
+                                              "path":  "public/assets/products/ssd-sata.webp",
+                                              "baseline_sha256":  "72f6bd8987a1178adcb11fe45426bd0331a8f4679217bd7e1f3a9cb6ff9a9f90",
+                                              "final_sha256":  "72f6bd8987a1178adcb11fe45426bd0331a8f4679217bd7e1f3a9cb6ff9a9f90",
+                                              "matches_baseline":  true
+                                          },
+                                          {
+                                              "path":  "public/assets/products/stand-arm.webp",
+                                              "baseline_sha256":  "03b2b43c166632546b41b0bb2efa82cf8c5436d89a25bc7b5f7dcdb8c44a38f6",
+                                              "final_sha256":  "03b2b43c166632546b41b0bb2efa82cf8c5436d89a25bc7b5f7dcdb8c44a38f6",
+                                              "matches_baseline":  true
+                                          },
+                                          {
+                                              "path":  "public/assets/products/stand-folding.webp",
+                                              "baseline_sha256":  "1524cc55cebda9f37776559a0393aff85d96786b7b959779c269ad50db59d858",
+                                              "final_sha256":  "1524cc55cebda9f37776559a0393aff85d96786b7b959779c269ad50db59d858",
+                                              "matches_baseline":  true
+                                          },
+                                          {
+                                              "path":  "public/assets/products/work-compact.webp",
+                                              "baseline_sha256":  "dde633da22682eddeab35c15d42abe199bda09eba9b848dfac6c57d502731344",
+                                              "final_sha256":  "dde633da22682eddeab35c15d42abe199bda09eba9b848dfac6c57d502731344",
+                                              "matches_baseline":  true
+                                          },
+                                          {
+                                              "path":  "public/assets/products/work-full.webp",
+                                              "baseline_sha256":  "d9e045fb1445af61b741a0693424d74981bf1db52d4f1479d94f5c2c8c8fe8c0",
+                                              "final_sha256":  "d9e045fb1445af61b741a0693424d74981bf1db52d4f1479d94f5c2c8c8fe8c0",
+                                              "matches_baseline":  true
+                                          },
+                                          {
+                                              "path":  "public/assets/products/work-slim.webp",
+                                              "baseline_sha256":  "a1648cf67adfad58a984b940fa3f71ea8cb6b8fd77859f852b280a418614e110",
+                                              "final_sha256":  "a1648cf67adfad58a984b940fa3f71ea8cb6b8fd77859f852b280a418614e110",
+                                              "matches_baseline":  true
+                                          },
+                                          {
+                                              "path":  "public/assets/promotions/accessories.webp",
+                                              "baseline_sha256":  "a5215e23c4da2dafcef8814615eddfd38c57d79a4f31bb21bf3839949924de9a",
+                                              "final_sha256":  "a5215e23c4da2dafcef8814615eddfd38c57d79a4f31bb21bf3839949924de9a",
+                                              "matches_baseline":  true
+                                          },
+                                          {
+                                              "path":  "public/assets/promotions/gaming.webp",
+                                              "baseline_sha256":  "56c755c2d356f3db3b98718ec5f7e555a910301dac9dd555334adf293fe058d0",
+                                              "final_sha256":  "56c755c2d356f3db3b98718ec5f7e555a910301dac9dd555334adf293fe058d0",
+                                              "matches_baseline":  true
+                                          },
+                                          {
+                                              "path":  "public/assets/promotions/storage.webp",
+                                              "baseline_sha256":  "b8f2a789e3465244d75080aca3b0e04731188da02127633971e23e8e5ab47b53",
+                                              "final_sha256":  "b8f2a789e3465244d75080aca3b0e04731188da02127633971e23e8e5ab47b53",
+                                              "matches_baseline":  true
+                                          },
+                                          {
+                                              "path":  "public/assets/promotions/work-hero.webp",
+                                              "baseline_sha256":  "0205190bb7c780b69dd734541abc45afb7466f4b2ca9fdcdc4d9b100c19374cc",
+                                              "final_sha256":  "0205190bb7c780b69dd734541abc45afb7466f4b2ca9fdcdc4d9b100c19374cc",
+                                              "matches_baseline":  true
+                                          },
+                                          {
+                                              "path":  "public/assets/promotions/work-select.webp",
+                                              "baseline_sha256":  "f833d9d30dfa4c783001bcdd6f29ef3d375745865403d7774db22ff4a6abf3de",
+                                              "final_sha256":  "f833d9d30dfa4c783001bcdd6f29ef3d375745865403d7774db22ff4a6abf3de",
+                                              "matches_baseline":  true
+                                          },
+                                          {
+                                              "path":  "docs/a1-evidence/a0/beranda-desktop.png",
+                                              "baseline_sha256":  "473f3bd223d274aebd87dd6ec243186355fbad63aaaa09fb940bc5ab6c1d4228",
+                                              "final_sha256":  "473f3bd223d274aebd87dd6ec243186355fbad63aaaa09fb940bc5ab6c1d4228",
+                                              "matches_baseline":  true
+                                          },
+                                          {
+                                              "path":  "docs/a1-evidence/a0/beranda-smartphone.png",
+                                              "baseline_sha256":  "c5a35bd11c85faf917a36d442841f8e4c504d81bdeb7129a790087b7112bb8f9",
+                                              "final_sha256":  "c5a35bd11c85faf917a36d442841f8e4c504d81bdeb7129a790087b7112bb8f9",
+                                              "matches_baseline":  true
+                                          },
+                                          {
+                                              "path":  "docs/a1-evidence/a0/kategori-desktop.png",
+                                              "baseline_sha256":  "30117f8a7e5a609f48b15822cca8c0fff73c8f0ae71047ba2e594d83cfc95075",
+                                              "final_sha256":  "30117f8a7e5a609f48b15822cca8c0fff73c8f0ae71047ba2e594d83cfc95075",
+                                              "matches_baseline":  true
+                                          },
+                                          {
+                                              "path":  "docs/a1-evidence/a0/kategori-smartphone.png",
+                                              "baseline_sha256":  "9e06d2cde40a58cdad3f39f9b5eea535d50bd28f923ca3c14e5cc7a7ec0513b0",
+                                              "final_sha256":  "9e06d2cde40a58cdad3f39f9b5eea535d50bd28f923ca3c14e5cc7a7ec0513b0",
+                                              "matches_baseline":  true
+                                          },
+                                          {
+                                              "path":  "docs/a1-evidence/a0/pencarian-desktop.png",
+                                              "baseline_sha256":  "85a3300664f21ad08d4129dda0ddb4dee6e8cd24da422927f70d59b16421f519",
+                                              "final_sha256":  "85a3300664f21ad08d4129dda0ddb4dee6e8cd24da422927f70d59b16421f519",
+                                              "matches_baseline":  true
+                                          },
+                                          {
+                                              "path":  "docs/a1-evidence/a0/pencarian-smartphone.png",
+                                              "baseline_sha256":  "230cd9217ec0859ce61259c147fad3bf31cf10bf359caaca2e0e6f11df45b70f",
+                                              "final_sha256":  "230cd9217ec0859ce61259c147fad3bf31cf10bf359caaca2e0e6f11df45b70f",
+                                              "matches_baseline":  true
+                                          },
+                                          {
+                                              "path":  "docs/a1-evidence/a0/pencarian-terfilter-desktop.png",
+                                              "baseline_sha256":  "0770a2dfa762104b65165e8c706af673c38d0233a000e4426b950f84c2aedb0b",
+                                              "final_sha256":  "0770a2dfa762104b65165e8c706af673c38d0233a000e4426b950f84c2aedb0b",
+                                              "matches_baseline":  true
+                                          },
+                                          {
+                                              "path":  "docs/a1-evidence/a0/pencarian-terfilter-smartphone.png",
+                                              "baseline_sha256":  "3f95e538fd000ac63d397917b49467cd7f19ba365bd14c94efce73ad3fb39871",
+                                              "final_sha256":  "3f95e538fd000ac63d397917b49467cd7f19ba365bd14c94efce73ad3fb39871",
+                                              "matches_baseline":  true
+                                          },
+                                          {
+                                              "path":  "docs/a1-evidence/a1/beranda-desktop.png",
+                                              "baseline_sha256":  "d97ad0e3e27917b92e0cb892481c13dfbfffa50809015a1fd1b78ee0b0376e46",
+                                              "final_sha256":  "d97ad0e3e27917b92e0cb892481c13dfbfffa50809015a1fd1b78ee0b0376e46",
+                                              "matches_baseline":  true
+                                          },
+                                          {
+                                              "path":  "docs/a1-evidence/a1/beranda-smartphone.png",
+                                              "baseline_sha256":  "fb3e85bda9b14e1b50cdc270025fd71ab67db12ab7a295438a2b7e3c7d507aff",
+                                              "final_sha256":  "fb3e85bda9b14e1b50cdc270025fd71ab67db12ab7a295438a2b7e3c7d507aff",
+                                              "matches_baseline":  true
+                                          },
+                                          {
+                                              "path":  "docs/a1-evidence/a1/filter-invalid-smartphone.png",
+                                              "baseline_sha256":  "d4fe096488f4340070667d7c4ce00ac5251f01f08315a0bb3722d1c5016547ed",
+                                              "final_sha256":  "d4fe096488f4340070667d7c4ce00ac5251f01f08315a0bb3722d1c5016547ed",
+                                              "matches_baseline":  true
+                                          },
+                                          {
+                                              "path":  "docs/a1-evidence/a1/kategori-desktop.png",
+                                              "baseline_sha256":  "1c265bb6bd56a73fc229d8462e9bd6b036afbe9ef9a0d692ac72c0fea23a36f4",
+                                              "final_sha256":  "1c265bb6bd56a73fc229d8462e9bd6b036afbe9ef9a0d692ac72c0fea23a36f4",
+                                              "matches_baseline":  true
+                                          },
+                                          {
+                                              "path":  "docs/a1-evidence/a1/kategori-smartphone.png",
+                                              "baseline_sha256":  "3f519f6bfc216fb5982f9aa04ac65f49a662c446bcb1a1adb146c11fd6a06fbf",
+                                              "final_sha256":  "3f519f6bfc216fb5982f9aa04ac65f49a662c446bcb1a1adb146c11fd6a06fbf",
+                                              "matches_baseline":  true
+                                          },
+                                          {
+                                              "path":  "docs/a1-evidence/a1/pencarian-desktop.png",
+                                              "baseline_sha256":  "d18112908b0c51d986e23b6faf1a792e4d78b5745b0d27e2c6744e1d1eb97cf1",
+                                              "final_sha256":  "d18112908b0c51d986e23b6faf1a792e4d78b5745b0d27e2c6744e1d1eb97cf1",
+                                              "matches_baseline":  true
+                                          },
+                                          {
+                                              "path":  "docs/a1-evidence/a1/pencarian-smartphone.png",
+                                              "baseline_sha256":  "4f3435183427bcfa3067e6ccf8ee0767f39b935bf16fdb1f026b65ca0b4b19cc",
+                                              "final_sha256":  "4f3435183427bcfa3067e6ccf8ee0767f39b935bf16fdb1f026b65ca0b4b19cc",
+                                              "matches_baseline":  true
+                                          },
+                                          {
+                                              "path":  "docs/a1-evidence/a1/pencarian-terfilter-desktop.png",
+                                              "baseline_sha256":  "fdbaac6c12e5365ef63857ef51ce2d65bc74d5ec027a8657d49602baa3a33381",
+                                              "final_sha256":  "fdbaac6c12e5365ef63857ef51ce2d65bc74d5ec027a8657d49602baa3a33381",
+                                              "matches_baseline":  true
+                                          },
+                                          {
+                                              "path":  "docs/a1-evidence/a1/pencarian-terfilter-smartphone.png",
+                                              "baseline_sha256":  "3d1a0b1c429282e2c79672cb85df7da1dc01043b89357a04b717da32b0f92eec",
+                                              "final_sha256":  "3d1a0b1c429282e2c79672cb85df7da1dc01043b89357a04b717da32b0f92eec",
+                                              "matches_baseline":  true
+                                          },
+                                          {
+                                              "path":  "docs/a1-evidence/REPORT.md",
+                                              "baseline_sha256":  "ab3672f420ed132f4d5cdc35bb3799a467cf3c95dbc9cc74dca5dcdb17fe4f4e",
+                                              "final_sha256":  "ab3672f420ed132f4d5cdc35bb3799a467cf3c95dbc9cc74dca5dcdb17fe4f4e",
+                                              "matches_baseline":  true
+                                          },
+                                          {
+                                              "path":  "docs/a2-evidence/a2/beranda-compact.png",
+                                              "baseline_sha256":  "70e4a882784ff8635418d68808a5ae4df8ebe946243014eb48bcfbcba41de593",
+                                              "final_sha256":  "70e4a882784ff8635418d68808a5ae4df8ebe946243014eb48bcfbcba41de593",
+                                              "matches_baseline":  true
+                                          },
+                                          {
+                                              "path":  "docs/a2-evidence/a2/beranda-desktop.png",
+                                              "baseline_sha256":  "80b0a416bff86fd09a2405e7ba21b90cb3d18bac325dd4c744367540b247952e",
+                                              "final_sha256":  "80b0a416bff86fd09a2405e7ba21b90cb3d18bac325dd4c744367540b247952e",
+                                              "matches_baseline":  true
+                                          },
+                                          {
+                                              "path":  "docs/a2-evidence/a2/beranda-desktop-penuh.png",
+                                              "baseline_sha256":  "e205028fc73dd58ccd43b4c909b0d340934bdca40885d560fbd190084e6b2493",
+                                              "final_sha256":  "e205028fc73dd58ccd43b4c909b0d340934bdca40885d560fbd190084e6b2493",
+                                              "matches_baseline":  true
+                                          },
+                                          {
+                                              "path":  "docs/a2-evidence/a2/beranda-intermediate.png",
+                                              "baseline_sha256":  "b44d127569b1acece723922f5e0ce11e1c7eb9afd15648cc46e733da54b7a037",
+                                              "final_sha256":  "b44d127569b1acece723922f5e0ce11e1c7eb9afd15648cc46e733da54b7a037",
+                                              "matches_baseline":  true
+                                          },
+                                          {
+                                              "path":  "docs/a2-evidence/a2/beranda-smartphone.png",
+                                              "baseline_sha256":  "b7546d7e4d41ed59ece5815229647ad01bf5a6274bc579901db3fdf9faf44cf0",
+                                              "final_sha256":  "b7546d7e4d41ed59ece5815229647ad01bf5a6274bc579901db3fdf9faf44cf0",
+                                              "matches_baseline":  true
+                                          },
+                                          {
+                                              "path":  "docs/a2-evidence/a2/beranda-smartphone-penuh.png",
+                                              "baseline_sha256":  "16ad0ecf0a1a7016815ad10517d960b5a0e2d95d14a8d5494758376323a4b4ff",
+                                              "final_sha256":  "16ad0ecf0a1a7016815ad10517d960b5a0e2d95d14a8d5494758376323a4b4ff",
+                                              "matches_baseline":  true
+                                          },
+                                          {
+                                              "path":  "docs/a2-evidence/a2/beranda-tablet.png",
+                                              "baseline_sha256":  "f24500075a4d9eca4cbed47871fabab4ca1649970054534223a144cf14df577f",
+                                              "final_sha256":  "f24500075a4d9eca4cbed47871fabab4ca1649970054534223a144cf14df577f",
+                                              "matches_baseline":  true
+                                          },
+                                          {
+                                              "path":  "docs/a2-evidence/a2/beranda-wide.png",
+                                              "baseline_sha256":  "76d54ddbb2c6053e757284b0cb77e0b65e3f8e184d5ce12dc325ecab7e8c2326",
+                                              "final_sha256":  "76d54ddbb2c6053e757284b0cb77e0b65e3f8e184d5ce12dc325ecab7e8c2326",
+                                              "matches_baseline":  true
+                                          },
+                                          {
+                                              "path":  "docs/a2-evidence/a2/filter-invalid-desktop.png",
+                                              "baseline_sha256":  "17acc3c5ad9a9419178202a99ef2cf8edae40983b3cb6f36adfbf5374d706414",
+                                              "final_sha256":  "17acc3c5ad9a9419178202a99ef2cf8edae40983b3cb6f36adfbf5374d706414",
+                                              "matches_baseline":  true
+                                          },
+                                          {
+                                              "path":  "docs/a2-evidence/a2/filter-invalid-smartphone.png",
+                                              "baseline_sha256":  "190b93fd270959f5eaf6bad121282b576a366e8777e9759b22656d33e1fff721",
+                                              "final_sha256":  "190b93fd270959f5eaf6bad121282b576a366e8777e9759b22656d33e1fff721",
+                                              "matches_baseline":  true
+                                          },
+                                          {
+                                              "path":  "docs/a2-evidence/a2/filter-terbuka-smartphone.png",
+                                              "baseline_sha256":  "406137b01659183b03fec2855b6835ea222e8435696fe5c3d9d83dac49334d3a",
+                                              "final_sha256":  "406137b01659183b03fec2855b6835ea222e8435696fe5c3d9d83dac49334d3a",
+                                              "matches_baseline":  true
+                                          },
+                                          {
+                                              "path":  "docs/a2-evidence/a2/inspirasi-lainnya-desktop.png",
+                                              "baseline_sha256":  "194dab7464458fc08199a57f888dde4464eaf1ebaa1a26bf765e17e071529fd1",
+                                              "final_sha256":  "194dab7464458fc08199a57f888dde4464eaf1ebaa1a26bf765e17e071529fd1",
+                                              "matches_baseline":  true
+                                          },
+                                          {
+                                              "path":  "docs/a2-evidence/a2/kategori-compact.png",
+                                              "baseline_sha256":  "83824047efeb7fc423a5f8a4b011189358cff6168916a761b0043cded315f1f1",
+                                              "final_sha256":  "83824047efeb7fc423a5f8a4b011189358cff6168916a761b0043cded315f1f1",
+                                              "matches_baseline":  true
+                                          },
+                                          {
+                                              "path":  "docs/a2-evidence/a2/kategori-desktop.png",
+                                              "baseline_sha256":  "11978686bf628fddc0a1b5eefa06103ab24691ead2b3d42954485b00c0d333ce",
+                                              "final_sha256":  "11978686bf628fddc0a1b5eefa06103ab24691ead2b3d42954485b00c0d333ce",
+                                              "matches_baseline":  true
+                                          },
+                                          {
+                                              "path":  "docs/a2-evidence/a2/kategori-intermediate.png",
+                                              "baseline_sha256":  "b10ab71641f1459f1ad4188aac3e2fdb39bc6dbb6bd6347a5197fc7d50df2cf5",
+                                              "final_sha256":  "b10ab71641f1459f1ad4188aac3e2fdb39bc6dbb6bd6347a5197fc7d50df2cf5",
+                                              "matches_baseline":  true
+                                          },
+                                          {
+                                              "path":  "docs/a2-evidence/a2/kategori-kosong-desktop.png",
+                                              "baseline_sha256":  "e1614d8684fd35102746eb2e8605101049588266e2207252bfb3c5813a1ca6bb",
+                                              "final_sha256":  "e1614d8684fd35102746eb2e8605101049588266e2207252bfb3c5813a1ca6bb",
+                                              "matches_baseline":  true
+                                          },
+                                          {
+                                              "path":  "docs/a2-evidence/a2/kategori-kosong-smartphone.png",
+                                              "baseline_sha256":  "d5fd73626f6c0677e26f9f9d26eb8bfaed07374027a92c0940bfc7d32269e497",
+                                              "final_sha256":  "d5fd73626f6c0677e26f9f9d26eb8bfaed07374027a92c0940bfc7d32269e497",
+                                              "matches_baseline":  true
+                                          },
+                                          {
+                                              "path":  "docs/a2-evidence/a2/kategori-smartphone.png",
+                                              "baseline_sha256":  "3536b8ccd33536c655ece48223b96c024e128475d4b7654e8fffc0bcb225d63e",
+                                              "final_sha256":  "3536b8ccd33536c655ece48223b96c024e128475d4b7654e8fffc0bcb225d63e",
+                                              "matches_baseline":  true
+                                          },
+                                          {
+                                              "path":  "docs/a2-evidence/a2/kategori-tablet.png",
+                                              "baseline_sha256":  "5a0d18047723272eea39b6bde3f7671cc086b13f2fff137f27bd9d99ccea8ec0",
+                                              "final_sha256":  "5a0d18047723272eea39b6bde3f7671cc086b13f2fff137f27bd9d99ccea8ec0",
+                                              "matches_baseline":  true
+                                          },
+                                          {
+                                              "path":  "docs/a2-evidence/a2/kategori-wide.png",
+                                              "baseline_sha256":  "f41409668a7a6eab78fa7ce77b1406934f8958b852a57427f0d2000599ab817c",
+                                              "final_sha256":  "f41409668a7a6eab78fa7ce77b1406934f8958b852a57427f0d2000599ab817c",
+                                              "matches_baseline":  true
+                                          },
+                                          {
+                                              "path":  "docs/a2-evidence/a2/kosong-desktop.png",
+                                              "baseline_sha256":  "a432d5371c6bbea05390f52327d6f60004d17620f3bdf00563b83fa82bf123e1",
+                                              "final_sha256":  "a432d5371c6bbea05390f52327d6f60004d17620f3bdf00563b83fa82bf123e1",
+                                              "matches_baseline":  true
+                                          },
+                                          {
+                                              "path":  "docs/a2-evidence/a2/kosong-smartphone.png",
+                                              "baseline_sha256":  "5da8116a52a0185599829acd751276a18968b21d82c6a980d6936995ae102449",
+                                              "final_sha256":  "5da8116a52a0185599829acd751276a18968b21d82c6a980d6936995ae102449",
+                                              "matches_baseline":  true
+                                          },
+                                          {
+                                              "path":  "docs/a2-evidence/a2/kueri-tanpa-hasil-desktop.png",
+                                              "baseline_sha256":  "3b616dd94131dbea91e9b949f46ca73c935d510698be196f5145aec0e37779cd",
+                                              "final_sha256":  "3b616dd94131dbea91e9b949f46ca73c935d510698be196f5145aec0e37779cd",
+                                              "matches_baseline":  true
+                                          },
+                                          {
+                                              "path":  "docs/a2-evidence/a2/kueri-tanpa-hasil-smartphone.png",
+                                              "baseline_sha256":  "6f81101622907277b031128301a8f316b2f77e64c2fcb83dfae6ce18eb1b0594",
+                                              "final_sha256":  "6f81101622907277b031128301a8f316b2f77e64c2fcb83dfae6ce18eb1b0594",
+                                              "matches_baseline":  true
+                                          },
+                                          {
+                                              "path":  "docs/a2-evidence/a2/pencarian-compact.png",
+                                              "baseline_sha256":  "fae8d0a5b133d158bf4e2738e8776adf7ed80479990c498ea63abbdebeb92027",
+                                              "final_sha256":  "fae8d0a5b133d158bf4e2738e8776adf7ed80479990c498ea63abbdebeb92027",
+                                              "matches_baseline":  true
+                                          },
+                                          {
+                                              "path":  "docs/a2-evidence/a2/pencarian-desktop.png",
+                                              "baseline_sha256":  "a45c31dd314856fb8511e2deb388c5d7b6a9e296f922dada48eee3d2dcf866f5",
+                                              "final_sha256":  "a45c31dd314856fb8511e2deb388c5d7b6a9e296f922dada48eee3d2dcf866f5",
+                                              "matches_baseline":  true
+                                          },
+                                          {
+                                              "path":  "docs/a2-evidence/a2/pencarian-intermediate.png",
+                                              "baseline_sha256":  "c8f547bdc38fa8d7022d2140cda3ab616b1bb16f2022e2c302262d5b5d6d986d",
+                                              "final_sha256":  "c8f547bdc38fa8d7022d2140cda3ab616b1bb16f2022e2c302262d5b5d6d986d",
+                                              "matches_baseline":  true
+                                          },
+                                          {
+                                              "path":  "docs/a2-evidence/a2/pencarian-smartphone.png",
+                                              "baseline_sha256":  "333816d68dac7cc8935d6bcd863b5f40793e0577c1beec80ab1a011c1cab31da",
+                                              "final_sha256":  "333816d68dac7cc8935d6bcd863b5f40793e0577c1beec80ab1a011c1cab31da",
+                                              "matches_baseline":  true
+                                          },
+                                          {
+                                              "path":  "docs/a2-evidence/a2/pencarian-tablet.png",
+                                              "baseline_sha256":  "951370a9e48187fb802642904414dfafb2be7b9855a273bc3a516f9ac00eeeb1",
+                                              "final_sha256":  "951370a9e48187fb802642904414dfafb2be7b9855a273bc3a516f9ac00eeeb1",
+                                              "matches_baseline":  true
+                                          },
+                                          {
+                                              "path":  "docs/a2-evidence/a2/pencarian-wide.png",
+                                              "baseline_sha256":  "9c94f79858c923a6b1b5acd7e2a61156c25a15a1183ad5eea4097c5cc47d19df",
+                                              "final_sha256":  "9c94f79858c923a6b1b5acd7e2a61156c25a15a1183ad5eea4097c5cc47d19df",
+                                              "matches_baseline":  true
+                                          },
+                                          {
+                                              "path":  "docs/a2-evidence/a2/terfilter-desktop.png",
+                                              "baseline_sha256":  "f2904cd6e430d06cc1d03da992b28701b223814b140b4a2ad8a89e89f3f9f95d",
+                                              "final_sha256":  "f2904cd6e430d06cc1d03da992b28701b223814b140b4a2ad8a89e89f3f9f95d",
+                                              "matches_baseline":  true
+                                          },
+                                          {
+                                              "path":  "docs/a2-evidence/a2/terfilter-smartphone.png",
+                                              "baseline_sha256":  "2b8d33a60b5da544e5963921ce0717066c37a1c69d2e8789dbe234619863e372",
+                                              "final_sha256":  "2b8d33a60b5da544e5963921ce0717066c37a1c69d2e8789dbe234619863e372",
+                                              "matches_baseline":  true
+                                          },
+                                          {
+                                              "path":  "docs/a2-evidence/asset-inventory.csv",
+                                              "baseline_sha256":  "f9f56d9428b7c144407b7710d8a2951b45da44f620450388a9b517075de1911f",
+                                              "final_sha256":  "f9f56d9428b7c144407b7710d8a2951b45da44f620450388a9b517075de1911f",
+                                              "matches_baseline":  true
+                                          },
+                                          {
+                                              "path":  "docs/a2-evidence/asset-previews/contact-sheet.webp",
+                                              "baseline_sha256":  "e0ff850e9d99b1708892ce85137f3ea4422084feff4dd9eebc3fcf3f7d3015b4",
+                                              "final_sha256":  "e0ff850e9d99b1708892ce85137f3ea4422084feff4dd9eebc3fcf3f7d3015b4",
+                                              "matches_baseline":  true
+                                          },
+                                          {
+                                              "path":  "docs/a2-evidence/asset-previews/fallbacks.png",
+                                              "baseline_sha256":  "ba803337472334d1a364bdc8ace97a7396b76d42b9e2d9b558783d8149b6c3a7",
+                                              "final_sha256":  "ba803337472334d1a364bdc8ace97a7396b76d42b9e2d9b558783d8149b6c3a7",
+                                              "matches_baseline":  true
+                                          },
+                                          {
+                                              "path":  "docs/a2-evidence/asset-report.md",
+                                              "baseline_sha256":  "83b45c1e78e85d26432fc1d873d7def35cfe0f7a2598bc7f1cf9b5a1b7afe978",
+                                              "final_sha256":  "83b45c1e78e85d26432fc1d873d7def35cfe0f7a2598bc7f1cf9b5a1b7afe978",
+                                              "matches_baseline":  true
+                                          },
+                                          {
+                                              "path":  "docs/a2-evidence/product-visual-audit.csv",
+                                              "baseline_sha256":  "99d347cbce4e93a284f110ef203009b58232cd8623c84ab9dfaad388aa1ed1bf",
+                                              "final_sha256":  "99d347cbce4e93a284f110ef203009b58232cd8623c84ab9dfaad388aa1ed1bf",
+                                              "matches_baseline":  true
+                                          },
+                                          {
+                                              "path":  "docs/a2-evidence/REPORT.md",
+                                              "baseline_sha256":  "4c16b120bff7b18328c307b38c20dbe7cea56f13f4de933dd8d4f3d1f77c0cbe",
+                                              "final_sha256":  "4c16b120bff7b18328c307b38c20dbe7cea56f13f4de933dd8d4f3d1f77c0cbe",
+                                              "matches_baseline":  true
+                                          },
+                                          {
+                                              "path":  "docs/a2-evidence/traceability-matrix.md",
+                                              "baseline_sha256":  "6fb7efc22866a052dcf02f1ee8c1a5e2e5bc6ee2679ab24b65dce2724d6704f2",
+                                              "final_sha256":  "6fb7efc22866a052dcf02f1ee8c1a5e2e5bc6ee2679ab24b65dce2724d6704f2",
+                                              "matches_baseline":  true
+                                          },
+                                          {
+                                              "path":  "docs/a2-evidence/validation/baseline.sha256",
+                                              "baseline_sha256":  "dbe7dd1921eb6ce212a5177b988ec824160bd6a97315b12ded04ad526bba2c4e",
+                                              "final_sha256":  "dbe7dd1921eb6ce212a5177b988ec824160bd6a97315b12ded04ad526bba2c4e",
+                                              "matches_baseline":  true
+                                          },
+                                          {
+                                              "path":  "docs/a2-evidence/validation/browser.json",
+                                              "baseline_sha256":  "df3d63af425760d1119c5f8ce5fa57fcf955d5050f722932e497dc5061373b10",
+                                              "final_sha256":  "df3d63af425760d1119c5f8ce5fa57fcf955d5050f722932e497dc5061373b10",
+                                              "matches_baseline":  true
+                                          },
+                                          {
+                                              "path":  "docs/a2-evidence/validation/impeccable-source.json",
+                                              "baseline_sha256":  "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f",
+                                              "final_sha256":  "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f",
+                                              "matches_baseline":  true
+                                          },
+                                          {
+                                              "path":  "docs/a2-evidence/validation/production.json",
+                                              "baseline_sha256":  "ba129321fbc8b1481f9f2cb5cfbea12e4cc5fda613692eea5ac9cf9a3ceff5da",
+                                              "final_sha256":  "ba129321fbc8b1481f9f2cb5cfbea12e4cc5fda613692eea5ac9cf9a3ceff5da",
+                                              "matches_baseline":  true
+                                          },
+                                          {
+                                              "path":  "test-results/.last-run.json",
+                                              "baseline_sha256":  "91d1c43004802cd49950d78eb11c8fa7d05da8ffffe219a8b13b2f561bc00903",
+                                              "final_sha256":  "91d1c43004802cd49950d78eb11c8fa7d05da8ffffe219a8b13b2f561bc00903",
+                                              "matches_baseline":  true
+                                          },
+                                          {
+                                              "path":  "test-results/discovery.e2e.ts-F-01-memu-0eb87-mbol-dengan-hasil-yang-sama-desktop/beranda.png",
+                                              "baseline_sha256":  "7dad935688f4e49578a54fb3e5c1b8afca9cd7cc59a3a98dfbdfff68d525f2ed",
+                                              "final_sha256":  "7dad935688f4e49578a54fb3e5c1b8afca9cd7cc59a3a98dfbdfff68d525f2ed",
+                                              "matches_baseline":  true
+                                          },
+                                          {
+                                              "path":  "test-results/discovery.e2e.ts-F-01-memu-0eb87-mbol-dengan-hasil-yang-sama-smartphone/beranda.png",
+                                              "baseline_sha256":  "6c3803cedfb71a6895f2162df8c4408e381054e9cb5fdf21b46de2ba5f2bbfe8",
+                                              "final_sha256":  "6c3803cedfb71a6895f2162df8c4408e381054e9cb5fdf21b46de2ba5f2bbfe8",
+                                              "matches_baseline":  true
+                                          },
+                                          {
+                                              "path":  "test-results/discovery.e2e.ts-F-02-memb-fac1a-nduk-dan-konteks-sebelumnya-desktop/kategori.png",
+                                              "baseline_sha256":  "fd011e9cee3221f1a11235524901172d50059ef1b3096a830b98095dd63d65be",
+                                              "final_sha256":  "fd011e9cee3221f1a11235524901172d50059ef1b3096a830b98095dd63d65be",
+                                              "matches_baseline":  true
+                                          },
+                                          {
+                                              "path":  "test-results/discovery.e2e.ts-F-02-memb-fac1a-nduk-dan-konteks-sebelumnya-smartphone/kategori.png",
+                                              "baseline_sha256":  "0e1ad8aae98b2d348c4ec23f99bba944c7fb5173098969463139f6f440c57de5",
+                                              "final_sha256":  "0e1ad8aae98b2d348c4ec23f99bba944c7fb5173098969463139f6f440c57de5",
+                                              "matches_baseline":  true
+                                          },
+                                          {
+                                              "path":  "test-results/discovery.e2e.ts-F-03-meng-6b21b-an-mereset-filter-pencarian-desktop/pencarian-terfilter.png",
+                                              "baseline_sha256":  "0770a2dfa762104b65165e8c706af673c38d0233a000e4426b950f84c2aedb0b",
+                                              "final_sha256":  "0770a2dfa762104b65165e8c706af673c38d0233a000e4426b950f84c2aedb0b",
+                                              "matches_baseline":  true
+                                          },
+                                          {
+                                              "path":  "test-results/discovery.e2e.ts-F-03-meng-6b21b-an-mereset-filter-pencarian-smartphone/pencarian-terfilter.png",
+                                              "baseline_sha256":  "3f95e538fd000ac63d397917b49467cd7f19ba365bd14c94efce73ad3fb39871",
+                                              "final_sha256":  "3f95e538fd000ac63d397917b49467cd7f19ba365bd14c94efce73ad3fb39871",
+                                              "matches_baseline":  true
+                                          }
+                                      ],
+                  "documentation_audit":  {
+                                              "markdown_file_count":  10,
+                                              "missing_file_count":  0,
+                                              "broken_local_links":  [
+
+                                                                     ]
+                                          },
+                  "candidate_artifact_count":  159,
+                  "candidate_artifacts":  [
+                                              {
+                                                  "path":  "CHANGELOG.md",
+                                                  "sha256":  "e80c3e14517c1af6c019128fae230d7a29c80cbcbaa80db7c5432bd1e5d34a33"
+                                              },
+                                              {
+                                                  "path":  "docs/a3-evidence/EVALUATION-METRICS.md",
+                                                  "sha256":  "f747f47cc3ec4bfbdc0f521798a2fbc122adceec9ea93db22a973a7ec4e02953"
+                                              },
+                                              {
+                                                  "path":  "docs/a3-evidence/evidence-index.md",
+                                                  "sha256":  "df389f5fc198b12535ca4af7858258e47030e0510b6e8cf630b26b45b85e68b9"
+                                              },
+                                              {
+                                                  "path":  "docs/a3-evidence/PARITY-MATRIX.json",
+                                                  "sha256":  "93b6255f3813d6a5c3fa9cf1b52ced3b9f393825c1265861e201bbc6027dec54"
+                                              },
+                                              {
+                                                  "path":  "docs/a3-evidence/PARITY-MATRIX.md",
+                                                  "sha256":  "7b00b3ea246042bad462473434c989d777203d2cf6ddbdc3aac10aa64c6288c1"
+                                              },
+                                              {
+                                                  "path":  "docs/a3-evidence/PROGRESS-CHECKLIST.md",
+                                                  "sha256":  "be7a39f556eaa73b3dd7637484a22dbc8d7aa5cc4e442faaab021505e263b4e5"
+                                              },
+                                              {
+                                                  "path":  "docs/a3-evidence/QA-RESULTS.md",
+                                                  "sha256":  "7ff298540070f0119c40638832655a2e5cc40d7cbd11257332420791a4565aca"
+                                              },
+                                              {
+                                                  "path":  "docs/a3-evidence/REPORT.md",
+                                                  "sha256":  "0bba0d42ccc4927cdc1b9d0644c883276bddb742bc48b594267548ac2f78c1d3"
+                                              },
+                                              {
+                                                  "path":  "docs/a3-evidence/REQUIREMENTS-TRACEABILITY.md",
+                                                  "sha256":  "cab3f495226b65a3db34300e32eaad85358bfaef9d07ce048064b3ed281cea56"
+                                              },
+                                              {
+                                                  "path":  "docs/a3-evidence/screenshots/a3-final-v0.4.0/category-gaming-1440x900-full.png",
+                                                  "sha256":  "3c1353bb10ff14395259d96dc5443c4bbe74eb34d783811cf2b14f2a2d6f50aa"
+                                              },
+                                              {
+                                                  "path":  "docs/a3-evidence/screenshots/a3-final-v0.4.0/category-gaming-1440x900-viewport.png",
+                                                  "sha256":  "6fffce6eae3b3af70fbba18bbf1be879303e39d1199775337192d14b23ce4443"
+                                              },
+                                              {
+                                                  "path":  "docs/a3-evidence/screenshots/a3-final-v0.4.0/category-gaming-390x844-full.png",
+                                                  "sha256":  "de5bfa1481032e0b60e4a71de97c8805b4dfd6ed2255390b52ceff5872ff959f"
+                                              },
+                                              {
+                                                  "path":  "docs/a3-evidence/screenshots/a3-final-v0.4.0/category-gaming-390x844-viewport.png",
+                                                  "sha256":  "d0998222121fb1d234cb6ba7f75831a45545c89a0ea983b044eadee38db9e148"
+                                              },
+                                              {
+                                                  "path":  "docs/a3-evidence/screenshots/a3-final-v0.4.0/filtered-return-1440x900-full.png",
+                                                  "sha256":  "f5faf13c8781737884b6baaed3831f4b73a28ebb12e98d99927ef2745f3c88e2"
+                                              },
+                                              {
+                                                  "path":  "docs/a3-evidence/screenshots/a3-final-v0.4.0/filtered-return-1440x900-viewport.png",
+                                                  "sha256":  "a16266551d11d7bc3a4db7ccb959f71e8383e11143559f86573c646bf78d505b"
+                                              },
+                                              {
+                                                  "path":  "docs/a3-evidence/screenshots/a3-final-v0.4.0/home-1440x900-full.png",
+                                                  "sha256":  "8aec327c886931b730caab3d27b38baeab2c2cb6fcfc213abd29587beeb923bd"
+                                              },
+                                              {
+                                                  "path":  "docs/a3-evidence/screenshots/a3-final-v0.4.0/home-1440x900-viewport.png",
+                                                  "sha256":  "c6fecad31d3575a6abf0491db0e248ad3192480e7e542f86640720d25ddfe5d8"
+                                              },
+                                              {
+                                                  "path":  "docs/a3-evidence/screenshots/a3-final-v0.4.0/home-390x844-full.png",
+                                                  "sha256":  "06c91e89ff76a151e45383a181ac5f69fabf6878ee3bec94c352e03acfcbe94c"
+                                              },
+                                              {
+                                                  "path":  "docs/a3-evidence/screenshots/a3-final-v0.4.0/home-390x844-viewport.png",
+                                                  "sha256":  "6f360295fdb336a98133bde13a58647672233156741ca5e0f5d10ed4cfb29cae"
+                                              },
+                                              {
+                                                  "path":  "docs/a3-evidence/screenshots/a3-final-v0.4.0/keyboard-focus-card-1440x900-full.png",
+                                                  "sha256":  "a3129149c0fd9034b0cf67464562fb0617ef68095f2ab861b3c87d7be5fac4be"
+                                              },
+                                              {
+                                                  "path":  "docs/a3-evidence/screenshots/a3-final-v0.4.0/keyboard-focus-card-1440x900-viewport.png",
+                                                  "sha256":  "1549d4c925adb300647ed32b12f7f3999a578ec0c40437ce6c12013719028e27"
+                                              },
+                                              {
+                                                  "path":  "docs/a3-evidence/screenshots/a3-final-v0.4.0/keyboard-open-pdp-1440x900-full.png",
+                                                  "sha256":  "17fe0abf8b23315f210092f0aca2382eb67b034b099a6c98ab3f31d5c91fb56a"
+                                              },
+                                              {
+                                                  "path":  "docs/a3-evidence/screenshots/a3-final-v0.4.0/keyboard-open-pdp-1440x900-viewport.png",
+                                                  "sha256":  "f206081fe7fc649ba88bc33aa24ed156adb6a6ed278ee178c89c01d21508ce13"
+                                              },
+                                              {
+                                                  "path":  "docs/a3-evidence/screenshots/a3-final-v0.4.0/longest-frozen-spec-value-1440x900-full.png",
+                                                  "sha256":  "b96705f4d0d21c525df99d75bfba1aea5cd489a4734c555f31a56c36108e3904"
+                                              },
+                                              {
+                                                  "path":  "docs/a3-evidence/screenshots/a3-final-v0.4.0/longest-frozen-spec-value-1440x900-viewport.png",
+                                                  "sha256":  "49161ce1531e1aed8eb3aaa84e8c2ec10142ef23c7eb04c86dc27a50fa196f35"
+                                              },
+                                              {
+                                                  "path":  "docs/a3-evidence/screenshots/a3-final-v0.4.0/pdp-acer-1024x768-full.png",
+                                                  "sha256":  "0ce1cfec03e7ab9e6fe5cde13ec24ab4aacf52a45a9122e7fb83418fb33dde85"
+                                              },
+                                              {
+                                                  "path":  "docs/a3-evidence/screenshots/a3-final-v0.4.0/pdp-acer-1024x768-viewport.png",
+                                                  "sha256":  "9f11c1ab12b33799a6e0bee6bf890ac5aa2ecd5fe3270b758cc735c263af2ac7"
+                                              },
+                                              {
+                                                  "path":  "docs/a3-evidence/screenshots/a3-final-v0.4.0/pdp-acer-1440x900-full.png",
+                                                  "sha256":  "c4781a92585f3f550c4bfb3ec0c1e68ca73e0008ad772dc31d48b6862ec736ae"
+                                              },
+                                              {
+                                                  "path":  "docs/a3-evidence/screenshots/a3-final-v0.4.0/pdp-acer-1440x900-viewport.png",
+                                                  "sha256":  "53e371281b28187a08868f90665922f3a74a4884bc267b65e18c2142dd1d1551"
+                                              },
+                                              {
+                                                  "path":  "docs/a3-evidence/screenshots/a3-final-v0.4.0/pdp-acer-1920x1080-full.png",
+                                                  "sha256":  "e084fa8165f9696bded53fc2bf62e95765b773761918a8f79bf8f358706336d6"
+                                              },
+                                              {
+                                                  "path":  "docs/a3-evidence/screenshots/a3-final-v0.4.0/pdp-acer-1920x1080-viewport.png",
+                                                  "sha256":  "3fa0868dd4ec7b3b2c4a5d8da8a8ecb11370a476ffaa6fc3ebb4cb98c1e75163"
+                                              },
+                                              {
+                                                  "path":  "docs/a3-evidence/screenshots/a3-final-v0.4.0/pdp-acer-320x800-full.png",
+                                                  "sha256":  "edf155e20a57e913d6f81775e4bb0306cbe78fa4532219341c4f28f243891eec"
+                                              },
+                                              {
+                                                  "path":  "docs/a3-evidence/screenshots/a3-final-v0.4.0/pdp-acer-320x800-viewport.png",
+                                                  "sha256":  "1a0621196e054e66d002ae8ec4063742e574b7638a504e7b743f05d691cb6401"
+                                              },
+                                              {
+                                                  "path":  "docs/a3-evidence/screenshots/a3-final-v0.4.0/pdp-acer-360x800-full.png",
+                                                  "sha256":  "150815935fa87ef9f785dc60becd5502c9c81a205cfaf4e15fb15a4386d499a0"
+                                              },
+                                              {
+                                                  "path":  "docs/a3-evidence/screenshots/a3-final-v0.4.0/pdp-acer-360x800-viewport.png",
+                                                  "sha256":  "b0ee160c2b66fab4d7e2db30018d36588f15fda43913a0d528f7f994b4b4e0db"
+                                              },
+                                              {
+                                                  "path":  "docs/a3-evidence/screenshots/a3-final-v0.4.0/pdp-acer-390x844-full.png",
+                                                  "sha256":  "87f69cd085821a77583a91ae73c36601fa58658111dfa20023c832291a1987a9"
+                                              },
+                                              {
+                                                  "path":  "docs/a3-evidence/screenshots/a3-final-v0.4.0/pdp-acer-390x844-viewport.png",
+                                                  "sha256":  "756493bd6f90084fba497cefbd7d78f5965198b4dfbd2dcb96bc98467d68647c"
+                                              },
+                                              {
+                                                  "path":  "docs/a3-evidence/screenshots/a3-final-v0.4.0/pdp-acer-768x1024-full.png",
+                                                  "sha256":  "c7c0cf1b14621a60ba6c1b9632ba3d16e504b59e52d81da75c85f5da5f762490"
+                                              },
+                                              {
+                                                  "path":  "docs/a3-evidence/screenshots/a3-final-v0.4.0/pdp-acer-768x1024-viewport.png",
+                                                  "sha256":  "fd33465a708f0c003334f59cdd239768ba78124c497c5d1eddd79dd48565134f"
+                                              },
+                                              {
+                                                  "path":  "docs/a3-evidence/screenshots/a3-final-v0.4.0/pdp-cable-1440x900-full.png",
+                                                  "sha256":  "b59fd4a7b1bfc1699f48f773d5fef27e92dcb1aa0809775114acb6925c478a23"
+                                              },
+                                              {
+                                                  "path":  "docs/a3-evidence/screenshots/a3-final-v0.4.0/pdp-cable-1440x900-viewport.png",
+                                                  "sha256":  "cdead95bb5fa98400ce4905d4dcf428f8d5d0e569a9d17b7762b1389f2348de1"
+                                              },
+                                              {
+                                                  "path":  "docs/a3-evidence/screenshots/a3-final-v0.4.0/pdp-cable-390x844-full.png",
+                                                  "sha256":  "1fb45b4f5aae2214eae480fed6ebbec0372b1398de5b9622fb4f854eabfbf09b"
+                                              },
+                                              {
+                                                  "path":  "docs/a3-evidence/screenshots/a3-final-v0.4.0/pdp-cable-390x844-viewport.png",
+                                                  "sha256":  "98be224af4d2d36d9febff698d5cccfe5fce8f72276ad5cfc15b3b4c4046b3f1"
+                                              },
+                                              {
+                                                  "path":  "docs/a3-evidence/screenshots/a3-final-v0.4.0/pdp-ssd-1440x900-full.png",
+                                                  "sha256":  "1da6f20301ac856602b2cc1aade21e86c6ac83e0e3d891e3b657437340f2f48f"
+                                              },
+                                              {
+                                                  "path":  "docs/a3-evidence/screenshots/a3-final-v0.4.0/pdp-ssd-1440x900-viewport.png",
+                                                  "sha256":  "288f823e2571d536d9c14d7e59ed9c328c738c134c405b04787a6e74ed893d0e"
+                                              },
+                                              {
+                                                  "path":  "docs/a3-evidence/screenshots/a3-final-v0.4.0/pdp-ssd-390x844-full.png",
+                                                  "sha256":  "94dbd8089a8547728ee349984a162a5205f8fbd07a1a113b6f571ebbe3f16df6"
+                                              },
+                                              {
+                                                  "path":  "docs/a3-evidence/screenshots/a3-final-v0.4.0/pdp-ssd-390x844-viewport.png",
+                                                  "sha256":  "8a04e99d2fe0e96984c08b93276698e5e817adaf8ad5c8ed42dca477830cff74"
+                                              },
+                                              {
+                                                  "path":  "docs/a3-evidence/screenshots/a3-final-v0.4.0/pdp-stand-1440x900-full.png",
+                                                  "sha256":  "8be376196c0832338673e1a2b3f6f4d3b97b6fd4320a6b3ce4e019564c302c69"
+                                              },
+                                              {
+                                                  "path":  "docs/a3-evidence/screenshots/a3-final-v0.4.0/pdp-stand-1440x900-viewport.png",
+                                                  "sha256":  "49c4992ac92201d7b21ff9fa5324573c5cbf0b1ab9beff966948f28cb7dcb3f3"
+                                              },
+                                              {
+                                                  "path":  "docs/a3-evidence/screenshots/a3-final-v0.4.0/pdp-stand-390x844-full.png",
+                                                  "sha256":  "acedcef25da2b45d2b1d24429cdd4893c2e64d73ff37aa5654efcee903383f45"
+                                              },
+                                              {
+                                                  "path":  "docs/a3-evidence/screenshots/a3-final-v0.4.0/pdp-stand-390x844-viewport.png",
+                                                  "sha256":  "b66f491be56097fe2e9ce4bd036111cfe3e781468d2b56beb3850b90ada88e79"
+                                              },
+                                              {
+                                                  "path":  "docs/a3-evidence/screenshots/a3-final-v0.4.0/pdp-unknown-1440x900-full.png",
+                                                  "sha256":  "6b5d017c87cd600a624cbe0530f0ac3cd29371f64dd63b6ca21f3732e3ad3d14"
+                                              },
+                                              {
+                                                  "path":  "docs/a3-evidence/screenshots/a3-final-v0.4.0/pdp-unknown-1440x900-viewport.png",
+                                                  "sha256":  "6b5d017c87cd600a624cbe0530f0ac3cd29371f64dd63b6ca21f3732e3ad3d14"
+                                              },
+                                              {
+                                                  "path":  "docs/a3-evidence/screenshots/a3-final-v0.4.0/pdp-unknown-390x844-full.png",
+                                                  "sha256":  "d3a61a8e312ee2b5fc89e5e42cd2361549715f6c6c5ba18668676d4e691a7bd9"
+                                              },
+                                              {
+                                                  "path":  "docs/a3-evidence/screenshots/a3-final-v0.4.0/pdp-unknown-390x844-viewport.png",
+                                                  "sha256":  "2a54ee71b29601890aa9f0c82d2a83b7a71622f45a5427947a6d4504950ddf3b"
+                                              },
+                                              {
+                                                  "path":  "docs/a3-evidence/screenshots/a3-final-v0.4.0/primary-image-fallback-1440x900-full.png",
+                                                  "sha256":  "c24ea18a8d6a813bab6da4348f00cb89eb90790cb27c9390494f63f99b5ce517"
+                                              },
+                                              {
+                                                  "path":  "docs/a3-evidence/screenshots/a3-final-v0.4.0/primary-image-fallback-1440x900-viewport.png",
+                                                  "sha256":  "065a14b2a86ea6c05539b01f896fd50149f13743cbaa0fc2beddee3736a01690"
+                                              },
+                                              {
+                                                  "path":  "docs/a3-evidence/screenshots/a3-final-v0.4.0/search-laptop-1440x900-full.png",
+                                                  "sha256":  "30f0d1e87e26b98b311660e746360805149c2b3f51bb3477f77bf7ee6fc36576"
+                                              },
+                                              {
+                                                  "path":  "docs/a3-evidence/screenshots/a3-final-v0.4.0/search-laptop-1440x900-viewport.png",
+                                                  "sha256":  "bd99a20a22b6a9a2fb95d6fd98b4bd8c5d8bddc70ebc0ed40b77f85b8c5703ae"
+                                              },
+                                              {
+                                                  "path":  "docs/a3-evidence/screenshots/a3-final-v0.4.0/search-laptop-390x844-full.png",
+                                                  "sha256":  "75fa33b79a33a16024bf694e20c86e6587c1a13f9496540d94fbcac4e1654efa"
+                                              },
+                                              {
+                                                  "path":  "docs/a3-evidence/screenshots/a3-final-v0.4.0/search-laptop-390x844-viewport.png",
+                                                  "sha256":  "88d69bb6365eaf0def4bfb4c89b85f0608ce4b9607e47b8a07279762a6e7a0c6"
+                                              },
+                                              {
+                                                  "path":  "docs/a3-evidence/screenshots/a3-final-v0.4.0/terminal-image-failure-1440x900-full.png",
+                                                  "sha256":  "1b717a00c87c4a687d01b43d15208731cf06e1b2971fa165ea64e62efd4b11b3"
+                                              },
+                                              {
+                                                  "path":  "docs/a3-evidence/screenshots/a3-final-v0.4.0/terminal-image-failure-1440x900-viewport.png",
+                                                  "sha256":  "00ec60118f007352bd8fcdc0c3e6e0d464f48b560f91f6189f33cfc6931ca568"
+                                              },
+                                              {
+                                                  "path":  "docs/a3-evidence/screenshots/a3-final-v0.4.0/visual-metrics.json",
+                                                  "sha256":  "821c425aaf7b1cd786f5c253ccbd03cfe53fbbe9d3f47a6f6a94de9dbc97bb0e"
+                                              },
+                                              {
+                                                  "path":  "docs/a3-evidence/screenshots/a3-t07-preview-v0.3.0/category-gaming-1440x900-full.png",
+                                                  "sha256":  "3c1353bb10ff14395259d96dc5443c4bbe74eb34d783811cf2b14f2a2d6f50aa"
+                                              },
+                                              {
+                                                  "path":  "docs/a3-evidence/screenshots/a3-t07-preview-v0.3.0/category-gaming-1440x900-viewport.png",
+                                                  "sha256":  "6fffce6eae3b3af70fbba18bbf1be879303e39d1199775337192d14b23ce4443"
+                                              },
+                                              {
+                                                  "path":  "docs/a3-evidence/screenshots/a3-t07-preview-v0.3.0/category-gaming-390x844-full.png",
+                                                  "sha256":  "de5bfa1481032e0b60e4a71de97c8805b4dfd6ed2255390b52ceff5872ff959f"
+                                              },
+                                              {
+                                                  "path":  "docs/a3-evidence/screenshots/a3-t07-preview-v0.3.0/category-gaming-390x844-viewport.png",
+                                                  "sha256":  "d0998222121fb1d234cb6ba7f75831a45545c89a0ea983b044eadee38db9e148"
+                                              },
+                                              {
+                                                  "path":  "docs/a3-evidence/screenshots/a3-t07-preview-v0.3.0/discovery-regression.json",
+                                                  "sha256":  "940997495f809ff0bda89264223508bada6a1e37586d7a1b176762471b20e8bd"
+                                              },
+                                              {
+                                                  "path":  "docs/a3-evidence/screenshots/a3-t07-preview-v0.3.0/filtered-return-1440x900-full.png",
+                                                  "sha256":  "f5faf13c8781737884b6baaed3831f4b73a28ebb12e98d99927ef2745f3c88e2"
+                                              },
+                                              {
+                                                  "path":  "docs/a3-evidence/screenshots/a3-t07-preview-v0.3.0/filtered-return-1440x900-viewport.png",
+                                                  "sha256":  "a16266551d11d7bc3a4db7ccb959f71e8383e11143559f86573c646bf78d505b"
+                                              },
+                                              {
+                                                  "path":  "docs/a3-evidence/screenshots/a3-t07-preview-v0.3.0/home-1440x900-full.png",
+                                                  "sha256":  "8aec327c886931b730caab3d27b38baeab2c2cb6fcfc213abd29587beeb923bd"
+                                              },
+                                              {
+                                                  "path":  "docs/a3-evidence/screenshots/a3-t07-preview-v0.3.0/home-1440x900-viewport.png",
+                                                  "sha256":  "c3c35ca0afc718e3066591a0fd69253aec906e0f3dec2e648a3fe84e4382bf2a"
+                                              },
+                                              {
+                                                  "path":  "docs/a3-evidence/screenshots/a3-t07-preview-v0.3.0/home-390x844-full.png",
+                                                  "sha256":  "06c91e89ff76a151e45383a181ac5f69fabf6878ee3bec94c352e03acfcbe94c"
+                                              },
+                                              {
+                                                  "path":  "docs/a3-evidence/screenshots/a3-t07-preview-v0.3.0/home-390x844-viewport.png",
+                                                  "sha256":  "6f360295fdb336a98133bde13a58647672233156741ca5e0f5d10ed4cfb29cae"
+                                              },
+                                              {
+                                                  "path":  "docs/a3-evidence/screenshots/a3-t07-preview-v0.3.0/keyboard-focus-card-1440x900-full.png",
+                                                  "sha256":  "a3129149c0fd9034b0cf67464562fb0617ef68095f2ab861b3c87d7be5fac4be"
+                                              },
+                                              {
+                                                  "path":  "docs/a3-evidence/screenshots/a3-t07-preview-v0.3.0/keyboard-focus-card-1440x900-viewport.png",
+                                                  "sha256":  "1549d4c925adb300647ed32b12f7f3999a578ec0c40437ce6c12013719028e27"
+                                              },
+                                              {
+                                                  "path":  "docs/a3-evidence/screenshots/a3-t07-preview-v0.3.0/keyboard-open-pdp-1440x900-full.png",
+                                                  "sha256":  "17fe0abf8b23315f210092f0aca2382eb67b034b099a6c98ab3f31d5c91fb56a"
+                                              },
+                                              {
+                                                  "path":  "docs/a3-evidence/screenshots/a3-t07-preview-v0.3.0/keyboard-open-pdp-1440x900-viewport.png",
+                                                  "sha256":  "f206081fe7fc649ba88bc33aa24ed156adb6a6ed278ee178c89c01d21508ce13"
+                                              },
+                                              {
+                                                  "path":  "docs/a3-evidence/screenshots/a3-t07-preview-v0.3.0/longest-frozen-spec-value-1440x900-full.png",
+                                                  "sha256":  "b96705f4d0d21c525df99d75bfba1aea5cd489a4734c555f31a56c36108e3904"
+                                              },
+                                              {
+                                                  "path":  "docs/a3-evidence/screenshots/a3-t07-preview-v0.3.0/longest-frozen-spec-value-1440x900-viewport.png",
+                                                  "sha256":  "49161ce1531e1aed8eb3aaa84e8c2ec10142ef23c7eb04c86dc27a50fa196f35"
+                                              },
+                                              {
+                                                  "path":  "docs/a3-evidence/screenshots/a3-t07-preview-v0.3.0/pdp-acer-1024x768-full.png",
+                                                  "sha256":  "0ce1cfec03e7ab9e6fe5cde13ec24ab4aacf52a45a9122e7fb83418fb33dde85"
+                                              },
+                                              {
+                                                  "path":  "docs/a3-evidence/screenshots/a3-t07-preview-v0.3.0/pdp-acer-1024x768-viewport.png",
+                                                  "sha256":  "9f11c1ab12b33799a6e0bee6bf890ac5aa2ecd5fe3270b758cc735c263af2ac7"
+                                              },
+                                              {
+                                                  "path":  "docs/a3-evidence/screenshots/a3-t07-preview-v0.3.0/pdp-acer-1440x900-full.png",
+                                                  "sha256":  "c4781a92585f3f550c4bfb3ec0c1e68ca73e0008ad772dc31d48b6862ec736ae"
+                                              },
+                                              {
+                                                  "path":  "docs/a3-evidence/screenshots/a3-t07-preview-v0.3.0/pdp-acer-1440x900-viewport.png",
+                                                  "sha256":  "53e371281b28187a08868f90665922f3a74a4884bc267b65e18c2142dd1d1551"
+                                              },
+                                              {
+                                                  "path":  "docs/a3-evidence/screenshots/a3-t07-preview-v0.3.0/pdp-acer-1920x1080-full.png",
+                                                  "sha256":  "e084fa8165f9696bded53fc2bf62e95765b773761918a8f79bf8f358706336d6"
+                                              },
+                                              {
+                                                  "path":  "docs/a3-evidence/screenshots/a3-t07-preview-v0.3.0/pdp-acer-1920x1080-viewport.png",
+                                                  "sha256":  "3fa0868dd4ec7b3b2c4a5d8da8a8ecb11370a476ffaa6fc3ebb4cb98c1e75163"
+                                              },
+                                              {
+                                                  "path":  "docs/a3-evidence/screenshots/a3-t07-preview-v0.3.0/pdp-acer-320x800-full.png",
+                                                  "sha256":  "edf155e20a57e913d6f81775e4bb0306cbe78fa4532219341c4f28f243891eec"
+                                              },
+                                              {
+                                                  "path":  "docs/a3-evidence/screenshots/a3-t07-preview-v0.3.0/pdp-acer-320x800-viewport.png",
+                                                  "sha256":  "1a0621196e054e66d002ae8ec4063742e574b7638a504e7b743f05d691cb6401"
+                                              },
+                                              {
+                                                  "path":  "docs/a3-evidence/screenshots/a3-t07-preview-v0.3.0/pdp-acer-360x800-full.png",
+                                                  "sha256":  "150815935fa87ef9f785dc60becd5502c9c81a205cfaf4e15fb15a4386d499a0"
+                                              },
+                                              {
+                                                  "path":  "docs/a3-evidence/screenshots/a3-t07-preview-v0.3.0/pdp-acer-360x800-viewport.png",
+                                                  "sha256":  "b0ee160c2b66fab4d7e2db30018d36588f15fda43913a0d528f7f994b4b4e0db"
+                                              },
+                                              {
+                                                  "path":  "docs/a3-evidence/screenshots/a3-t07-preview-v0.3.0/pdp-acer-390x844-full.png",
+                                                  "sha256":  "87f69cd085821a77583a91ae73c36601fa58658111dfa20023c832291a1987a9"
+                                              },
+                                              {
+                                                  "path":  "docs/a3-evidence/screenshots/a3-t07-preview-v0.3.0/pdp-acer-390x844-viewport.png",
+                                                  "sha256":  "756493bd6f90084fba497cefbd7d78f5965198b4dfbd2dcb96bc98467d68647c"
+                                              },
+                                              {
+                                                  "path":  "docs/a3-evidence/screenshots/a3-t07-preview-v0.3.0/pdp-acer-768x1024-full.png",
+                                                  "sha256":  "c7c0cf1b14621a60ba6c1b9632ba3d16e504b59e52d81da75c85f5da5f762490"
+                                              },
+                                              {
+                                                  "path":  "docs/a3-evidence/screenshots/a3-t07-preview-v0.3.0/pdp-acer-768x1024-viewport.png",
+                                                  "sha256":  "fd33465a708f0c003334f59cdd239768ba78124c497c5d1eddd79dd48565134f"
+                                              },
+                                              {
+                                                  "path":  "docs/a3-evidence/screenshots/a3-t07-preview-v0.3.0/pdp-cable-1440x900-full.png",
+                                                  "sha256":  "b59fd4a7b1bfc1699f48f773d5fef27e92dcb1aa0809775114acb6925c478a23"
+                                              },
+                                              {
+                                                  "path":  "docs/a3-evidence/screenshots/a3-t07-preview-v0.3.0/pdp-cable-1440x900-viewport.png",
+                                                  "sha256":  "cdead95bb5fa98400ce4905d4dcf428f8d5d0e569a9d17b7762b1389f2348de1"
+                                              },
+                                              {
+                                                  "path":  "docs/a3-evidence/screenshots/a3-t07-preview-v0.3.0/pdp-cable-390x844-full.png",
+                                                  "sha256":  "1fb45b4f5aae2214eae480fed6ebbec0372b1398de5b9622fb4f854eabfbf09b"
+                                              },
+                                              {
+                                                  "path":  "docs/a3-evidence/screenshots/a3-t07-preview-v0.3.0/pdp-cable-390x844-viewport.png",
+                                                  "sha256":  "98be224af4d2d36d9febff698d5cccfe5fce8f72276ad5cfc15b3b4c4046b3f1"
+                                              },
+                                              {
+                                                  "path":  "docs/a3-evidence/screenshots/a3-t07-preview-v0.3.0/pdp-ssd-1440x900-full.png",
+                                                  "sha256":  "1da6f20301ac856602b2cc1aade21e86c6ac83e0e3d891e3b657437340f2f48f"
+                                              },
+                                              {
+                                                  "path":  "docs/a3-evidence/screenshots/a3-t07-preview-v0.3.0/pdp-ssd-1440x900-viewport.png",
+                                                  "sha256":  "288f823e2571d536d9c14d7e59ed9c328c738c134c405b04787a6e74ed893d0e"
+                                              },
+                                              {
+                                                  "path":  "docs/a3-evidence/screenshots/a3-t07-preview-v0.3.0/pdp-ssd-390x844-full.png",
+                                                  "sha256":  "94dbd8089a8547728ee349984a162a5205f8fbd07a1a113b6f571ebbe3f16df6"
+                                              },
+                                              {
+                                                  "path":  "docs/a3-evidence/screenshots/a3-t07-preview-v0.3.0/pdp-ssd-390x844-viewport.png",
+                                                  "sha256":  "8a04e99d2fe0e96984c08b93276698e5e817adaf8ad5c8ed42dca477830cff74"
+                                              },
+                                              {
+                                                  "path":  "docs/a3-evidence/screenshots/a3-t07-preview-v0.3.0/pdp-stand-1440x900-full.png",
+                                                  "sha256":  "8be376196c0832338673e1a2b3f6f4d3b97b6fd4320a6b3ce4e019564c302c69"
+                                              },
+                                              {
+                                                  "path":  "docs/a3-evidence/screenshots/a3-t07-preview-v0.3.0/pdp-stand-1440x900-viewport.png",
+                                                  "sha256":  "49c4992ac92201d7b21ff9fa5324573c5cbf0b1ab9beff966948f28cb7dcb3f3"
+                                              },
+                                              {
+                                                  "path":  "docs/a3-evidence/screenshots/a3-t07-preview-v0.3.0/pdp-stand-390x844-full.png",
+                                                  "sha256":  "acedcef25da2b45d2b1d24429cdd4893c2e64d73ff37aa5654efcee903383f45"
+                                              },
+                                              {
+                                                  "path":  "docs/a3-evidence/screenshots/a3-t07-preview-v0.3.0/pdp-stand-390x844-viewport.png",
+                                                  "sha256":  "b66f491be56097fe2e9ce4bd036111cfe3e781468d2b56beb3850b90ada88e79"
+                                              },
+                                              {
+                                                  "path":  "docs/a3-evidence/screenshots/a3-t07-preview-v0.3.0/pdp-unknown-1440x900-full.png",
+                                                  "sha256":  "6b5d017c87cd600a624cbe0530f0ac3cd29371f64dd63b6ca21f3732e3ad3d14"
+                                              },
+                                              {
+                                                  "path":  "docs/a3-evidence/screenshots/a3-t07-preview-v0.3.0/pdp-unknown-1440x900-viewport.png",
+                                                  "sha256":  "6b5d017c87cd600a624cbe0530f0ac3cd29371f64dd63b6ca21f3732e3ad3d14"
+                                              },
+                                              {
+                                                  "path":  "docs/a3-evidence/screenshots/a3-t07-preview-v0.3.0/pdp-unknown-390x844-full.png",
+                                                  "sha256":  "d3a61a8e312ee2b5fc89e5e42cd2361549715f6c6c5ba18668676d4e691a7bd9"
+                                              },
+                                              {
+                                                  "path":  "docs/a3-evidence/screenshots/a3-t07-preview-v0.3.0/pdp-unknown-390x844-viewport.png",
+                                                  "sha256":  "2a54ee71b29601890aa9f0c82d2a83b7a71622f45a5427947a6d4504950ddf3b"
+                                              },
+                                              {
+                                                  "path":  "docs/a3-evidence/screenshots/a3-t07-preview-v0.3.0/primary-image-fallback-1440x900-full.png",
+                                                  "sha256":  "c24ea18a8d6a813bab6da4348f00cb89eb90790cb27c9390494f63f99b5ce517"
+                                              },
+                                              {
+                                                  "path":  "docs/a3-evidence/screenshots/a3-t07-preview-v0.3.0/primary-image-fallback-1440x900-viewport.png",
+                                                  "sha256":  "065a14b2a86ea6c05539b01f896fd50149f13743cbaa0fc2beddee3736a01690"
+                                              },
+                                              {
+                                                  "path":  "docs/a3-evidence/screenshots/a3-t07-preview-v0.3.0/search-laptop-1440x900-full.png",
+                                                  "sha256":  "30f0d1e87e26b98b311660e746360805149c2b3f51bb3477f77bf7ee6fc36576"
+                                              },
+                                              {
+                                                  "path":  "docs/a3-evidence/screenshots/a3-t07-preview-v0.3.0/search-laptop-1440x900-viewport.png",
+                                                  "sha256":  "bd99a20a22b6a9a2fb95d6fd98b4bd8c5d8bddc70ebc0ed40b77f85b8c5703ae"
+                                              },
+                                              {
+                                                  "path":  "docs/a3-evidence/screenshots/a3-t07-preview-v0.3.0/search-laptop-390x844-full.png",
+                                                  "sha256":  "75fa33b79a33a16024bf694e20c86e6587c1a13f9496540d94fbcac4e1654efa"
+                                              },
+                                              {
+                                                  "path":  "docs/a3-evidence/screenshots/a3-t07-preview-v0.3.0/search-laptop-390x844-viewport.png",
+                                                  "sha256":  "88d69bb6365eaf0def4bfb4c89b85f0608ce4b9607e47b8a07279762a6e7a0c6"
+                                              },
+                                              {
+                                                  "path":  "docs/a3-evidence/screenshots/a3-t07-preview-v0.3.0/terminal-image-failure-1440x900-full.png",
+                                                  "sha256":  "1b717a00c87c4a687d01b43d15208731cf06e1b2971fa165ea64e62efd4b11b3"
+                                              },
+                                              {
+                                                  "path":  "docs/a3-evidence/screenshots/a3-t07-preview-v0.3.0/terminal-image-failure-1440x900-viewport.png",
+                                                  "sha256":  "00ec60118f007352bd8fcdc0c3e6e0d464f48b560f91f6189f33cfc6931ca568"
+                                              },
+                                              {
+                                                  "path":  "docs/a3-evidence/screenshots/a3-t07-preview-v0.3.0/visual-metrics.json",
+                                                  "sha256":  "dfa245e1b3e22d190342f7bb83de20e5dcc7793f8ef8be82a6954c9adb39a9b2"
+                                              },
+                                              {
+                                                  "path":  "docs/a3-evidence/screenshots/baseline-metrics.json",
+                                                  "sha256":  "ddb3af93ef7ba8a4cfd2e95392843319faa0c1f444553779aff5ecf47ad9bd90"
+                                              },
+                                              {
+                                                  "path":  "docs/a3-evidence/screenshots/category-gaming-1440x900.png",
+                                                  "sha256":  "6137065dc8dddae7ac4aff4507f24e3a63a5bfadfee1ab83f346583af176ba4c"
+                                              },
+                                              {
+                                                  "path":  "docs/a3-evidence/screenshots/category-gaming-390x844.png",
+                                                  "sha256":  "d0998222121fb1d234cb6ba7f75831a45545c89a0ea983b044eadee38db9e148"
+                                              },
+                                              {
+                                                  "path":  "docs/a3-evidence/screenshots/home-1440x900.png",
+                                                  "sha256":  "6fc5415b11936a4afcc3f62bb3a8223bd8d24168744ddda5fad21207bcf1ec1d"
+                                              },
+                                              {
+                                                  "path":  "docs/a3-evidence/screenshots/home-390x844.png",
+                                                  "sha256":  "6f360295fdb336a98133bde13a58647672233156741ca5e0f5d10ed4cfb29cae"
+                                              },
+                                              {
+                                                  "path":  "docs/a3-evidence/screenshots/search-laptop-1440x900.png",
+                                                  "sha256":  "bd99a20a22b6a9a2fb95d6fd98b4bd8c5d8bddc70ebc0ed40b77f85b8c5703ae"
+                                              },
+                                              {
+                                                  "path":  "docs/a3-evidence/screenshots/search-laptop-390x844.png",
+                                                  "sha256":  "88d69bb6365eaf0def4bfb4c89b85f0608ce4b9607e47b8a07279762a6e7a0c6"
+                                              },
+                                              {
+                                                  "path":  "docs/a3-evidence/screenshots/visual-checkpoint/acer-1024x768.png",
+                                                  "sha256":  "0ce1cfec03e7ab9e6fe5cde13ec24ab4aacf52a45a9122e7fb83418fb33dde85"
+                                              },
+                                              {
+                                                  "path":  "docs/a3-evidence/screenshots/visual-checkpoint/acer-1440x900.png",
+                                                  "sha256":  "c4781a92585f3f550c4bfb3ec0c1e68ca73e0008ad772dc31d48b6862ec736ae"
+                                              },
+                                              {
+                                                  "path":  "docs/a3-evidence/screenshots/visual-checkpoint/acer-1920x1080.png",
+                                                  "sha256":  "e084fa8165f9696bded53fc2bf62e95765b773761918a8f79bf8f358706336d6"
+                                              },
+                                              {
+                                                  "path":  "docs/a3-evidence/screenshots/visual-checkpoint/acer-320x800.png",
+                                                  "sha256":  "edf155e20a57e913d6f81775e4bb0306cbe78fa4532219341c4f28f243891eec"
+                                              },
+                                              {
+                                                  "path":  "docs/a3-evidence/screenshots/visual-checkpoint/acer-360x800.png",
+                                                  "sha256":  "150815935fa87ef9f785dc60becd5502c9c81a205cfaf4e15fb15a4386d499a0"
+                                              },
+                                              {
+                                                  "path":  "docs/a3-evidence/screenshots/visual-checkpoint/acer-390x844.png",
+                                                  "sha256":  "87f69cd085821a77583a91ae73c36601fa58658111dfa20023c832291a1987a9"
+                                              },
+                                              {
+                                                  "path":  "docs/a3-evidence/screenshots/visual-checkpoint/acer-768x1024.png",
+                                                  "sha256":  "c7c0cf1b14621a60ba6c1b9632ba3d16e504b59e52d81da75c85f5da5f762490"
+                                              },
+                                              {
+                                                  "path":  "docs/a3-evidence/screenshots/visual-checkpoint/cable-1440x900.png",
+                                                  "sha256":  "52a71e7638bedc0f959e13af0718ae336a2b6e56d6b4ddaf6e593f171bb801d5"
+                                              },
+                                              {
+                                                  "path":  "docs/a3-evidence/screenshots/visual-checkpoint/cable-390x844.png",
+                                                  "sha256":  "1fb45b4f5aae2214eae480fed6ebbec0372b1398de5b9622fb4f854eabfbf09b"
+                                              },
+                                              {
+                                                  "path":  "docs/a3-evidence/screenshots/visual-checkpoint/ssd-1440x900.png",
+                                                  "sha256":  "af444bbfb8c0b754bb441781eac244be01cbcf922b44d92cd1a0f24de1d585e5"
+                                              },
+                                              {
+                                                  "path":  "docs/a3-evidence/screenshots/visual-checkpoint/ssd-390x844.png",
+                                                  "sha256":  "94dbd8089a8547728ee349984a162a5205f8fbd07a1a113b6f571ebbe3f16df6"
+                                              },
+                                              {
+                                                  "path":  "docs/a3-evidence/screenshots/visual-checkpoint/stand-1440x900.png",
+                                                  "sha256":  "831bf0e4ae97341a4e869fa8a65242b55cf80ae2169e3e1782e56619331a3155"
+                                              },
+                                              {
+                                                  "path":  "docs/a3-evidence/screenshots/visual-checkpoint/stand-390x844.png",
+                                                  "sha256":  "acedcef25da2b45d2b1d24429cdd4893c2e64d73ff37aa5654efcee903383f45"
+                                              },
+                                              {
+                                                  "path":  "docs/a3-evidence/screenshots/visual-checkpoint/viewport-metrics.json",
+                                                  "sha256":  "8ba342baeddbdb3a97220beb82db8398b686ceaca8c7a2c3aac8265d29df6f5b"
+                                              },
+                                              {
+                                                  "path":  "docs/A3-PRODUCT-DETAIL-SPEC.md",
+                                                  "sha256":  "873fbeef9fdb7fd99d11e24ec741e17d701e630578b313eb8a46067c88d3fe4f"
+                                              },
+                                              {
+                                                  "path":  "e2e/product-detail.e2e.ts",
+                                                  "sha256":  "3e28d3db6f5d036c9b0f55f7c55e915093a8e68739572049d56d1502c19a1eee"
+                                              },
+                                              {
+                                                  "path":  "package.json",
+                                                  "sha256":  "e257bd0c9044cc520bda739963e0883113cddf6ad5057c451df3232cef53a4c1"
+                                              },
+                                              {
+                                                  "path":  "package-lock.json",
+                                                  "sha256":  "321a8ec01e9ff7a5f186500c74c0425aca927bb727ea98ea0efb569a52ccfbdf"
+                                              },
+                                              {
+                                                  "path":  "README.md",
+                                                  "sha256":  "8bbdf1a10e3946131814893859d0e1ea2ec900db9a99e4ec3caa53c5ac434a2f"
+                                              },
+                                              {
+                                                  "path":  "src/App.tsx",
+                                                  "sha256":  "70103e5e02cf88d7f9c776fba4bc1fffdefac79b5be8ce1d5a840b2b23a5e851"
+                                              },
+                                              {
+                                                  "path":  "src/catalog.ts",
+                                                  "sha256":  "5f6ce92d00383fa9bde04b1a7648557c409ffa326d8a721d260dc1ff3bcf7688"
+                                              },
+                                              {
+                                                  "path":  "src/HomePage.tsx",
+                                                  "sha256":  "190930a47f002c88e9ec1679d23758f806c4a5b5ef7e82c5d2a9fa13f2d3099b"
+                                              },
+                                              {
+                                                  "path":  "src/index.css",
+                                                  "sha256":  "b863985f18775ce7cc5252469a17c1916e1ce3119d512d4d614edd37d1ffc0e6"
+                                              },
+                                              {
+                                                  "path":  "src/ListingPage.tsx",
+                                                  "sha256":  "bd4e3d7a4812691deb89524a92d0cf002fd812bb55ff125f5cc500e4c49b392e"
+                                              },
+                                              {
+                                                  "path":  "src/ProductCard.tsx",
+                                                  "sha256":  "526923b2111176535d319532d7cd526d71e4978a181428707513b4e0e8fd4f02"
+                                              },
+                                              {
+                                                  "path":  "src/productDetail.test.ts",
+                                                  "sha256":  "a709a9d228080a454be89621d422b84719b939c0993fc0dcfb85d6c408c4d85c"
+                                              },
+                                              {
+                                                  "path":  "src/productDetail.ts",
+                                                  "sha256":  "32a3bfe9c5bc70a0f84730f19d0af40f32a834b08be128877b5c4ebe27ecf800"
+                                              },
+                                              {
+                                                  "path":  "src/ProductDetailPage.tsx",
+                                                  "sha256":  "e917440ce7dd7e3cdff7bdba650f89ccc97f0f5a6aad2c3310b99c6adcec01e9"
+                                              },
+                                              {
+                                                  "path":  "src/ProductImage.tsx",
+                                                  "sha256":  "4bd554929cf7c242bfb295016db96634767c9f73949fad0de4cfef18873093f1"
+                                              },
+                                              {
+                                                  "path":  "src/productNavigation.test.ts",
+                                                  "sha256":  "d6bdf5aa2f4560d7c9597701c12340b9ac96d07c296b571250388163816ba6a9"
+                                              },
+                                              {
+                                                  "path":  "src/productNavigation.ts",
+                                                  "sha256":  "96716ce1b95c60d3f9ec68336673527280bbd64dd82fdf1d236144786dbb872d"
+                                              },
+                                              {
+                                                  "path":  "vercel.json",
+                                                  "sha256":  "7593be248b80698dc90f065648e14624f09844d2bb7b7803b70f1a44ee3413eb"
+                                              }
+                                          ],
+                  "visual_evidence":  {
+                                          "candidate_version":  "0.4.0",
+                                          "browser":  "msedge",
+                                          "base_url":  "http://127.0.0.1:4255",
+                                          "case_count":  27,
+                                          "png_count":  54,
+                                          "external_request_count":  0,
+                                          "failed_request_case_labels":  [
+                                                                             "primary-image-fallback",
+                                                                             "terminal-image-failure"
+                                                                         ],
+                                          "horizontal_overflow_cases":  0,
+                                          "text_overflow_cases":  0,
+                                          "non_200_navigation_cases":  0,
+                                          "contrast_ratios":  [
+                                                                  {
+                                                                      "pair":  "ink on surface",
+                                                                      "ratio":  16.88
+                                                                  },
+                                                                  {
+                                                                      "pair":  "muted on surface",
+                                                                      "ratio":  6.8
+                                                                  },
+                                                                  {
+                                                                      "pair":  "blue on surface",
+                                                                      "ratio":  8.47
+                                                                  },
+                                                                  {
+                                                                      "pair":  "strong blue on soft blue",
+                                                                      "ratio":  10.02
+                                                                  },
+                                                                  {
+                                                                      "pair":  "ink on disclosure",
+                                                                      "ratio":  15.59
+                                                                  },
+                                                                  {
+                                                                      "pair":  "muted on media",
+                                                                      "ratio":  5.58
+                                                                  },
+                                                                  {
+                                                                      "pair":  "header link on navy",
+                                                                      "ratio":  12.38
+                                                                  },
+                                                                  {
+                                                                      "pair":  "focus on surface",
+                                                                      "ratio":  5.68
+                                                                  },
+                                                                  {
+                                                                      "pair":  "yellow focus on navy",
+                                                                      "ratio":  11.27
+                                                                  },
+                                                                  {
+                                                                      "pair":  "control line on surface",
+                                                                      "ratio":  3.39
+                                                                  }
+                                                              ]
+                                      },
+                  "a2_geometry_regression":  {
+                                                 "comparison_count":  6,
+                                                 "max_absolute_box_delta_px":  0,
+                                                 "all_counts_equal":  true,
+                                                 "no_horizontal_overflow":  true
+                                             },
+                  "exclusions":  "integrity.json is not self-hashed; .impeccable/config.json is local-only detector configuration excluded from the A3 candidate and staging scope.",
+                  "candidate_artifact_hashes_captured_at_utc":  "2026-12-12T02:19:33Z"
+              },
+    "notes":  [
+                  "Baseline SHA-256 inventory covers the PRD, frozen shared data, supplemental manifests, public assets, A1/A2 evidence and historical test results.",
+                  "Candidate artifact hashes were refreshed during authorized A3-REL documentation preparation; integrity.json is deliberately excluded from its own hash list and is staged separately.",
+                  "final.index_sha256 records the unchanged pre-release candidate index from the T-09 checkpoint; authorized A3-REL staging occurs afterward and changes the Git index.",
+                  "Release-preparation local rerun at 2026-12-12T02:17:47Z: unit tests 36/36, typecheck, lint and production build passed; Edge Chromium production-preview E2E passed 59/60 with one planned smartphone skip. After an initial asynchronous image-readiness failure, the focused 100-route sweep and full suite rerun passed."
+              ]
+}

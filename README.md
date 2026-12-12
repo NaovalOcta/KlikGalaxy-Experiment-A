@@ -22,6 +22,7 @@ Eksperimen A menggunakan pendekatan PRD Only. PRD v1.2 memuat dasar riset, tujua
 | **Search Results** | Tekan Enter atau tombol **Cari**. Pencarian mengenali nama, model, merek, serta label kategori, subkategori, jenis produk, dan alias dalam katalog. Nama atau model yang cocok persis diprioritaskan. Judul menunjukkan konteks dan header menampilkan kata kunci untuk pencarian ulang. **Ubah kata kunci** pada hasil kosong mengembalikan fokus ke Search global. |
 | **Category Product Listing** | Buka daftar kategori induk atau subkategori. Daftar induk mencakup produk turunannya. Pada daftar subkategori, breadcrumb mengarah ke induk dan navigasi subkategori memungkinkan perpindahan antar kelompok. Tautan kembali mengarah ke bagian kategori di beranda. |
 | **Kartu produk** | Rak dan kedua jenis daftar memakai kartu yang sama. Kartu menampilkan nama lengkap, subkategori, merek dan model yang tersedia, harga simulasi, serta ilustrasi lokal dengan fallback sesuai subkategori. |
+| **Detail produk (A3)** | `/produk/:productId` menampilkan identitas dan taksonomi katalog, harga simulasi, spesifikasi yang tersedia, ilustrasi lokal, serta produk sejenis. Tautan kontekstual mengembalikan pengguna ke daftar atau produk asal. Kandidat lokal A3 mencakup seluruh 100 ID beku. |
 | **Filter produk** | Pada daftar yang memiliki produk, kombinasikan merek dengan harga minimum dan maksimum. Batas harga bersifat inklusif dan dapat dikosongkan. Filter aktif tercermin di URL melalui `min`, `max`, dan `brand` serta dapat dilepas satu per satu atau sekaligus. Rentang yang keliru memunculkan petunjuk koreksi sambil mempertahankan hasil valid terakhir. Kombinasi valid tanpa kecocokan menyediakan cara memulihkan daftar dalam konteks yang sama. |
 | **Responsivitas dan aksesibilitas** | Panel filter ada di sisi daftar pada desktop dan terlipat pada layar sempit. Filter aktif tetap terlihat ketika panel tertutup. Penerapan filter yang valid menutup panel di smartphone dan memindahkan fokus ke hasil. Kontrol utama mendukung keyboard, indikator fokus terlihat, tautan lompat ke konten, label kontrol, dan pengumuman jumlah hasil. |
 
@@ -78,9 +79,9 @@ Browser memuat JSON produk dan taksonomi melalui bundel frontend. `catalog.ts` m
 
 ## Menjalankan secara lokal
 
-Gunakan **Node.js 24.x dan npm**, kombinasi yang cocok dengan dependensi terkunci. Audit dilakukan pada Node.js 24.20.0 dan npm 11.6.4. Playwright memerlukan Chromium untuk E2E. Untuk menjalankan aplikasi, gunakan browser yang biasa dipakai.
+Gunakan **Node.js 24.x dan npm**, kombinasi yang cocok dengan dependensi terkunci. Baseline eksekusi A3 memakai Node.js 24.20.0 dan npm 11.19.0. Playwright memerlukan Chromium untuk E2E. Untuk menjalankan aplikasi, gunakan browser yang biasa dipakai.
 
-Gunakan checkout `development` yang memuat A2 versi `0.3.0`. Pada pemeriksaan 28 November 2026, `main` masih memuat React Starter.
+Pada checkpoint kandidat lokal 12 Desember 2026, checkout `development` memuat A3 `0.4.0`. Pemilik telah menerima tiga tangkapan desktop—Advan Air Neo Core 5 320 (Rp 10.699.000), Kingston NV3 1TB (Rp 3.059.000), dan kabel Datafast CPU 3M (Rp 36.000)—serta mengotorisasi alur rilis Git. Persetujuan itu mencakup visual kandidat lokal; verifikasi hosted dan perangkat fisik tetap merupakan gerbang terpisah. Riwayat Preview dan Production di bawah adalah snapshot historis, bukan bukti hosted A3.
 
 ```bash
 npm ci
@@ -126,10 +127,10 @@ QA lokal dan verifikasi hosted merupakan bagian dari peninjauan operasional. Ver
 | `npm run dev` | Menjalankan server pengembangan. |
 | `npm run typecheck` | Memeriksa tipe TypeScript untuk aplikasi dan konfigurasi. |
 | `npm run lint` | Memeriksa kode TypeScript dan TSX dengan ESLint. |
-| `npm test` | Menjalankan unit test pencarian, filter, integritas katalog, dan manifest aset. |
+| `npm test` | Menjalankan unit test pencarian, filter, integritas katalog, manifest aset, spesifikasi PDP, kemiripan produk, dan pemulihan riwayat. |
 | `npm test -- src/storefront.test.ts` | Memeriksa checksum, berkas aset, pemetaan produk, tujuan promosi, dan keanggotaan rak. |
 | `npx playwright install chromium` | Memasang browser Chromium bawaan Playwright. |
-| `npm run test:e2e` | Menjalankan F-01–F-03, hierarki A2, dan gambar fallback pada desktop 1440 × 900 dan smartphone emulasi 390 × 844. |
+| `npm run test:e2e` | Menjalankan alur F-01 sampai F-03, hierarki A2, kartu produk, Product Detail Page, pemulihan riwayat, dan gambar fallback pada desktop 1440 × 900 dan smartphone emulasi 390 × 844. |
 | `npm run build` | Memeriksa tipe dan membuat bundel produksi lokal. |
 | `npm run preview` | Menyajikan hasil build untuk ditinjau secara lokal. |
 
@@ -155,6 +156,12 @@ Sejak commit `9fc459f`, Playwright menulis hasil baru ke `.playwright-results/`.
 - **QA lokal konfigurasi deployment, 27 November 2026.** Typecheck, lint, build, 21/21 unit test, 14/14 skenario Playwright, dan smoke test desktop serta smartphone emulasi lulus. Tujuh berkas bukti Playwright historis lolos pemeriksaan integritas.
 - **Verifikasi hosted, 28 November 2026.** Identitas dan pemicu Preview, pengalihan autentikasi untuk akses anonim, serta isolasi Production terverifikasi. Verifikasi rute, aset, header aplikasi, dan alur browser pada Preview memerlukan akses terautentikasi dan masih tertunda.
 
+## Kandidat lokal A3 v0.4.0
+
+A3 menambahkan Product Detail Page untuk semua 100 produk beku. Halaman mengambil identitas dan atribut hanya dari katalog, mengikuti urutan spesifikasi per tipe, memakai ilustrasi lokal A2, dan menautkan produk sejenis dengan jalur kembali yang menjaga daftar, filter, posisi, serta fokus. Kartu lama di beranda, Search, dan Category tetap menjadi satu tautan produk.
+
+Pada checkpoint kandidat lokal 12 Desember 2026, perubahan A3 berada di working tree `development` dengan baseline HEAD `bbfcd03147668469131a0f782edee1c16150d9aa`. Pemilik menerima visual desktop dan mengotorisasi commit, push, PR, serta merge dengan syarat seluruh gerbang rilis lulus. QA kandidat yang tercatat dijalankan pada preview production lokal; status Vercel Preview dan Production harus dibaca dari bukti rilis yang terverifikasi, bukan disimpulkan dari tes lokal. Lihat [spesifikasi A3](docs/A3-PRODUCT-DETAIL-SPEC.md), [laporan kandidat](docs/a3-evidence/REPORT.md), dan [indeks bukti](docs/a3-evidence/evidence-index.md).
+
 ## Dataset beku dan asal data
 
 Dataset **1.0.0** memuat **100 produk dengan ID unik, 31 merek, 3 kategori induk, dan 5 subkategori**. Snapshot ini dibekukan untuk menjaga masukan katalog tetap sama sepanjang eksperimen.
@@ -176,7 +183,7 @@ Identitas dan nama lengkap produk mengikuti snapshot KlikGalaxy. Harga ditampilk
 
 ## Cakupan dan batas evaluasi
 
-Cakupan prototipe meliputi beranda, hasil pencarian, daftar kategori, dan penyaringan pada web desktop serta smartphone. Di luar cakupan PRD terdapat redesign keranjang, redesign menyeluruh halaman detail produk, checkout dan pembayaran, autentikasi dan akun, backend atau API produksi, administrasi serta inventaris katalog, wishlist, fitur sorting atau rekomendasi baru, dan aplikasi mobile terpisah.
+Cakupan prototipe meliputi beranda, hasil pencarian, daftar kategori, penyaringan, serta ekstensi Product Detail Page A3 untuk 100 produk pada web desktop dan smartphone. A3 menambahkan informasi katalog dan tautan produk sejenis sesuai kontrak parity; ini bukan redesign menyeluruh halaman produk. Di luar cakupan terdapat keranjang, checkout dan pembayaran, autentikasi dan akun, backend atau API produksi, administrasi serta inventaris katalog, wishlist, fitur sorting baru, dan aplikasi mobile terpisah.
 
 Bukti A2 berasal dari Chromium headless, termasuk emulasi smartphone dan viewport tablet. Kesetiaan terhadap mockup visual tidak dapat diperiksa karena lampiran yang tersedia hanya memuat arahan tertulis. Pengujian Safari, Firefox, perangkat fisik, pembaca layar aktual, dan peserta belum dilakukan. Ukur keberhasilan tugas, durasi, dan persepsi kemudahan melalui pengujian peserta.
 
@@ -187,17 +194,18 @@ Bukti A2 berasal dari Chromium headless, termasuk emulasi smartphone dan viewpor
 | **A0 — Implementasi awal sekali jalan** | Baseline fungsional yang dihasilkan dari masukan Eksperimen A. | Menghadirkan Search, navigasi kategori dan subkategori, kartu produk, filter harga dan merek, pemulihan hasil kosong, serta pengujian awal. |
 | **A1 — Iterasi UI/UX terkontrol** | Penyempurnaan implementasi A0 dengan katalog dan skenario penelusuran yang sama. | Menata ulang hero dan kategori, memperjelas hierarki kartu serta harga, memperkenalkan lima ilustrasi generik, merapatkan daftar, dan melipat panel filter smartphone sambil mempertahankan status filter. |
 | **A2 — Global Search + Category-first Storefront** | Iterasi dari A1 dengan komposisi visual yang disetujui dan aset sintetis. | Memindahkan Search ke header, mengutamakan kategori bergambar, menambahkan kampanye simulasi dan rak, serta menyatukan tampilan kartu di seluruh katalog. |
+| **A3 — Product Detail Page Extension & Functional Parity** | Ekstensi di atas storefront A2 yang menjaga identitas visual dan masukan eksperimen. | Menambah PDP bagi 100 ID katalog, spesifikasi berurutan, media A2, navigasi asal/serupa, dan bukti regresi. Pemilik menerima visual desktop kandidat pada 12 Desember 2026; gerbang hosted tetap dicatat terpisah. |
 
 | Identitas | Status |
 | --- | --- |
-| Versi pengembangan internal saat ini | **0.3.0**, checkpoint A2 di `development`. |
-| Milestone fungsional terbaru | **A2**. Checkpoint dokumentasi sebelumnya **0.2.1**, dengan implementasi A1 **0.2.0**. |
+| Versi pengembangan internal pada checkpoint kandidat 12 Desember 2026 | **0.4.0**, kandidat A3 di `development`; visual desktop diterima pemilik dan alur rilis diotorisasi. |
+| Milestone fungsional pada checkpoint kandidat | **A3**, Product Detail Page untuk 100 ID katalog. Checkpoint sebelumnya A2 `0.3.0`; dokumentasi `0.2.1` dan implementasi A1 `0.2.0`. |
 | Versi PRD | **1.2**. |
 | Versi dataset beku | **1.0.0**. |
-| Rilis aplikasi ke Production | Belum dirilis per 28 November 2026. [Status lingkungan](#hosting-dan-deployment). |
+| Status publikasi pada checkpoint kandidat 12 Desember 2026 | Pemilik menerima visual A3 `0.4.0` dan mengotorisasi alur rilis. Status Production harus mengikuti verifikasi hosted pada eksekusi rilis; snapshot lingkungan 28 November di atas bersifat historis. |
 | Tag Git | Belum terkonfirmasi. |
 | Paket aset A2 | **1.0.0**. |
-| Metadata paket npm | **0.3.0** di `package.json` dan kedua bidang versi akar `package-lock.json`. |
+| Metadata paket npm | **0.4.0** di `package.json` dan kedua bidang versi akar `package-lock.json`; dependensi terkunci tidak berubah. |
 
 | Versi pengembangan | Checkpoint |
 | --- | --- |
@@ -206,6 +214,7 @@ Bukti A2 berasal dari Chromium headless, termasuk emulasi smartphone dan viewpor
 | [v0.2.0](CHANGELOG.md#v0-2-0) | Penyempurnaan UI/UX A1. |
 | [v0.2.1](CHANGELOG.md#v0-2-1) | Dokumentasi dan pemeliharaan. |
 | [v0.3.0](CHANGELOG.md#v0-3-0) | Storefront A2 dan aset katalog representatif. |
+| [v0.4.0](CHANGELOG.md#v0-4-0) | Ekstensi PDP A3; visual desktop diterima pemilik pada 12 Desember 2026, verifikasi hosted terpisah. |
 
 Development dan Production memakai satu urutan versi aplikasi yang ditetapkan pada checkpoint internal. Deployment dan verifikasi pada checkpoint yang sama mempertahankan versinya. Aturan MAJOR, MINOR, PATCH, publikasi, rollback, dan penggunaan **Unreleased** tercantum di [kebijakan versi pengembangan](CHANGELOG.md#kebijakan-versi-pengembangan).
 
@@ -213,6 +222,7 @@ Development dan Production memakai satu urutan versi aplikasi yang ditetapkan pa
 
 - [Laporan A1 dan galeri A0/A1](docs/a1-evidence/REPORT.md) memuat checkpoint, hasil verifikasi, dan batas evaluasi.
 - [Laporan A2](docs/a2-evidence/REPORT.md), [matriks ketertelusuran](docs/a2-evidence/traceability-matrix.md), dan [manifest aset](supplemental-data/asset-manifest.json).
+- [Laporan A3](docs/a3-evidence/REPORT.md), [ketertelusuran kebutuhan](docs/a3-evidence/REQUIREMENTS-TRACEABILITY.md), [hasil QA](docs/a3-evidence/QA-RESULTS.md), [metrik evaluasi](docs/a3-evidence/EVALUATION-METRICS.md), dan [indeks bukti](docs/a3-evidence/evidence-index.md).
 - [Manifest dataset](shared-data/dataset-manifest.json) dan [provenance](shared-data/data-provenance.csv) mendokumentasikan isi dan asal katalog.
 - [CHANGELOG](CHANGELOG.md) memuat riwayat perubahan dan kebijakan versi aplikasi.
 

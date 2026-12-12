@@ -140,7 +140,14 @@ function ProductListing({ context, base }: { context: Context; base: readonly Pr
           {results.length ? (
             <ul className="product-grid" aria-label="Daftar produk">
               {results.map((product, index) => (
-                <li key={product.id}><ProductCard product={product} categoryLabel={subcategoryLabels.get(product.subcategory_id ?? '') ?? product.product_type} eager={index < 4} /></li>
+                <li key={product.id}>
+                  <ProductCard product={product}
+                    categoryLabel={subcategoryLabels.get(product.subcategory_id ?? '') ?? product.product_type}
+                    eager={index < 4}
+                    focusId={isSearch
+                      ? `product-card-search-${product.id}`
+                      : `product-card-category-${category?.id ?? 'unknown'}-${subcategory?.id ?? 'all'}-${product.id}`} />
+                </li>
               ))}
             </ul>
           ) : (

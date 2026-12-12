@@ -6,6 +6,36 @@ Riwayat perubahan KlikGalaxy Experiment A dikelompokkan menurut checkpoint penge
 
 Bagian ini menampung perubahan yang belum dikaitkan dengan checkpoint pengembangan internal.
 
+<a id="v0-4-0"></a>
+
+## [v0.4.0] - 2026-12-12
+
+**A3 · Product Detail Page Extension & Functional Parity.** Pada checkpoint kandidat lokal sebelum sinkronisasi Git, perubahan berada di `development` dan belum memiliki commit A3, tag, atau deployment A3. Pada 12 Desember 2026 pemilik menerima visual desktop untuk tiga produk contoh dan mengotorisasi alur commit, push, PR, serta merge setelah gerbang wajib lulus. Persetujuan visual ini bukan bukti hosted atau perangkat fisik. PRD v1.2, dataset beku v1.0.0, aset A2 v1.0.0, dan bukti eksperimen sebelumnya tetap terlindungi.
+
+### Ditambahkan
+
+- Menambahkan rute `/produk/:productId` yang menyelesaikan ID katalog secara persis untuk 100 produk. Halaman menyajikan nama, merek/model tersedia, taksonomi, harga simulasi, ilustrasi lokal, spesifikasi utama, spesifikasi lengkap, dan maksimal empat produk sejenis.
+- Menambahkan spesifikasi utama dan rinci dengan urutan khusus tipe produk, penyaringan nilai kosong, daftar untuk nilai array, pembungkusan teks panjang, serta label yang mempertahankan caveat data katalog.
+- Menjadikan kartu A2 pada beranda, Search, Category dan produk sejenis sebagai satu tautan native yang dapat dibuka melalui keyboard, sentuhan, tab baru, dan modifier-click.
+- Menambahkan pemulihan konteks produk melalui URL, hasil, posisi gulir, fokus kartu, navigasi Back/Forward, dan fallback kategori yang benar untuk kunjungan langsung atau state yang tidak valid.
+- Menyimpan spesifikasi A3, fixture parity seluruh produk, checklist sembilan paket, traceability, hasil QA, metrik, laporan akhir, serta galeri visual kandidat.
+
+### Diubah
+
+- Memperluas layout A2 dengan overview produk, breadcrumb taksonomi, tautan kembali, tabel spesifikasi, dan rak produk sejenis tanpa mengganti palet, tipografi, shell, formatter harga, atau media lokal A2.
+- Menambahkan rewrite Vercel terbatas untuk `/produk/:productId`; rewrite Search/kategori dan header `X-Robots-Tag: noindex, nofollow` tetap ada.
+- Memperbarui versi aplikasi lokal pada `package.json` dan dua bidang versi akar `package-lock.json` menjadi `0.4.0`; rentang dan resolusi dependensi tetap sama.
+
+### Diperbaiki
+
+- Mempertahankan layout horizontal kartu Search dan Category A2 pada smartphone setelah pembungkus tautan produk ditambahkan. Perbandingan dengan enam viewport baseline A2 berakhir dengan perbedaan geometri maksimum 0 px.
+
+### Bukti dan batas checkpoint kandidat lokal
+
+- Typecheck, lint, build, Vitest dan Playwright mencakup semua 100 rute PDP serta regresi storefront. Hasil final dan satu skip khusus proyek smartphone dijelaskan di [QA A3](docs/a3-evidence/QA-RESULTS.md).
+- Verifikasi kandidat lokal dilakukan pada preview Vite di Microsoft Edge Chromium. Rewrite hosting hanya diperiksa statis; bukti tersebut tidak membuktikan perilaku hosted A3. Pengujian peserta, perangkat fisik, Firefox, Safari, dan pembaca layar aktual tidak termasuk dalam checkpoint ini.
+- Penerimaan visual pemilik pada 12 Desember 2026 mencakup tangkapan desktop Advan Air Neo Core 5 320, Kingston NV3 1TB, dan Datafast CPU 3M. [Laporan kandidat A3](docs/a3-evidence/REPORT.md) merekam batas bukti lokal; status hosted hanya dapat dinyatakan dari hasil eksekusi rilis.
+
 <a id="v0-3-0"></a>
 
 ## [v0.3.0] - 2026-11-27
@@ -166,4 +196,4 @@ Versi aplikasi mengidentifikasi checkpoint. Milestone menandai tahap fungsional,
 
 Versi Production mengikuti versi sumber yang berhasil diterapkan dari `main`. Catat versi sebagai dipublikasikan setelah memverifikasi keberhasilan deployment, SHA dan versi sumber, penetapan domain stabil, serta pemeriksaan fungsi hosted yang relevan. Publikasi pertama menggunakan versi checkpoint terpilih. Penetapan `1.0.0` membutuhkan keputusan tersendiri untuk baseline stabil. Rollback memulihkan versi deployment yang kembali melayani domain Production, sementara riwayat pengembangan tetap tercatat.
 
-Versi internal saat ini **0.3.0** untuk checkpoint A2 di cabang `development`, tersinkron pada [`package.json`](package.json) dan akar [`package-lock.json`](package-lock.json). PRD berada pada versi **1.2**, dataset beku **1.0.0**, dan paket aset A2 **1.0.0**. [Ringkasan status versi di README](README.md#milestone-dan-status-versi).
+Checkpoint A3 **0.4.0** pada 12 Desember 2026 telah diterima secara visual oleh pemilik, yang mengotorisasi alur commit, push, PR, dan merge dengan syarat gerbang wajib lulus. Versi pada `package.json` dan kedua bidang versi akar `package-lock.json` tersinkron; status publikasi Production mengikuti hasil verifikasi hosted pada eksekusi rilis. PRD berada pada versi **1.2**, dataset beku **1.0.0**, dan paket aset A2 **1.0.0**. [Ringkasan status versi di README](README.md#milestone-dan-status-versi).
